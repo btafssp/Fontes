@@ -53,15 +53,15 @@ check(!/<img\b/.test(html), "no images");
 section("navigation");
 const topnav = html.match(/<nav id="topnav"[^>]*>([\s\S]*?)<\/nav>/)[1];
 const topLinks = [...topnav.matchAll(/<a href="#([a-z]+)">([^<]+)<\/a>/g)].map((m) => m[1] + ":" + m[2]);
-eq(topLinks.join(" "), "about:About sources:Sources stats:Stats corrigenda:Corrigenda", "topnav order About, Sources, Stats, Corrigenda");
+eq(topLinks.join(" "), "about:About sources:Sources stats:Stats corrigenda:Corrigenda contact:Contact", "topnav order About, Sources, Stats, Corrigenda, Contact");
 const radios = [...html.matchAll(/<input type="radio" name="sec" id="(tab-[a-z]+)">/g)].map((m) => m[1]);
-eq(radios.join(" "), "tab-about tab-sources tab-stats tab-corr", "radio order");
+eq(radios.join(" "), "tab-about tab-sources tab-stats tab-corr tab-contact", "radio order");
 const labels = [...html.matchAll(/<label for="(tab-[a-z]+)">([^<]+)<\/label>/g)].map((m) => m[1] + ":" + m[2]);
-eq(labels.join(" "), "tab-about:About tab-sources:Sources tab-stats:Stats tab-corr:Corrigenda", "secnav label order");
+eq(labels.join(" "), "tab-about:About tab-sources:Sources tab-stats:Stats tab-corr:Corrigenda tab-contact:Contact", "secnav label order");
 const sectionIds = [...html.matchAll(/<section id="([a-z]+)" class="panel">/g)].map((m) => m[1]);
-check(["about", "sources", "stats", "corrigenda"].every((i) => sectionIds.includes(i)) && sectionIds.length === 4, "four panel sections: " + sectionIds.join(","));
+check(["about", "sources", "stats", "corrigenda", "contact"].every((i) => sectionIds.includes(i)) && sectionIds.length === 5, "five panel sections: " + sectionIds.join(","));
 check(html.indexOf('<div id="meta">') < html.indexOf('<section id="stats"'), "panels sit inside #meta");
-for (const [tab, panel] of [["about", "about"], ["sources", "sources"], ["stats", "stats"], ["corr", "corrigenda"]]) {
+for (const [tab, panel] of [["about", "about"], ["sources", "sources"], ["stats", "stats"], ["corr", "corrigenda"], ["contact", "contact"]]) {
   check(html.includes("#tab-" + tab + ":checked ~ #" + panel), "css shows #" + panel + " when tab-" + tab + " is checked");
   check(html.includes('#tab-' + tab + ':checked ~ #secnav label[for="tab-' + tab + '"]'), "css highlights label of tab-" + tab);
 }
@@ -82,10 +82,11 @@ check(html.includes('<div id="res"></div>'), "results container");
 section("print");
 const printCss = html.match(/@media print\{[^\n]*\}/)[0];
 check(/#bar,#topnav,#secnav\{display:none\}/.test(printCss), "print hides search bar, nav and tabs");
-check(/\.panel\{display:block!important\}/.test(printCss), "print shows every panel (About, Sources, Stats, Corrigenda)");
+check(/\.panel\{display:block!important\}/.test(printCss), "print shows every panel (About, Sources, Stats, Corrigenda, Contact)");
 check(/body\{background:#fff;font-size:10\.5pt\}/.test(printCss), "print body style");
 check(html.indexOf("@media print") > html.indexOf(".panel{display:none;"), "print rule comes after the screen rule, so it wins");
-check(sectionIds.length === 4, "all four sections exist in the DOM for print");
+check(/#contact form,#contact-status\{display:none\}/.test(printCss), "print hides the Contact form and status");
+check(sectionIds.length === 5, "all five sections exist in the DOM for print");
 
 // ---------------------------------------------------------------- text
 section("text");
@@ -181,12 +182,80 @@ eq((corr.match(/<p class="note">/g) || []).length, 1, "one Friedberg note");
 check(corr.includes("Ratio nulla") && corr.includes("Natio nulla"), "Corrigenda: Ratio / Natio nulla (Ochoa p. 45, Gazlimed)");
 check(/<h2>Corrigenda of the sources<\/h2>/.test(corr), "Corrigenda heading");
 check(corr.includes("Col. 1331") && corr.includes("Col. 1337"), "Corrigenda: Friedberg columns 1331 and 1337");
+check(corr.includes("To suggest a correction, please open a ") && corr.includes(">GitHub issue</a> or submit a ") && corr.includes(">pull request</a>."), "Corrigenda: suggestion sentence");
+check(corr.includes("https://github.com/btafssp/Fontes/issues/new?title=Correction%3A"), "Corrigenda: prefilled GitHub issue link");
+check(corr.includes("body=Entry%20(locus%20or%20title)%3A") && corr.includes("What%20is%20wrong") && corr.includes("Correction%20and%20source"), "Corrigenda: issue body asks for the entry, the error and the source");
+check(corr.includes('href="https://github.com/btafssp/Fontes/pulls">pull request</a>'), "Corrigenda: pull request links to Fontes /pulls");
+eq(corr.indexOf("To suggest a correction, please open a") < corr.indexOf("Each row records"), true, "suggestion sentence sits above the corrigenda lead");
+check(!/<h3>To suggest a correction<\/h3>/.test(corr), "Corrigenda: no separate suggestion heading");
+
+section("contact");
+const contact = html.match(/<section id="contact"[\s\S]*?<\/section>/)[0];
+check(/<h2>Contact<\/h2>/.test(contact), "Contact heading");
+check(contact.includes("To suggest a correction, please open a ") && contact.includes('href="https://github.com/btafssp/Fontes/issues/new?title=Correction%3A') && contact.includes('href="https://github.com/btafssp/Fontes/pulls">pull request</a>'), "Contact repeats the suggestion sentence with the same links");
+check(contact.includes("To email me about this project, please use the form below."), "Contact invite to use the form");
+check(/<form id="contact-form" method="post" action="#">/.test(contact), "Contact form posts in place");
+check(/name="_gotcha"/.test(contact) && /class="hp"/.test(contact), "Contact honeypot _gotcha is visually hidden");
+check(/<label for="contact-name">Name<\/label>/.test(contact) && /name="name"/.test(contact), "Contact Name field");
+check(/<label for="contact-email">Email<\/label>/.test(contact) && /type="email"/.test(contact) && /name="email"/.test(contact), "Contact Email field (reply address)");
+check(/<label for="contact-message">Message<\/label>/.test(contact) && /<textarea id="contact-message" name="message"/.test(contact), "Contact Message field");
+check(/>Send<\/button>/.test(contact), "Contact Send button");
+eq(page.get("FORMSPREE_ENDPOINT"), "https://formspree.io/f/mjyrvpvn", "FORMSPREE_ENDPOINT is set in one place");
+eq((html.match(/formspree\.io\/f\/mjyrvpvn/g) || []).length, 1, "Formspree endpoint appears once");
+check(html.includes('headers:{Accept:"application/json"}') && html.includes("fetch(FORMSPREE_ENDPOINT"), "submit uses fetch with Accept: application/json");
+check(html.includes("Thank you. Your message has been sent.") && html.includes("The message could not be sent."), "inline thank-you and error messages");
+check(!/mailto:/i.test(html), "no mailto: link");
+check(!/\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b/i.test(html), "no email address on the page");
+check(/<input type="hidden" name="_subject" value="Indices corporum iuris: message from the website">/.test(contact), "Contact hidden _subject");
+
+{
+  const p = loadPage(PAGE);
+  const calls = [];
+  const form = p.el("contact-form");
+  form.fields = [
+    {name: "_subject", value: "Indices corporum iuris: message from the website"},
+    {name: "_gotcha", value: ""},
+    {name: "name", value: "Jane Roe"},
+    {name: "email", value: "jane@example.test"},
+    {name: "message", value: "A correction"}
+  ];
+  const btn = { disabled: false };
+  form.querySelector = function (sel) { return sel === "button[type=submit]" ? btn : null; };
+  form.reset = function () { form.resetCount = (form.resetCount || 0) + 1; };
+  function FakeFormData(el) {
+    this.pairs = (el.fields || []).map(function (f) { return [f.name, f.value]; });
+  }
+  FakeFormData.prototype.get = function (k) {
+    const hit = this.pairs.find(function (e) { return e[0] === k; });
+    return hit ? hit[1] : null;
+  };
+  p.ctx.FormData = FakeFormData;
+  p.ctx.fetch = function (url, opts) {
+    calls.push({ url: url, opts: opts });
+    return Promise.resolve({ ok: true, json: function () { return Promise.resolve({}); } });
+  };
+  const ev = form.dispatch("submit");
+  eq(ev.defaultPrevented, true, "contact submit does not leave the page");
+  eq(calls.length, 1, "fetch called once (stubbed; no network)");
+  eq(calls[0].url, "https://formspree.io/f/mjyrvpvn", "fetch posts to the Formspree endpoint");
+  eq(calls[0].opts.method, "POST", "fetch method is POST");
+  eq(calls[0].opts.headers.Accept, "application/json", "fetch asks for JSON");
+  const body = calls[0].opts.body;
+  check(body instanceof FakeFormData, "fetch body is FormData");
+  eq(body.get("name"), "Jane Roe", "FormData name");
+  eq(body.get("email"), "jane@example.test", "FormData email (reply-to)");
+  eq(body.get("message"), "A correction", "FormData message");
+  eq(body.get("_gotcha"), "", "FormData _gotcha honeypot");
+  eq(body.get("_subject"), "Indices corporum iuris: message from the website", "FormData _subject");
+}
+
+
 
 // ---------------------------------------------------------------- tabs, hash, close
 section("tabs");
 eq(page.tabs().length, 0, "no panel open on load");
 check(typeof page.ctx.window.closeIndexPanel === "function", "closeIndexPanel exposed on window");
-for (const [h, tab] of [["#about", "tab-about"], ["#sources", "tab-sources"], ["#stats", "tab-stats"], ["#corrigenda", "tab-corr"], ["#corr", "tab-corr"], ["#src-reno", "tab-sources"], ["#src-mgh", "tab-sources"], ["#src-intratext", "tab-sources"]]) {
+for (const [h, tab] of [["#about", "tab-about"], ["#sources", "tab-sources"], ["#stats", "tab-stats"], ["#corrigenda", "tab-corr"], ["#corr", "tab-corr"], ["#contact", "tab-contact"], ["#src-reno", "tab-sources"], ["#src-mgh", "tab-sources"], ["#src-intratext", "tab-sources"]]) {
   const p2 = loadPage(PAGE, { hash: h });
   eq(p2.tabs().join(), tab, "hash " + h + " opens " + tab + " on load");
 }
@@ -211,7 +280,7 @@ eq(loadPage(PAGE, { hash: "" }).tabs().length, 0, "empty hash opens nothing");
   eq(q.focusCount, f0 + 1, "focus returns to the search box after the second click");
   eq(p2.get("document").activeElement.id, "q", "active element is #q");
   // each tab closes on re-click
-  for (const t of ["tab-sources", "tab-stats", "tab-corr"]) {
+  for (const t of ["tab-sources", "tab-stats", "tab-corr", "tab-contact"]) {
     p2.el(t).checked = true;
     p2.clickTab(t);
     eq(p2.tabs().length, 0, "re-click closes " + t);
@@ -710,12 +779,12 @@ section("build");
     const lines = fs.readFileSync(path.join(SRC, "data", f), "utf8").split("\n");
     check(lines.length > 40 && lines[0].length === 1, "data/" + f + " is one record per line");
   }
-  for (const f of ["about", "sources", "stats", "corrigenda"]) {
+  for (const f of ["about", "sources", "stats", "corrigenda", "contact"]) {
     const s = fs.readFileSync(path.join(SRC, "text", f + ".html"), "utf8");
     check(s.startsWith('<section id="' + f + '" class="panel">') && s.endsWith("</section>"), "text/" + f + ".html is a whole panel section");
   }
   const tpl = fs.readFileSync(path.join(SRC, "template", "page.html"), "utf8");
-  check(["@@CSS@@", "@@STATS@@", "@@SOURCES@@", "@@CORRIGENDA@@", "@@ABOUT@@", "@@APP@@"].every((s) => tpl.split(s).length === 2), "page.html has each slot once");
+  check(["@@CSS@@", "@@STATS@@", "@@SOURCES@@", "@@CORRIGENDA@@", "@@ABOUT@@", "@@CONTACT@@", "@@APP@@"].every((s) => tpl.split(s).length === 2), "page.html has each slot once");
   const app = fs.readFileSync(path.join(SRC, "template", "app.js"), "utf8");
   check(["@@D@@", "@@INC@@", "@@INS@@", "@@CIV@@", "@@MG@@", "@@IT@@", "@@RX@@"].every((s) => app.split(s).length === 2), "app.js has each data slot once");
 }

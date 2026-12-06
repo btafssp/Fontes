@@ -13,7 +13,7 @@ The build is byte-identical to the page: edit a source file, rebuild, then run t
 |---|---|
 | `build_index.py` | The generator. Fills the `@@NAME@@` slots in `template/` and `text/`, then writes the page. |
 | `template/page.html`, `style.css`, `app.js` | HTML skeleton, CSS, and the page script. `app.js` holds the data slots (`@@D@@`, `@@INC@@`, `@@INS@@`, `@@CIV@@`, `@@MG@@`, `@@IT@@`, `@@RX@@`). |
-| `text/about.html`, `sources.html`, `stats.html`, `corrigenda.html` | The four panels, as written (the Stats numbers are prose, checked by the tests against the data). |
+| `text/about.html`, `sources.html`, `stats.html`, `corrigenda.html`, `contact.html` | The five panels, as written (the Stats numbers are prose, checked by the tests against the data). |
 | `data/canon-titles.json`, `civil-titles.json` | Title groups `[name, places]`. The page's array `D` is the two files in this order. Groups merge titles across collections, so civil titles are one file. |
 | `data/canon-incipits.json` | Ochoa–Diez canon incipits `[incipit, superscript, decretal title, flags, loci, variants?]` (Decretum, X, VI, Clem., Extrav.). |
 | `data/civil-incipits-{inst,dig,cod,nov,edicta,app}.json`, `civil-inscriptions.json` | Civil incipits `[incipit, inscription index, locus, Grenoble anchor]`; `CIV` is the six files in that order. The inscription index points into `civil-inscriptions.json`. |

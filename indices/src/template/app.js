@@ -115,8 +115,8 @@ document.getElementById("all").addEventListener("click",function(){document.getE
 
 
 (function(){
-  var map={stats:"tab-stats",sources:"tab-sources",corrigenda:"tab-corr",about:"tab-about",corr:"tab-corr"};
-  var tabIds=["tab-about","tab-sources","tab-stats","tab-corr"];
+  var map={stats:"tab-stats",sources:"tab-sources",corrigenda:"tab-corr",about:"tab-about",corr:"tab-corr",contact:"tab-contact"};
+  var tabIds=["tab-about","tab-sources","tab-stats","tab-corr","tab-contact"];
   function focusQ(){
     try{var q=document.getElementById("q"); if(q&&q.focus) q.focus();}catch(e){}
   }
@@ -149,4 +149,25 @@ document.getElementById("all").addEventListener("click",function(){document.getE
   }catch(e){}
   try{var clr=document.getElementById("clr"); if(clr) clr.addEventListener("click",closePanel);}catch(e){}
   window.closeIndexPanel=closePanel;
+})();
+
+var FORMSPREE_ENDPOINT="https://formspree.io/f/mjyrvpvn";
+(function(){
+  try{
+    var form=document.getElementById("contact-form"), status=document.getElementById("contact-status");
+    if(!form)return;
+    form.addEventListener("submit",function(ev){
+      ev.preventDefault();
+      var btn=form.querySelector("button[type=submit]");
+      if(status)status.textContent="Sending\u2026";
+      if(btn)btn.disabled=true;
+      fetch(FORMSPREE_ENDPOINT,{method:"POST",body:new FormData(form),headers:{Accept:"application/json"}})
+        .then(function(res){
+          if(res.ok){form.reset(); if(status)status.textContent="Thank you. Your message has been sent."; return;}
+          return res.json().then(function(){throw new Error();},function(){throw new Error();});
+        })
+        .catch(function(){if(status)status.textContent="The message could not be sent. Please try again later.";})
+        .then(function(){if(btn)btn.disabled=false;});
+    });
+  }catch(e){}
 })();

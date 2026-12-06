@@ -65,7 +65,7 @@ function loadPage(htmlPath, opts) {
   };
   vm.createContext(ctx);
   vm.runInContext(script, ctx, { timeout: 60000, filename: "page-script.js" });
-  ["q", "coll", "res", "info", "clr", "all", "secnav", "tab-about", "tab-sources", "tab-stats", "tab-corr"]
+  ["q", "coll", "res", "info", "clr", "all", "secnav", "tab-about", "tab-sources", "tab-stats", "tab-corr", "tab-contact"]
     .forEach(function (id) { doc.getElementById(id); });
   const api = {
     html: html, script: script, ctx: ctx, els: els, location: location, replaced: replaced,
@@ -89,7 +89,7 @@ function loadPage(htmlPath, opts) {
       if (opts2.data) Object.keys(opts2.data).forEach(function (k) { t.attrs["data-" + k] = opts2.data[k]; });
       return doc.getElementById("res").dispatch("click", { target: t });
     },
-    tabs() { return ["tab-about", "tab-sources", "tab-stats", "tab-corr"].filter(function (i) { return doc.getElementById(i).checked; }); }
+    tabs() { return ["tab-about", "tab-sources", "tab-stats", "tab-corr", "tab-contact"].filter(function (i) { return doc.getElementById(i).checked; }); }
   };
   return api;
 }

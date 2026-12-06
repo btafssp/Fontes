@@ -31,12 +31,14 @@ mark{background:#ffe58a}
 #tab-stats:checked ~ #secnav label[for="tab-stats"],
 #tab-sources:checked ~ #secnav label[for="tab-sources"],
 #tab-corr:checked ~ #secnav label[for="tab-corr"],
-#tab-about:checked ~ #secnav label[for="tab-about"]{background:#fff;border-color:#8a6d3b;border-bottom-color:#f4f3f0;font-weight:600}
+#tab-about:checked ~ #secnav label[for="tab-about"],
+#tab-contact:checked ~ #secnav label[for="tab-contact"]{background:#fff;border-color:#8a6d3b;border-bottom-color:#f4f3f0;font-weight:600}
 .panel{display:none;padding:.15em 0 1em}
 #tab-stats:checked ~ #stats,
 #tab-sources:checked ~ #sources,
 #tab-corr:checked ~ #corrigenda,
-#tab-about:checked ~ #about{display:block}
+#tab-about:checked ~ #about,
+#tab-contact:checked ~ #contact{display:block}
 #meta h2{font-size:1.15em;margin:.15em 0 .4em}
 #meta h3{font-size:1em;margin:.85em 0 .2em}
 #meta table{border-collapse:collapse}
@@ -53,4 +55,13 @@ mark{background:#ffe58a}
 #corr h3{font-size:1em;margin:.75em 0 .15em}
 #corr p.lead,#corr p.note{margin:.35em 0}
 .ins{color:#555;font-size:.85em}#moreInc,#moreTit{display:inline-block;margin:.4em 0;padding:.25em .7em;font-size:.95em;cursor:pointer;background:#fff;border:1px solid #8a6d3b;color:#333}#moreInc:hover,#moreTit:hover{background:#f4efe6}
-@media print{#bar,#topnav,#secnav{display:none}body{background:#fff;font-size:10.5pt}.g{border:0}.panel{display:block!important}}
+#contact form{margin:.5em 0 0;max-width:32em}
+#contact label{display:block;margin:.55em 0 .15em}
+#contact input,#contact textarea{font:inherit;font-size:1em;width:100%;box-sizing:border-box;padding:.3em .5em;border:1px solid #ccc;background:#fff;color:#111}
+#contact textarea{min-height:8em;resize:vertical}
+#contact button[type=submit]{font-size:1em;margin-top:.7em;padding:.25em .7em;cursor:pointer;background:#fff;border:1px solid #8a6d3b;color:#333}
+#contact button[type=submit]:hover{background:#f4efe6}
+#contact button[type=submit]:disabled{opacity:.6;cursor:default}
+#contact .hp{position:absolute;left:-9999px}
+#contact-status{margin:.6em 0}
+@media print{#bar,#topnav,#secnav{display:none}body{background:#fff;font-size:10.5pt}.g{border:0}.panel{display:block!important}#contact form,#contact-status{display:none}}

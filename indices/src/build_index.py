@@ -10,7 +10,7 @@ Python 3 standard library only. Paths are resolved from this file's location.
 
 Layout (see README.md):
     template/  page.html (skeleton), style.css, app.js (script, with @@D@@ etc. data slots)
-    text/      about.html, sources.html, stats.html, corrigenda.html (the four panels)
+    text/      about.html, sources.html, stats.html, corrigenda.html, contact.html (the five panels)
     data/      JSON, one record per line: titles, incipits, inscriptions, link maps
 """
 import argparse
@@ -62,6 +62,7 @@ def build():
         "SOURCES": read_text(HERE / "text" / "sources.html"),
         "CORRIGENDA": read_text(HERE / "text" / "corrigenda.html"),
         "ABOUT": read_text(HERE / "text" / "about.html"),
+        "CONTACT": read_text(HERE / "text" / "contact.html"),
     }
     app = fill(read_text(HERE / "template" / "app.js"), data)
     parts = dict(text)
