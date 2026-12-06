@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="nicaea-c13-CIC83" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="en">Nicaea I, canon 13: Codex Iuris Canonici 1983, cc. 921–922 (Fontes witness CIC83)</title>
+        <title xml:lang="la" type="incipit">Christifideles qui versantur in periculo mortis</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fontes</publisher>
+        <pubPlace>local</pubPlace>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">The Fontes encoding of this file (markup, apparatus, and editorial notes) is released under CC BY 4.0. The source texts and editions it transcribes remain under their own terms.</licence>
+        </availability>
+        <date when="2026-11-27"/>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Codex Iuris Canonici</title>
+          <date when="1983">1983</date>
+          <biblScope>canones 921, 922</biblScope>
+          <note>Official text, transcribed from the user's file 1983CIC.docx / 1983CIC.txt, described as basically accurate.</note>
+          <note type="verification">Status: VERIFIED from that file.</note>
+        </bibl>
+        <listWit>
+          <witness xml:id="CIC83">Codex Iuris Canonici 1983, canons 921–922
+            <date>1983</date>
+          </witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Orthography, ligatures, and punctuation of the cited edition are retained. Typographic line breaks of the printed page are not encoded. Verification status is stated in the source description.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <creation>
+        <date>1983</date>
+      </creation>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-11-27">Encoded for the Fontes project from the verified witness list.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <body>
+      <div type="canon" n="921">
+        <head>Can. 921</head>
+        <p>§1. Christifideles qui versantur in periculo mortis, quavis ex causa procedenti, sacra communione per modum Viatici reficiantur.</p>
+        <p>§2. Etiamsi eadem die sacra communione refecti fuerint, valde tamen suadetur ut qui in vitae discrimen adducti sint, denuo communicent.</p>
+        <p>§3. Perdurante mortis periculo, commendatur ut sacra communio pluries, distinctis diebus, administretur.</p>
+      </div>
+      <div type="canon" n="922">
+        <head>Can. 922</head>
+        <p>Sanctum Viaticum infirmis ne nimium differatur; qui animarum curam gerunt sedulo advigilent, ut eodem infirmi plene sui compotes reficiantur.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="nicaea-c13-GR-ER" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="en">Nicaea I, canon 13: Gratian, Editio Romana 1582 (Fontes witness GR-ER)</title>
+        <title xml:lang="la" type="incipit">De his vero, qui recedunt ex corpore</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fontes</publisher>
+        <pubPlace>local</pubPlace>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">The Fontes encoding of this file (markup, apparatus, and editorial notes) is released under CC BY 4.0. The source texts and editions it transcribes remain under their own terms.</licence>
+        </availability>
+        <date when="2026-11-27"/>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Decretum Gratiani: emendatum et notationibus illustratum una cum glossis</title>
+          <pubPlace>Romae</pubPlace>
+          <publisher>in aedibus Populi Romani</publisher>
+          <date when="1582">1582</date>
+          <biblScope>C.26 q.6 c.9</biblScope>
+          <biblScope unit="page">1945–1946</biblScope>
+          <ptr target="https://digital.library.ucla.edu/catalog/ark:/21198/zz0014rx6c"/>
+          <note type="verification">Status: VERIFIED. Latin and the Correctores Romani note read from page images of the UCLA digital copy of the Editio Romana. Official text of Gratian for this project. The print abbreviates communione as cōmunione (nasal bar), here expanded.</note>
+        </bibl>
+        <listWit>
+          <witness xml:id="GR-ER">Gratian, Decretum, Editio Romana 1582 (official text)
+            <date>1582 (vulgate Decretum: mid-12th century; this edition 1582)</date>
+          </witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Orthography, ligatures, and punctuation of the cited edition are retained. Typographic line breaks of the printed page are not encoded. Verification status is stated in the source description.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <creation>
+        <date>1582 (vulgate Decretum: mid-12th century; this edition 1582)</date>
+      </creation>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-11-27">Encoded for the Fontes project from the verified witness list.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <body>
+      <div type="canon" n="C.26.q.6.c.9">
+        <note type="inscriptio">Item ex Nicæno concilio, c. 12.</note>
+        <head>Cura, &amp; probatione episcopi morientes reconcilientur. C. IX.</head>
+        <note type="marginal">Burc. l. 18. c. 6. Iuo p. 15. c. 31.</note>
+        <p>DE his vero, qui recedunt ex corpore, antiquæ legis regula obseruabitur etiam nunc: ita vt si forte quis recedit ex corpore, necessario vitæ suæ viatico non defraudetur. Quòd si desperatus aliquis recepta communione superuixerit; sit inter eos, qui sola oratione communicant. De omnibus enim his, qui à corpore recedunt, in tradendo eis communionem cura, &amp; probatio sit episcopi.</p>
+        <note type="correctores">Canon hic est ex prisca versione, quæ est in collectione Isidori: &amp; ibi est numero duodecimus. Græce tamen, &amp; apud Dionysium est 13.</note>
+      </div>
+    </body>
+  </text>
+</TEI>

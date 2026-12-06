@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="nicaea-c13-Prisc" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="en">Nicaea I, canon 13: Interpretatio quae dicitur Prisca (Fontes witness Prisc)</title>
+        <title xml:lang="la" type="incipit">De reconciliatione danda morientibus</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fontes</publisher>
+        <pubPlace>local</pubPlace>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">The Fontes encoding of this file (markup, apparatus, and editorial notes) is released under CC BY 4.0. The source texts and editions it transcribes remain under their own terms.</licence>
+        </availability>
+        <date when="2026-11-27"/>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <author>Cuthbert Hamilton Turner</author>
+          <title>Ecclesiae Occidentalis Monumenta Iuris Antiquissima</title>
+          <title type="short">EOMIA I.2</title>
+          <title type="sub">tomus I, fasciculi primi pars altera</title>
+          <pubPlace>Oxonii</pubPlace>
+          <publisher>e typographeo Clarendoniano</publisher>
+          <date when="1904">1904</date>
+          <biblScope unit="volume">I</biblScope>
+          <biblScope unit="part">2</biblScope>
+          <biblScope unit="canon">XII</biblScope>
+          <biblScope unit="page">131, 133</biblScope>
+          <ptr target="https://archive.org/details/ecclesiaeocciden01turn"/>
+          <note type="verification">Status: VERIFIED. Latin read from page images of the Internet Archive copy of this edition. This is Turner's Interpretatio quae dicitur Prisca, not the prisca versio named by the Correctores Romani (which is the Hispana/Isidorian text).</note>
+        </bibl>
+        <listWit>
+          <witness xml:id="Prisc">Interpretatio quae dicitur Prisca
+            <date>5th century</date>
+          </witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Orthography, ligatures, and punctuation of the cited edition are retained. Typographic line breaks of the printed page are not encoded. Verification status is stated in the source description.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <creation>
+        <date>5th century</date>
+      </creation>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-11-27">Encoded for the Fontes project from the verified witness list.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <body>
+      <div type="canon" n="12">
+        <head>XII De reconciliatione danda morientibus,</head>
+        <p>uetus et canonica lex custodietur in eis et nunc; si qui mori speratur, nouissimo iubamine uiatico non priuetur. si uero disperatus eucaristia promerita et oblatione percepta iterum ad superstes redeat, sit inter eos qui orationibus tantum communicant. omnino autem cuilibet morituro petenti sibi dari gratiam, episcopus cum probatione ei oblationem tradat.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

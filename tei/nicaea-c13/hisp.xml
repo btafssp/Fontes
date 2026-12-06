@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="nicaea-c13-Hisp" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="en">Nicaea I, canon 13: Collectio Hispana, from Turner's Interpretatio Isidori (Fontes witness Hisp)</title>
+        <title xml:lang="la" type="incipit">De his uero qui recedunt ex corpore</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fontes</publisher>
+        <pubPlace>local</pubPlace>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">The Fontes encoding of this file (markup, apparatus, and editorial notes) is released under CC BY 4.0. The source texts and editions it transcribes remain under their own terms.</licence>
+        </availability>
+        <date when="2026-11-27"/>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <author>Cuthbert Hamilton Turner</author>
+          <title>Ecclesiae Occidentalis Monumenta Iuris Antiquissima</title>
+          <title type="short">EOMIA I.2</title>
+          <title type="sub">tomus I, fasciculi primi pars altera</title>
+          <pubPlace>Oxonii</pubPlace>
+          <publisher>e typographeo Clarendoniano</publisher>
+          <date when="1904">1904</date>
+          <biblScope unit="volume">I</biblScope>
+          <biblScope unit="part">2</biblScope>
+          <biblScope unit="canon">XII [XIII] (Interpretatio Isidori)</biblScope>
+          <biblScope unit="page">219, 221</biblScope>
+          <ptr target="https://archive.org/details/ecclesiaeocciden01turn"/>
+        
+          <note type="verification">Status: text VERIFIED from Turner, EOMIA I.2, pp. 219, 221 (page images). Martínez Díez–Rodríguez page unreached. Clavis HO01.001.12. Some Hispana manuscripts prefix the rubric De excommunicatis a saeculo exeuntibus (Turner apparatus; Clavis); that rubric is not in Turner's main text and is not encoded as a heading here.</note>
+        </bibl>
+
+        <bibl>
+          <author>Gonzalo Martínez Díez</author>
+          <author>Félix Rodríguez</author>
+          <title>La colección canónica Hispana</title>
+          <biblScope unit="volume">3</biblScope>
+          <title type="sub">Concilios griegos y africanos</title>
+          <series>Monumenta Hispaniae Sacra, Series canonica 3</series>
+          <pubPlace>Madrid</pubPlace>
+          <date when="1982">1982</date>
+          <note>Best edition of the Collectio Hispana for the Greek councils (Clavis wiki). Volume identified; the page for this canon was not reached. The text encoded here is Turner's Interpretatio Isidori (the Hispana version of the canon), not Martínez Díez–Rodríguez.</note>
+        </bibl>
+        <listWit>
+          <witness xml:id="Hisp">Collectio Hispana / Interpretatio Isidori (text from Turner; Martínez Díez–Rodríguez page not reached)
+            <date>7th century</date>
+          </witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Orthography, ligatures, and punctuation of the cited edition are retained. Typographic line breaks of the printed page are not encoded. Verification status is stated in the source description.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <creation>
+        <date>7th century</date>
+      </creation>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-11-27">Encoded for the Fontes project from the verified witness list.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <body>
+      <div type="canon" n="12">
+        <head>XII [XIII]</head>
+        <p>De his uero qui recedunt ex corpore antiquae legis regula obseruabitur etiam nunc, ita ut si quis recedit ex corpore necessario uitae suae uiatico non defraudetur. quod si disperatus aliquis accepta communione superuixerit, sit inter illos qui oratione sola communicant. de omnibus tamen his qui ex corpore recedunt, in tradenda eis communione cura et probatio sit episcopi.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

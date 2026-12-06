@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="nicaea-c13-Caec" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="en">Nicaea I, canon 13: Interpretatio Caeciliani (Fontes witness Caec)</title>
+        <title xml:lang="la" type="incipit">De his qui in exitu possiti communionem requirunt</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fontes</publisher>
+        <pubPlace>local</pubPlace>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">The Fontes encoding of this file (markup, apparatus, and editorial notes) is released under CC BY 4.0. The source texts and editions it transcribes remain under their own terms.</licence>
+        </availability>
+        <date when="2026-11-27"/>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <author>Cuthbert Hamilton Turner</author>
+          <title>Ecclesiae Occidentalis Monumenta Iuris Antiquissima</title>
+          <title type="short">EOMIA I.2</title>
+          <title type="sub">tomus I, fasciculi primi pars altera</title>
+          <pubPlace>Oxonii</pubPlace>
+          <publisher>e typographeo Clarendoniano</publisher>
+          <date when="1904">1904</date>
+          <biblScope unit="volume">I</biblScope>
+          <biblScope unit="part">2</biblScope>
+          <biblScope unit="canon">XIII</biblScope>
+          <biblScope unit="page">130, 132</biblScope>
+          <ptr target="https://archive.org/details/ecclesiaeocciden01turn"/>
+          <note type="verification">Status: VERIFIED. Latin read from page images of the Internet Archive copy of this edition.</note>
+        </bibl>
+        <listWit>
+          <witness xml:id="Caec">Interpretatio Caeciliani (oldest Latin version in Turner)
+            <date>early 4th century (associated with Caecilian of Carthage, present at Nicaea 325)</date>
+          </witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Orthography, ligatures, and punctuation of the cited edition are retained. Typographic line breaks of the printed page are not encoded. Verification status is stated in the source description.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <creation>
+        <date>early 4th century (associated with Caecilian of Carthage, present at Nicaea 325)</date>
+      </creation>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-11-27">Encoded for the Fontes project from the verified witness list.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <body>
+      <div type="canon" n="13">
+        <head>XIII De his qui in exitu possiti communionem requirunt.</head>
+        <p>Circa eos qui incipiunt exire de seculo lex synodalis et antiqua seruabitur, ut si quis in ultimo constitutus communionem quesierit non eum tali uiatico debere fraudari. si autem desperatus a medicis et oblationis uel communionis sacre particeps factus sanitatem receperit et post hec uixerit, sit orans tantummodo cum his qui communicant, abstinens a communione se ipsum donec impleat tempus a magna synodo constitutum. postulantibus uero quibuslibet in fine suo communionem probabiliter episcopus dare debebit.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="nicaea-c13-relations" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Source relationships for Nicaea I, canon 13 (Fontes)</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fontes</publisher>
+        <pubPlace>local</pubPlace>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">The Fontes encoding of this file (markup, apparatus, and editorial notes) is released under CC BY 4.0. The source texts and editions it transcribes remain under their own terms.</licence>
+        </availability>
+        <date when="2026-11-27"/>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Relations drawn from the Fontes witness list, apparatus, inscriptions, Correctores' note, Clavis entries, and Editio Romana marginalia</title>
+          <note type="convention">In each relation, @active is the later or receiving witness and @passive is the earlier or purported source. Undirected comparisons use @mutual. Similarity of wording is never treated as proof of dependence; where only similarity is available, the type is "parallel text (dependence unproven)". Because TEI @type must be a single token, the typology is stored as @type (direct-quotation, adaptation, excerpt, parallel-text, indirect-transmission, uncertain-attribution) and the official label is repeated in @n. These relations are working suggestions for a transmission graph, not historical conclusions.</note>
+        </bibl>
+        <listWit>
+          <witness xml:id="Caec">Interpretatio Caeciliani (Turner, EOMIA I.2, pp. 130, 132)</witness>
+          <witness xml:id="Prisc">Interpretatio quae dicitur Prisca (Turner, EOMIA I.2, pp. 131, 133)</witness>
+          <witness xml:id="Ingil">Interpretatio codicis Ingilrami (Turner, EOMIA I.2, pp. 131, 133, can. xx)</witness>
+          <witness xml:id="DionI">Dionysiana I (Turner, EOMIA I.2, p. 267; Strewe 1931 not reached)</witness>
+          <witness xml:id="DionII">Dionysiana II (Turner, EOMIA I.2, p. 267)</witness>
+          <witness xml:id="Hisp">Collectio Hispana / Interpretatio Isidori (Turner, EOMIA I.2, pp. 219, 221; Martínez Díez–Rodríguez page not reached)</witness>
+          <witness xml:id="Trip">Collectio Tripartita, Clavis IT02.01.012 (unverified)</witness>
+          <witness xml:id="Burch">Burchard, Decretum 18.6, Clavis BU18.006 (unverified)</witness>
+          <witness xml:id="IvoD">Ivo, Decretum 15.31, Clavis ID15.031 (unverified)</witness>
+          <witness xml:id="GR1">Gratian, first recension (Winroth): this canon absent</witness>
+          <witness xml:id="GR-ER">Gratian, Editio Romana 1582, C.26 q.6 c.9, pp. 1945–1946 (official text)</witness>
+          <witness xml:id="GR-Fr">Gratian, Friedberg, CIC I, 1879, C.26 q.6 c.9, col. 1038 (non-critical edition)</witness>
+          <witness xml:id="CIC17">Codex Iuris Canonici 1917, cc. 864–865</witness>
+          <witness xml:id="CIC83">Codex Iuris Canonici 1983, cc. 921–922</witness>
+          <witness xml:id="CCEO">CCEO 1990, c. 708</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Evidence is taken from the encoded witness texts and from apparatus-hispana.xml, apparatus-dionysiana.xml, and apparatus-all.xml. Unverified witnesses (Trip, Burch, IvoD) appear only with @type "uncertain attribution" and are flagged. The first recension (GR1) was checked in Winroth (12 September 2026, pp. 763–766): C.26 q.6 c.9 is not present; no transmission edge is drawn for that absence.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-27">Relations compiled for the Fontes transmission graph of Nicaea I, can. 13.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="relations">
+        <head>Source relationships</head>
+        <p>The relations below are to be read with the witness list in the header. GR1 is listed among the witnesses because the locus was checked; it contributes no edge, because the canon is absent from the first recension. Convention: @active is the later or receiving witness; @passive is the earlier or purported source; undirected comparisons use @mutual.</p>
+        <listRelation>
+          <relation type="adaptation" n="adaptation" active="#DionII" passive="#DionI" cert="high">
+            <desc>DionII is the second recension of Dionysius's Latin of this canon, as edited by Turner on the same page (EOMIA 1904, p. 267). The encoded texts differ only in DionII's omission of uitae after exitum and in disperatus for desperatus (apparatus-dionysiana.xml). Confidence is high for the textual near-identity and for Turner's identification of the two recensions; this is not a new demonstration of historical dependence.</desc>
+          </relation>
+
+          <relation type="parallel-text" n="parallel text (dependence unproven)" mutual="#Caec #Prisc" cert="medium">
+            <desc>Both are early Latin versions of Nicaea c. 13, edited by Turner as distinct interpretationes. They share the three sense-units of the canon (viaticum for the dying; prayer-only communion if the person recovers; the bishop gives communion with care) but the wording is substantially different (apparatus-dionysiana.xml). Shared structure is not proof that one Latin version depends on the other.</desc>
+          </relation>
+
+          <relation type="parallel-text" n="parallel text (dependence unproven)" mutual="#Caec #DionI" cert="medium">
+            <desc>Caeciliana and Dionysiana I render the same three sense-units of Nicaea c. 13 in substantially different wording (apparatus-dionysiana.xml). Turner presents them as distinct interpretationes. Dependence of one Latin text on the other is unproven.</desc>
+          </relation>
+
+          <relation type="parallel-text" n="parallel text (dependence unproven)" mutual="#Prisc #DionI" cert="medium">
+            <desc>The Prisca and Dionysiana I likewise share the three sense-units but not the wording (apparatus-dionysiana.xml). Among tighter possible correspondences left bundled in the apparatus, rather than asserted as word-level matches, are etiam nunc ~ et nunc, probabiliter ~ cum probatione, and antiqua ~ uetus et canonica. Dependence unproven.</desc>
+          </relation>
+
+          <relation type="parallel-text" n="parallel text (dependence unproven)" mutual="#Hisp #DionI" cert="high">
+            <desc>Two distinct Latin traditions of the same canon. Hisp (and Gratian) begin De his uero qui recedunt and number the canon 12; Dionysius begins De his qui ad exitum uitae ueniunt and numbers it 13 (apparatus-all.xml). The Correctores Romani explicitly distinguish them: "Canon hic est ex prisca versione, quae est in collectione Isidori: et ibi est numero duodecimus. Graece tamen, et apud Dionysium est 13." That distinction is evidence that the versions were already recognized as different, not evidence that one derives from the other.</desc>
+          </relation>
+
+          <relation type="parallel-text" n="parallel text (dependence unproven)" mutual="#Hisp #Prisc" cert="high">
+            <desc>The Correctores' phrase "prisca versio … in collectione Isidori" refers to the Hispana/Isidorian text, not to Turner's Interpretatio quae dicitur Prisca. The encoded incipits and wording differ (Hisp: De his uero qui recedunt; Prisc: uetus et canonica lex … / nouissimo iubamine uiatico). The Correctores' note must not be read as identifying Hisp with Prisc. Dependence unproven.</desc>
+          </relation>
+
+          <relation type="parallel-text" n="parallel text (dependence unproven)" mutual="#Hisp #Caec" cert="medium">
+            <desc>Hispana-type text versus the oldest Latin version in Turner (Caeciliana). Same canon, different wording and incipit (apparatus-all.xml). Dependence of one Latin version on the other is unproven.</desc>
+          </relation>
+
+          <relation type="excerpt" n="excerpt" active="#GR-ER" passive="#Hisp" cert="medium">
+            <desc>The official vulgate text of C.26 q.6 c.9 belongs to the Hispana-type tradition, not the Dionysiana. Evidence: the inscription in GR-ER, "Item ex Nicaeno concilio, c. 12" (Hispana numbering); the Correctores' note, quoted above, attributing the canon to the prisca versio in the collectio Isidori, numbered 12; and the shared distinctive wording De his vero / uero qui recedunt ex corpore, with the three-part Hispana structure (apparatus-hispana.xml). The quotation is not verbatim against Turner's Isidori: GR-ER has forte (omitted in Hisp), enim for tamen, recepta for accepta, eos for illos, sola oratione for oratione sola, à for ex, tradendo for tradenda, and communionem for communione. Confidence is medium to high that Gratian's text is an excerpt of this tradition, and lower for any claim that the immediate exemplar was the Hispana itself. The canon is absent from the first recension (GR1); the formal source of the second-recension addition has not been identified here.</desc>
+          </relation>
+
+          <relation type="parallel-text" n="parallel text (dependence unproven)" mutual="#GR-ER #GR-Fr" cert="high">
+            <desc>Two editions of the same vulgate canon (C.26 q.6 c.9), not a medieval source relationship. Shared wording is expected. Substantive editorial differences (apparatus-hispana.xml) include tamen in Friedberg for enim in the Editio Romana, word order non defraudetur uiatico, and dando for tradendo. This is not a claim that Friedberg's 1879 text depends on the 1582 edition as its source (Friedberg used manuscripts and reprints the Correctores' note). Friedberg is flagged non-critical.</desc>
+          </relation>
+
+          <relation type="uncertain-attribution" n="uncertain attribution" active="#Trip" passive="#Hisp" cert="low">
+            <desc>FLAGGED UNVERIFIED. Clavis IT02.01.012 (MS loc. F76VAB) records a Hispana-type incipit, De his uero qui recedunt ex, explicit probatio sit episcopi, and title De excommunicatis a seculo exeuntibus, matching Hisp. The Latin has not been read, and no page of the Brett/Nowak edition has been seen. No dependence is asserted.</desc>
+          </relation>
+
+          <relation type="uncertain-attribution" n="uncertain attribution" active="#GR-ER" passive="#Trip" cert="low">
+            <desc>FLAGGED UNVERIFIED. The Tripartita is in general a known formal source of Gratian, and Clavis IT02.01.012 has the same Hispana-type incipit as C.26 q.6 c.9, so Trip is a possible intermediate for the second-recension addition. The wording was not verified. This is an uncertain attribution only, not a finding of dependence.</desc>
+          </relation>
+
+          <relation type="uncertain-attribution" n="uncertain attribution" active="#GR-ER" passive="#Burch" cert="low">
+            <desc>FLAGGED UNVERIFIED. The Editio Romana has the marginal Burc. l. 18. c. 6. Clavis BU18.006 records inscription Ex con. Niceno cap. 13 and incipit De his qui ad exitum ueniunt (Dionysiana type), not the Hispana incipit of GR-ER. The marginal is therefore at most a topical cross-reference to another version of the same Nicene canon. Burchard's Latin has not been read. The incipit already weighs against treating Burchard as the wording-source of C.26 q.6 c.9. No dependence is asserted.</desc>
+          </relation>
+
+          <relation type="uncertain-attribution" n="uncertain attribution" active="#GR-ER" passive="#IvoD" cert="low">
+            <desc>FLAGGED UNVERIFIED. The Editio Romana has the marginal Iuo p. 15. c. 31. Clavis ID15.031 records inscription Ex con. Niceno cap. 13 and the same Dionysiana-type incipit as Burchard (De his qui ad exitum ueniunt), not Gratian's Hispana-type wording. Ivo's Latin has not been read. As with Burchard, the marginal is a cross-reference, not evidence that Gratian quoted Ivo's Decretum for this text. No dependence is asserted.</desc>
+          </relation>
+
+          <relation type="adaptation" n="adaptation" active="#CIC83" passive="#CIC17" cert="high">
+            <desc>Direct comparison of two official codes, not mere thematic similarity. CIC 1983 c. 922 is nearly verbatim CIC 1917 c. 865 (Sanctum Viaticum infirmis ne nimium differatur; the later text has eodem for eo and small punctuation changes). CIC 1983 c. 921 §§1–3 is a rewording of 1917 c. 864 §§1–3 (per modum Viatici; suadetur / commendatur). This is the 1983 revision of the 1917 legislation.</desc>
+          </relation>
+
+          <relation type="parallel-text" n="parallel text (dependence unproven)" active="#CIC17" passive="#GR-ER" cert="low">
+            <desc>Observation only, not a claim that the 1917 Code quotes C.26 q.6 c.9. The Fontes project places the Code canons in a line of legislation on Viaticum. CIC 1917 c. 864 §3 and c. 865 use Viaticum / Sanctum Viaticum, the same lexical item as viatico in GR-ER (and uiatico in the earlier Latin versions). The modern formula Sanctum Viaticum infirmis ne nimium differatur is not a verbatim extract from Gratian. The Codes' in periculo mortis does not occur in GR-ER or in the earlier Latin of this canon. Shared vocabulary is not proof of textual dependence. One might also call the later legislation an adaptation of the duty to give Viaticum; that too would be an observation only.</desc>
+          </relation>
+
+          <relation type="parallel-text" n="parallel text (dependence unproven)" active="#CIC83" passive="#GR-ER" cert="low">
+            <desc>Observation only, as for CIC17. CIC 1983 c. 921 (per modum Viatici) and c. 922 (Sanctum Viaticum infirmis ne nimium differatur) share the Viaticum vocabulary with GR-ER's viatico, and c. 922 closely follows 1917 c. 865 rather than the Gratian wording. in periculo mortis is not in Gratian. No textual dependence on C.26 q.6 c.9 is claimed.</desc>
+          </relation>
+
+          <relation type="parallel-text" n="parallel text (dependence unproven)" active="#CCEO" passive="#GR-ER" cert="low">
+            <desc>Observation only. CCEO 1990 c. 708 concerns the duty to receive the Divine Eucharist in danger of death and at customary times, especially Easter. It does not use Viaticum and does not quote C.26 q.6 c.9. The shared theme of communion in peril of death, and the phrase in periculo mortis (also in the Latin Codes, not in Gratian), is not proof of dependence.</desc>
+          </relation>
+
+          <relation type="parallel-text" n="parallel text (dependence unproven)" mutual="#CCEO #CIC83" cert="low">
+            <desc>Observation only. CCEO c. 708 is the spreadsheet's parallel to CIC 1983 c. 921; there is no CCEO parallel to c. 922. The wording differs, and CCEO does not use Viaticum. No dependence is asserted.</desc>
+          </relation>
+
+          <relation type="adaptation" n="adaptation" active="#Prisc" passive="#Ingil" cert="medium">
+            <desc>Turner heads the Interpretatio quae dicitur Prisca as compiled from the Atticus version and the Codex Ingilrami in the fifth or sixth century (EOMIA I.2: "Ex interpretationibus Attici et codicis Ingilrami quinto uel sexto saeculo coagmentata"). The encoded texts of this canon both belong to the older wording with uetus et canonica lex, against the Dionysiana and the Hispana, but they are not identical (Ingil, EOMIA I.2, pp. 131, 133: De his autem qui in exitu sunt constituti … uiatici non fraudabitur; Prisc, same pages: uetus et canonica lex custodietur … uiatico non priuetur). Confidence is high that Turner asserts this source relationship for the Prisca as a version, and medium for the immediate derivation of this canon's wording.</desc>
+          </relation>
+          <relation type="parallel-text" n="parallel text (dependence unproven)" mutual="#Ingil #Caec" cert="medium">
+            <desc>Turner prints Ingil (can. xx) in parallel with Caec (can. XIII) on the opening EOMIA I.2, pp. 130–133. Both are Latin versions of the viaticum canon (Greek 13). They share the three sense-units but not the wording (Ingil: De his autem qui in exitu sunt constituti, uetus et canonica lex; Caec: Circa eos qui incipiunt exire de seculo lex synodalis et antiqua). Dependence of one text on the other is unproven.</desc>
+          </relation>
+          <relation type="parallel-text" n="parallel text (dependence unproven)" mutual="#Ingil #DionI" cert="medium">
+            <desc>Ingil (Turner, EOMIA I.2, pp. 131, 133) and Dionysiana I (EOMIA I.2, p. 267) render the same three sense-units of Nicaea c. 13 in different wording (apparatus-dionysiana.xml). Dependence unproven.</desc>
+          </relation>
+          <relation type="parallel-text" n="parallel text (dependence unproven)" mutual="#Ingil #Hisp" cert="medium">
+            <desc>Ingil belongs to the older Latin wording (uetus et canonica lex; in exitu). Hisp begins De his uero qui recedunt and uses antiquae legis regula (apparatus-all.xml). Same canon, different tradition. Dependence unproven.</desc>
+          </relation>
+        </listRelation>
+      </div>
+    </body>
+  </text>
+</TEI>

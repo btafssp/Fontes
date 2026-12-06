@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="nicaea-c13-DionII" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="en">Nicaea I, canon 13: Dionysiana II (Fontes witness DionII)</title>
+        <title xml:lang="la" type="incipit">De his qui ad exitum ueniunt</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fontes</publisher>
+        <pubPlace>local</pubPlace>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">The Fontes encoding of this file (markup, apparatus, and editorial notes) is released under CC BY 4.0. The source texts and editions it transcribes remain under their own terms.</licence>
+        </availability>
+        <date when="2026-11-27"/>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <author>Cuthbert Hamilton Turner</author>
+          <title>Ecclesiae Occidentalis Monumenta Iuris Antiquissima</title>
+          <title type="short">EOMIA I.2</title>
+          <title type="sub">tomus I, fasciculi primi pars altera</title>
+          <pubPlace>Oxonii</pubPlace>
+          <publisher>e typographeo Clarendoniano</publisher>
+          <date when="1904">1904</date>
+          <biblScope unit="volume">I</biblScope>
+          <biblScope unit="part">2</biblScope>
+          <biblScope unit="canon">XIII (Interpretatio Dionysii II)</biblScope>
+          <biblScope unit="page">267</biblScope>
+          <ptr target="https://archive.org/details/ecclesiaeocciden01turn"/>
+          <note type="verification">Status: VERIFIED. Latin read from the page image of Turner, EOMIA I.2, p. 267.</note>
+        </bibl>
+        <listWit>
+          <witness xml:id="DionII">Collectio Dionysiana II (Turner's Interpretatio Dionysii II)
+            <date>early 6th century</date>
+          </witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Orthography, ligatures, and punctuation of the cited edition are retained. Typographic line breaks of the printed page are not encoded. Verification status is stated in the source description.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <creation>
+        <date>early 6th century</date>
+      </creation>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-11-27">Encoded for the Fontes project from the verified witness list.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <body>
+      <div type="canon" n="13">
+        <head>XIII De his qui communionem tempore mortis exposcunt.</head>
+        <p>De his qui ad exitum ueniunt etiam nunc lex antiqua regularisque seruabitur, ita ut si quis egreditur e corpore ultimo et necessario uiatico minime priuetur. quod si disperatus et consecutus communionem oblationisque particeps factus iterum conualuerit, sit inter eos qui communionem orationis tantummodo consequuntur. generaliter autem omni cuilibet in exitu posito et poscenti sibi communionis gratiam tribui episcopus probabiliter ex oblatione dare debebit.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

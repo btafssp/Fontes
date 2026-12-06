@@ -1,0 +1,32 @@
+# eXist-db runtime (install separately; the Jetty context is rendered from config/fontes.xml.template)
+exist/
+# Python
+.venv/
+__pycache__/
+*.pyc
+# Build output (rebuild with scripts/compile-nicaea-c13.sh)
+output/*.pdf
+output/*.tex
+*.aux
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.auxlock
+# Logs
+logs/
+*.log
+# macOS
+.DS_Store
+# Secrets
+.admin-password
+*.token
+.env
+# Generated from tei/ by scripts/sync-web-data.sh
+web/data/
+# Local backups and private files
+indices/archive/
+corpus/DCA8981_Revised_Texts_Chronological.xlsx
+# Downloaded by scripts/setup.sh
+schema/tei_all.rng

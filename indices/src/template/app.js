@@ -1,0 +1,152 @@
+var D=@@D@@;
+var CANON={"X":1,"VI":1,"Clem.":1,"Extrav. Io. XXII":1,"Extrav. comm.":1};
+var INC=@@INC@@;
+var GBASE="https://droitromain.univ-grenoble-alpes.fr/Corpus/";
+var INS=@@INS@@;
+var CIV=@@CIV@@;
+var MGHBASE="https://geschichte.digitale-sammlungen.de/decretum-gratiani/kapitel/";var ITBASE="https://www.intratext.com/ixt/lat0833/";var MG=@@MG@@;var IT=@@IT@@;var RX=@@RX@@;function mghURL(l){return MG[l]?MGHBASE+MG[l]:"";}function itURL(l){return IT[l]?ITBASE+IT[l]:"";}
+function fold(s){s=String(s).toLowerCase().replace(/æ|ǽ/g,"ae").replace(/œ/g,"oe");s=s.normalize("NFD").replace(/[\u0300-\u036f]/g,"");s=s.replace(/v/g,"u").replace(/j/g,"i");return s.replace(/[^a-z0-9]+/g," ").replace(/^ +| +$/g,"");}
+var H=D.map(function(g){var t=[g[0]],a=[],o=[],l=[];g[1].forEach(function(p){a=a.concat(p[2]);o=o.concat(p[3]).concat(p[6]);if(p[7])t.push(p[7]);if(p[8]&&p[8].q)t.push(p[8].q);if(p[8]&&p[8].items)p[8].items.forEach(function(it){t.push(it.rubric||"");});if(p[9]&&p[9].vulg)t.push(p[9].vulg);l.push(p[1]);});
+ var ft=fold(t.join(" | ")),fa=fold(a.join(" | ")),fo=fold(o.join(" | ")),fl=fold(l.join(" | "));
+ return {title:fold(g[0]),t:" "+ft+" ",a:" "+fa+" ",o:" "+fo+" ",l:" "+fl+" ",all:" "+[ft,fa,fo,fl].join(" | ")+" "};});
+var GK={};D.forEach(function(g,i){g[1].forEach(function(p){GK[p[1]]=i;});});
+
+var CIVIL={"Inst.":1,"Dig.":1,"Cod.":1,"Nov.":1,"Edicta":1,"App.":1};
+function incCode(l){if(l.indexOf("C.")===0||l.indexOf("D.")===0)return "Decretum";if(l.indexOf("Extrav. Io")===0)return "Extrav. Io. XXII";if(l.indexOf("Extrav. comm")===0)return "Extrav. comm.";return l.split(" ")[0];}
+function titleKey(l){var m=l.match(/^(Inst\.|Dig\.|Cod\.) \d+\.\d+/);if(m)return m[0];m=l.match(/^(Nov\.|Edicta|App\.) \d+/);if(m)return m[0];return l.replace(/\.\d+$/,"");}
+function incGroup(l){var k=titleKey(l);return GK.hasOwnProperty(k)?GK[k]:-1;}
+function incFilter(c,f){if(!f)return true;if(f==="canon")return !!CANON[c]||c==="Decretum";if(f==="civil")return !!CIVIL[c];return c===f;}
+/* Unified incipit records: canon INC[i] and civil CIV[j]. IH holds " folded-haystack ". */
+var IREC=[], IH=[];
+function addRec(kind,i,inc,ins,locs){var hay=" "+fold(inc)+(ins?" "+fold(ins):"")+" ";if(kind==="c"&&locs){for(var r=0;r<locs.length;r++){if(RX[locs[r]])hay+=" "+fold(RX[locs[r]])+" ";}}IREC.push({k:kind,i:i,inc:inc,ins:ins||"",loc:locs});IH.push(hay);}
+INC.forEach(function(e,i){addRec("c",i,e[0],"",e[4]);});
+CIV.forEach(function(e,j){addRec("v",j,e[0],e[1]?INS[e[1]]:"",[e[2]]);});
+/* Token index: words of length >=3 (and 2-digit numbers). */
+var TOK={};
+function indexTok(hay,id){var seen={},w=hay.split(" "),i,t;for(i=0;i<w.length;i++){t=w[i];if(!t)continue;if(t.length<3&&!/^\d+$/.test(t))continue;if(seen[t])continue;seen[t]=1;if(TOK[t])TOK[t].push(id);else TOK[t]=[id];}}
+IH.forEach(indexTok);
+function tokList(t){var acc=[],seen={},k,list,j,id;for(k in TOK){if(k.indexOf(t)===0){list=TOK[k];for(j=0;j<list.length;j++){id=list[j];if(!seen[id]){seen[id]=1;acc.push(id);}}}}return acc;}
+function rarest(toks){var best=null,bn=1e9,i,t,p;for(i=0;i<toks.length;i++){t=toks[i];if(t.length<3&&!/^\d+$/.test(t))continue;p=tokList(t);if(!p.length)return [];if(p.length<bn){bn=p.length;best=p;}}return best;}
+function findInc(raw,f){var q=fold(raw);if(q.length<2||/^coll(atio)? /.test(q))return [];var toks=q.split(" "),cand=rarest(toks),out=[],i,id,ih,r,ls,rec,all,k;
+  var scan=cand||null;
+  var N=scan?scan.length:IREC.length;
+  for(i=0;i<N;i++){id=scan?scan[i]:i;ih=IH[id];r=-1;
+    if(ih.indexOf(" "+q+" ")>=0){var at=ih.indexOf(" "+q+" ");r=at<=1?0:2;}
+    else if(ih.indexOf(" "+q)===0||ih.indexOf(" "+q)>=0&&q.length>=3){r=(ih.indexOf(" "+q)===0)?1:2;}
+    else if(toks.length>1&&q.length>=4){all=true;for(k=0;k<toks.length;k++){if(ih.indexOf(" "+toks[k])<0){all=false;break;}}if(all)r=3;}
+    if(r<0)continue;
+    rec=IREC[id];
+    ls=rec.loc.filter(function(l){return incFilter(incCode(l),f);});
+    if(!ls.length)continue;
+    out.push([r,id,ls]);}
+  out.sort(function(a,b){return a[0]-b[0]||(IH[a[1]]<IH[b[1]]?-1:IH[a[1]]>IH[b[1]]?1:0);});
+  return out;}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+function inFilter(c,f){if(!f)return true;if(f==="canon")return !!CANON[c];if(f==="civil")return !CANON[c];return c===f;}
+function score(h,q,toks){var s=0;if(h.title.indexOf(q)>=0)s+=4;if(h.a.indexOf(q)>=0)s+=3;if(h.l.indexOf(q)>=0)s+=2;
+ var ws=true;toks.forEach(function(k){if((h.t+h.a).indexOf(" "+k)<0)ws=false;});if(ws)s+=2;return s;}
+function placeHTML(p){var s='';var ab=p[2].filter(Boolean).map(esc).join("; "),vr=p[3].filter(Boolean).map(esc).join(" · "),alt=p[6].filter(Boolean).map(esc).join("; ");
+   s+='<div class="pl"><span class="loc">'+esc(p[1])+(p[5]?' <span class="flag" title="'+esc(p[5])+'">⚑</span>':'')+'</span>';
+   if(ab)s+=' <span class="ab"><i>'+ab+'</i></span>';
+   if(p[7])s+=' <span class="var">['+esc(p[7])+']</span>';
+   if(alt)s+=' <span class="var">(Reno: '+alt+')</span>';
+   if(vr)s+=' <span class="var">· '+vr+'</span>';
+   if(p[8]){var A=p[8];
+    if(A.items&&A.items.length){A.items.forEach(function(it){var cdisp=it.const==="8J"?"8, Iusiurandum":(it.const||"");
+     s+=' <span class="auth">Auth. Coll. '+esc(it.coll)+' <i>'+esc(it.rubric)+'</i>'+(cdisp?' (const. '+esc(cdisp)+')':'')+'</span>';});}
+    if(A.flag==="extravagans")s+=' <span class="auth">extravagans of the Authenticum'+(A.const?' (Auth. const. '+esc(A.const)+')':'')+'</span>';
+    if(A.flag==="not-in-auth")s+=' <span class="auth">not in the Authenticum</span>';
+    if(A.note)s+=' <span class="var">'+esc(A.note)+'</span>';}
+   if(p[9]&&p[9].vulg)s+=' <span class="var">vulg. <i>'+esc(p[9].vulg)+'</i> ('+esc(p[9].cite)+')</span>';
+   if(p[4])s+=' <a class="l" href="'+esc(p[4])+'" target="_blank" rel="noopener">Grenoble ↗</a>';
+   s+='</div>'; return s;}
+function grpHTML(gi,f){var g=D[gi],s='<div class="g"><h3>'+esc(g[0])+'</h3>';
+  g[1].filter(function(p){return inFilter(p[0],f);}).forEach(function(p){s+=placeHTML(p);});return s+'</div>';}
+function incHTML(hit){var rec=IREC[hit[1]],s='<div class="inc">';
+  if(rec.k==="c"){var e=INC[rec.i],fl=e[3]||"";
+    var disp=e[0];for(var ri=0;ri<(hit[2]||[]).length;ri++){if(RX[hit[2][ri]]){disp=RX[hit[2][ri]];break;}}
+    s+='<i class="ab">'+esc(disp)+'</i>'+(e[1]?'<sup>'+esc(e[1])+'</sup>':'')+(fl.indexOf("v")>=0?' <span class="var">(v)</span>':'')+(fl.indexOf("p")>=0?' <span class="var" title="palea (Friedberg: asterisked or bracketed chapter)">(palea)</span>':'')+' ';
+    hit[2].forEach(function(l,k){var gi=incGroup(l);if(k)s+=' · ';s+='<span class="loc">'+esc(l)+(fl.indexOf("U")>=0?' ult.':'')+'</span>';
+     if(gi>=0)s+=' <a href="#" class="gl" data-g="'+gi+'">'+esc(D[gi][0])+'</a>';
+     var mu=mghURL(l);if(mu)s+=' <a class="l" href="'+mu+'" target="_blank" rel="noopener">Friedberg (MGH)</a>';
+     var iu=itURL(l);if(iu)s+=' <a class="l" href="'+iu+'" target="_blank" rel="noopener">IntraText</a>';});
+    if(e[2])s+=' <span class="var">['+esc(e[2])+']</span>';
+    if(e[5])s+=' <span class="var">(v; '+e[5].map(esc).join(", ")+')</span>';
+    if(fl.indexOf("S")>=0||fl.indexOf("U")>=0)s+=' <span class="var" title="from the per-collection index only">†</span>';
+  }else{var v=CIV[rec.i];
+    s+='<i class="ab">'+esc(v[0])+'</i> ';
+    hit[2].forEach(function(l,k){var gi=incGroup(l);if(k)s+=' · ';s+='<span class="loc">'+esc(l)+'</span>';
+     if(gi>=0)s+=' <a href="#" class="gl" data-g="'+gi+'">'+esc(D[gi][0])+'</a>';});
+    if(rec.ins)s+=' <span class="ins">'+esc(rec.ins)+'</span>';
+    if(v[3])s+=' <a class="l" href="'+esc(GBASE+v[3])+'" target="_blank" rel="noopener">Grenoble ↗</a>';
+  }
+  return s+'</div>';}
+var grpOnly=-1, titShown=80, incShown=80;
+function render(){var raw=document.getElementById("q").value,f=document.getElementById("coll").value,q=fold(raw),res=document.getElementById("res"),info=document.getElementById("info");
+ if(grpOnly>=0){res.innerHTML='<p><a href="#" id="back">\u2190 back to results</a></p>'+grpHTML(grpOnly,"");info.textContent="title group";return;}
+ if(!q&&!showAll){res.innerHTML="";info.textContent="";return;}
+ var toks=q?q.split(" "):[],hits=[],collQ=/^coll(atio)? /.test(q);
+ for(var i=0;i<D.length;i++){var h=H[i];var ok=true;
+  if(q){if(collQ){ok=h.all.indexOf(q)>=0;}else if(h.all.indexOf(q)<0){toks.forEach(function(k){if(h.all.indexOf(k)<0)ok=false;});}}
+  if(!ok)continue;
+  var pl=D[i][1].filter(function(p){return inFilter(p[0],f);});if(!pl.length)continue;
+  hits.push([q?score(h,q,toks):0,i,pl]);}
+ hits.sort(function(a,b){return b[0]-a[0]||(H[a[1]].title<H[b[1]].title?-1:1);});
+ var tLim=showAll?5000:titShown,out=[],n=0;
+ hits.slice(0,tLim).forEach(function(x){var g=D[x[1]],s='<div class="g"><h3>'+esc(g[0])+'</h3>';
+  x[2].forEach(function(p){n++;s+=placeHTML(p);});
+  out.push(s+'</div>');});
+ var ih=showAll?[]:findInc(raw,f),io=[];
+ ih.slice(0,incShown).forEach(function(x){io.push(incHTML(x));});
+ var html="";
+ if(q&&!showAll)html+='<h2 class="sec">Titles ('+hits.length+')</h2>';
+ html+=(out.join("")||(q&&!showAll?'<p class="var">No title found.</p>':'<p>No title found.</p>'));
+ if(!showAll&&hits.length>tLim)html+='<p><button type="button" id="moreTit">Show more titles ('+(hits.length-tLim)+' remaining)</button></p>';
+ if(q&&!showAll){html+='<h2 class="sec">Incipits ('+ih.length+')</h2>'+(io.join("")||'<p class="var">No incipit found.</p>');
+  if(ih.length>incShown)html+='<p><button type="button" id="moreInc">Show more incipits ('+(ih.length-incShown)+' remaining)</button></p>';}
+ res.innerHTML=html;
+ info.textContent=hits.length+" title"+(hits.length==1?"":"s")+(hits.length>tLim?" (first "+tLim+" shown)":"")+(showAll?"":"; "+ih.length+" incipit"+(ih.length==1?"":"s")+(ih.length>incShown?" (first "+incShown+" shown)":""));}
+var showAll=false;
+document.getElementById("q").addEventListener("input",function(){showAll=false;grpOnly=-1;titShown=80;incShown=80;render();});
+document.getElementById("res").addEventListener("click",function(ev){var t=ev.target;if(t.classList&&t.classList.contains("gl")){ev.preventDefault();grpOnly=+t.getAttribute("data-g");render();window.scrollTo(0,0);}else if(t.id==="back"){ev.preventDefault();grpOnly=-1;render();}else if(t.id==="moreInc"){ev.preventDefault();incShown+=200;render();}else if(t.id==="moreTit"){ev.preventDefault();titShown+=200;render();}});
+document.getElementById("coll").addEventListener("change",function(){grpOnly=-1;titShown=80;incShown=80;render();});
+document.getElementById("clr").addEventListener("click",function(){document.getElementById("q").value="";showAll=false;grpOnly=-1;titShown=80;incShown=80;render();document.getElementById("q").focus();});
+document.getElementById("all").addEventListener("click",function(){document.getElementById("q").value="";showAll=true;grpOnly=-1;render();});
+
+
+(function(){
+  var map={stats:"tab-stats",sources:"tab-sources",corrigenda:"tab-corr",about:"tab-about",corr:"tab-corr"};
+  var tabIds=["tab-about","tab-sources","tab-stats","tab-corr"];
+  function focusQ(){
+    try{var q=document.getElementById("q"); if(q&&q.focus) q.focus();}catch(e){}
+  }
+  function closePanel(){
+    tabIds.forEach(function(id){try{var el=document.getElementById(id); if(el) el.checked=false;}catch(e){}});
+    try{if(location.hash){history.replaceState(null,"",location.pathname+location.search);}}catch(e){}
+    focusQ();
+  }
+  function applyHash(){
+    try{
+      var h=(location.hash||"").replace(/^#/,"");
+      var id=map[h]||((h.indexOf("src-")===0)?"tab-sources":null);
+      var el=id&&document.getElementById(id);
+      if(el) el.checked=true;
+    }catch(e){}
+  }
+  applyHash();
+  try{window.addEventListener("hashchange",applyHash);}catch(e){}
+  try{document.addEventListener("keydown",function(ev){if(ev.key==="Escape"||ev.key==="Esc") closePanel();});}catch(e){}
+  try{
+    var nav=document.getElementById("secnav");
+    if(nav) nav.addEventListener("click",function(ev){
+      var t=ev.target, lab=t;
+      if(t && t.closest) lab=t.closest("label");
+      else if(t && t.tagName!=="LABEL" && t.parentNode) lab=t.parentNode;
+      if(!lab||lab.tagName!=="LABEL")return;
+      var id=lab.getAttribute("for"), el=id&&document.getElementById(id);
+      if(el&&el.checked){ev.preventDefault(); closePanel();}
+    });
+  }catch(e){}
+  try{var clr=document.getElementById("clr"); if(clr) clr.addEventListener("click",closePanel);}catch(e){}
+  window.closeIndexPanel=closePanel;
+})();

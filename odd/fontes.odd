@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="teipublisher_odds.xsd"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:pb="http://teipublisher.com/1.0" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Fontes
+          <desc>Parallel-segmentation apparatus: marked lemmas with superscript numbers in the text, and a conventional numbered apparatus below.</desc>
+        </title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fontes</publisher>
+        <availability>
+          <licence target="https://www.gnu.org/licenses/gpl-3.0.en.html">Code, including this ODD customization: GNU General Public License v3.0 (GPL-3.0).</licence>
+          <licence target="https://creativecommons.org/licenses/by/4.0/">Fontes encodings and compiled data: CC BY 4.0. The source texts and editions remain under their own terms.</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Customization of teipublisher.odd for the Fontes Nicaea I, c. 13 edition.</p>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc>
+      <change when="2026-11-27">Initial Fontes apparatus ODD.</change>
+      <change when="2026-11-27">Numbered lemma marks in the text and a conventional apparatus below; popovers removed.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <schemaSpec start="TEI teiCorpus" ident="fontes" source="teipublisher.odd">
+        <elementSpec ident="app" mode="change">
+          <model predicate="$parameters?mode=('toc', 'breadcrumb')" behaviour="inline">
+            <param name="content" value="lem"/>
+          </model>
+          <model output="web" behaviour="pass-through" cssClass="fontes-lem">
+            <desc>Lemma marked in the running text with a superscript number linking to the apparatus entry. An empty lemma (addition) is shown as a caret.</desc>
+            <param name="n" value="string(count(preceding::app) + 1)"/>
+            <param name="content" value="if (normalize-space(lem)) then lem else '&#x2038;'"/>
+            <pb:template xmlns="" xml:space="preserve"><span class="fontes-lem" id="app-[[n]]"><span class="fontes-lem-text">[[content]]</span><sup class="fontes-app-n"><a href="#n-[[n]]">[[n]]</a></sup></span></pb:template>
+          </model>
+          <model behaviour="inline">
+            <param name="content" value="lem"/>
+          </model>
+        </elementSpec>
+        <elementSpec ident="div" mode="change">
+          <model output="web" predicate="@type='apparatus'" behaviour="pass-through" cssClass="fontes-app-div">
+            <desc>Running text, then a numbered critical apparatus for every app in this division.</desc>
+            <param name="content" value="node()"/>
+            <param name="notes" value="for $a in .//app let $n := string(count($a/preceding::app) + 1) let $lemTxt := normalize-space($a/lem) let $lemWit := string-join(for $w in tokenize(normalize-space($a/lem/@wit), '\s+') return replace($w, '^#', ''), ' ') let $type := string($a/@type) let $xhtml := 'http://www.w3.org/1999/xhtml' let $rds := for $r in $a/rdg let $wits := string-join(for $w in tokenize(normalize-space($r/@wit), '\s+') return replace($w, '^#', ''), ' ') return element {QName($xhtml, 'span')} { attribute class { 'fontes-app-rdg' }, if (not(normalize-space($r))) then (element {QName($xhtml, 'span')} { attribute class { 'fontes-app-type' }, 'om.' }, text { concat(' ', $wits) }) else if ($type = 'addition') then (element {QName($xhtml, 'span')} { attribute class { 'fontes-app-type' }, 'add.' }, text { concat(' ', normalize-space($r), ' ', $wits) }) else text { concat(normalize-space($r), ' ', $wits) } } return element {QName($xhtml, 'div')} { attribute class { 'fontes-app-entry' }, attribute id { concat('n-', $n) }, element {QName($xhtml, 'a')} { attribute class { 'fontes-app-n' }, attribute href { concat('#app-', $n) }, $n }, text { ' ' }, if ($lemTxt) then (element {QName($xhtml, 'span')} { attribute class { 'fontes-app-lemma' }, $lemTxt }, text { ' ' }) else (), text { concat($lemWit, '] ') }, $rds[1], for $rd in $rds[position() gt 1] return (text { '; ' }, $rd) }"/>
+            <pb:template xmlns="" xml:space="preserve"><div class="fontes-app-div">
+<div class="fontes-text">[[content]]</div>
+<div class="fontes-critapp">
+<div class="fontes-critapp-head">Apparatus</div>
+[[notes]]
+</div>
+</div></pb:template>
+          </model>
+          <model predicate="@type='clause'" behaviour="block" cssClass="fontes-clause"/>
+          <model predicate="@type='codification'" behaviour="block" cssClass="fontes-codification"/>
+          <model predicate="parent::body or parent::front or parent::back" behaviour="section"/>
+          <model behaviour="block"/>
+        </elementSpec>
+      </schemaSpec>
+    </body>
+  </text>
+</TEI>

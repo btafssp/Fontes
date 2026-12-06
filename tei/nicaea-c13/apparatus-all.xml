@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?teipublisher odd="fontes.odd"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="nicaea-c13-apparatus-all" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="en">Nicaea I, can. 13: clause-level alignment of all eight ancient Latin witnesses</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fontes</publisher>
+        <pubPlace>local</pubPlace>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">The Fontes encoding of this file (markup, apparatus, and editorial notes) is released under CC BY 4.0. The source texts and editions it transcribes remain under their own terms.</licence>
+        </availability>
+        <date when="2026-11-27"/>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Clause-level alignment of all eight ancient Latin witnesses of Nicaea I, can. 13</title>
+          <note type="verification">Base text (lem): GR-ER (Editio Romana 1582, official). The eight witnesses are Hisp, GR-ER, GR-Fr, Caec, Prisc, Ingil, DionI, and DionII, as encoded in this directory. Because the material falls into two Latin traditions (Hispana/Gratian and the older/Dionysiana versions), this file is aligned by the three sense-units of the canon, not at word level. Word-level detail for each tradition is in apparatus-hispana.xml and apparatus-dionysiana.xml. A CollateX word-level alignment of all seven was computed and then set aside: it paired unrelated phrases across the two traditions.</note>
+        </bibl>
+        <listWit>
+          <witness xml:id="GR-ER">Gratian, Editio Romana 1582 (official text; base)</witness>
+          <witness xml:id="GR-Fr">Gratian, Friedberg, CIC I, 1879, col. 1038 (non-critical)</witness>
+          <witness xml:id="Hisp">Collectio Hispana / Interpretatio Isidori (Turner)</witness>
+          <witness xml:id="DionI">Dionysiana I (Turner)</witness>
+          <witness xml:id="DionII">Dionysiana II (Turner)</witness>
+          <witness xml:id="Caec">Interpretatio Caeciliani (Turner)</witness>
+          <witness xml:id="Prisc">Interpretatio quae dicitur Prisca (Turner)</witness>
+          <witness xml:id="Ingil">Interpretatio codicis Ingilrami (Turner, EOMIA I.2, pp. 131, 133)</witness>
+          <witness xml:id="CIC17">Codex Iuris Canonici 1917, cc. 864–865 (codification layer only)</witness>
+          <witness xml:id="CIC83">Codex Iuris Canonici 1983, cc. 921–922 (codification layer only)</witness>
+          <witness xml:id="CCEO">CCEO 1990, c. 708 (codification layer only)</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Alignments were first computed by CollateX 2.3 (Python), then checked against the encoded witness texts (those texts were read from verified page images) and corrected by hand. They are working suggestions for an apparatus, not historical conclusions about dependence, recension, or priority.</p>
+        <p>Normalization was used only to compute the alignment: u/v, i/j, ae-ligature, case, and punctuation. All readings below keep the original spelling of the source edition.</p>
+        <p>The apparatus uses parallel segmentation. @type on each app is addition, omission, substitution, or orthographic (spelling-only). Typographic line breaks are not encoded.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-27">Apparatus compiled from CollateX 2.3 output and hand-corrected against the Fontes TEI witnesses.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <body>
+      <div type="apparatus" n="all-ancient">
+        <div type="clause" n="1">
+          <p>
+            <app type="substitution">
+              <lem wit="#GR-ER">DE his vero, qui recedunt ex corpore, antiquæ legis regula obseruabitur etiam nunc: ita vt si forte quis recedit ex corpore, necessario vitæ suæ viatico non defraudetur.</lem>
+              <rdg wit="#GR-Fr">De his uero, qui recedunt ex corpore, antiquae legis regula obseruabitur etiam nunc ita, ut, si forte quis recedit ex corpore, necessario uitae suae non defraudetur uiatico.</rdg>
+              <rdg wit="#Hisp">De his uero qui recedunt ex corpore antiquae legis regula obseruabitur etiam nunc, ita ut si quis recedit ex corpore necessario uitae suae uiatico non defraudetur.</rdg>
+              <rdg wit="#DionI">De his qui ad exitum uitae ueniunt etiam nunc lex antiqua regularisque seruabitur, ita ut si quis egreditur e corpore ultimo et necessario uiatico minime priuetur.</rdg>
+              <rdg wit="#DionII">De his qui ad exitum ueniunt etiam nunc lex antiqua regularisque seruabitur, ita ut si quis egreditur e corpore ultimo et necessario uiatico minime priuetur.</rdg>
+              <rdg wit="#Caec">Circa eos qui incipiunt exire de seculo lex synodalis et antiqua seruabitur, ut si quis in ultimo constitutus communionem quesierit non eum tali uiatico debere fraudari.</rdg>
+              <rdg wit="#Prisc">uetus et canonica lex custodietur in eis et nunc; si qui mori speratur, nouissimo iubamine uiatico non priuetur.</rdg>
+              <rdg wit="#Ingil">De his autem qui in exitu sunt constituti, uetus et canonica lex in eis seruabitur et nunc. itaque si quis in exitu fuerit constitutus nouissimi et necessarii uiatici non fraudabitur.</rdg>
+            </app>
+          </p>
+        </div>
+        <div type="clause" n="2">
+          <p>
+            <app type="substitution">
+              <lem wit="#GR-ER">Quòd si desperatus aliquis recepta communione superuixerit; sit inter eos, qui sola oratione communicant.</lem>
+              <rdg wit="#GR-Fr">Quod si desperatus aliquis recepta communione superuixerit, sit inter eos, qui sola oratione communicant.</rdg>
+              <rdg wit="#Hisp">quod si disperatus aliquis accepta communione superuixerit, sit inter illos qui oratione sola communicant.</rdg>
+              <rdg wit="#DionI">quod si desperatus et consecutus communionem oblationisque particeps factus iterum conualuerit, sit inter eos qui communionem orationis tantummodo consequuntur.</rdg>
+              <rdg wit="#DionII">quod si disperatus et consecutus communionem oblationisque particeps factus iterum conualuerit, sit inter eos qui communionem orationis tantummodo consequuntur.</rdg>
+              <rdg wit="#Caec">si autem desperatus a medicis et oblationis uel communionis sacre particeps factus sanitatem receperit et post hec uixerit, sit orans tantummodo cum his qui communicant, abstinens a communione se ipsum donec impleat tempus a magna synodo constitutum.</rdg>
+              <rdg wit="#Prisc">si uero disperatus eucaristia promerita et oblatione percepta iterum ad superstes redeat, sit inter eos qui orationibus tantum communicant.</rdg>
+              <rdg wit="#Ingil">si autem dispectus communionem fuerit consecutus et eucharistiam sumpserit, postea uero inter uiuos fuerit inuentus, erit communicans orationi solae.</rdg>
+            </app>
+          </p>
+        </div>
+        <div type="clause" n="3">
+          <p>
+            <app type="substitution">
+              <lem wit="#GR-ER">De omnibus enim his, qui à corpore recedunt, in tradendo eis communionem cura, &amp; probatio sit episcopi.</lem>
+              <rdg wit="#GR-Fr">De omnibus tamen his, qui a corpore recedunt, in dando eis communionem cura et probatio sit episcopi.</rdg>
+              <rdg wit="#Hisp">de omnibus tamen his qui ex corpore recedunt, in tradenda eis communione cura et probatio sit episcopi.</rdg>
+              <rdg wit="#DionI #DionII">generaliter autem omni cuilibet in exitu posito et poscenti sibi communionis gratiam tribui episcopus probabiliter ex oblatione dare debebit.</rdg>
+              <rdg wit="#Caec">postulantibus uero quibuslibet in fine suo communionem probabiliter episcopus dare debebit.</rdg>
+              <rdg wit="#Prisc">omnino autem cuilibet morituro petenti sibi dari gratiam, episcopus cum probatione ei oblationem tradat.</rdg>
+              <rdg wit="#Ingil">similiter et super omnes qui in exitu sunt constituti, petentibus communionem episcopus cum deliberatione inpertiatur eucharistiam.</rdg>
+            </app>
+          </p>
+        </div>
+      </div>
+      <div type="codification" xml:lang="en">
+        <head>Codification layer (not a word-level apparatus)</head>
+        <p>The 1917 and 1983 Codes and the CCEO are later legislative reformulations of the duty to give Viaticum, not copies of this Nicene canon. They were not forced into the word-level apparatus. The following are observations about shared wording, not claims of direct textual derivation from C.26 q.6 c.9.</p>
+        <p>The printed Gratian text (GR-ER) has <foreign xml:lang="la">viatico</foreign> (Hisp and the older versions have <foreign xml:lang="la">uiatico</foreign>). CIC 1917 c. 864 §3 and c. 865, and CIC 1983 c. 921 (<foreign xml:lang="la">per modum Viatici</foreign>) and c. 922, use <foreign xml:lang="la">Viaticum</foreign> or <foreign xml:lang="la">Viatici</foreign>. CIC 1917 c. 865 and CIC 1983 c. 922 share the modern formula <foreign xml:lang="la">Sanctum Viaticum infirmis ne nimium differatur</foreign>, which is not a verbatim extract from the Gratian or earlier Latin texts of this canon.</p>
+        <p>The Codes and CCEO c. 708 use <foreign xml:lang="la">in periculo mortis</foreign>. That phrase does not occur in GR-ER or in the earlier Latin witnesses of this canon, which speak of receding from the body, of <foreign xml:lang="la">exitus</foreign>, or of one who is dying (<foreign xml:lang="la">moriturus</foreign>).</p>
+        <p><foreign xml:lang="la">communione</foreign> / <foreign xml:lang="la">sacra communione</foreign> in the Codes coincides with Gratian only at the level of vocabulary (<foreign xml:lang="la">communione</foreign>, <foreign xml:lang="la">communionem</foreign> in GR-ER).</p>
+        <p>CCEO c. 708 does not use <foreign xml:lang="la">Viaticum</foreign>. It speaks of <foreign xml:lang="la">Divinam Eucharistiam suscipiendi in periculo mortis</foreign>.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

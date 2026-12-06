@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="nicaea-c13-GR-Fr" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="en">Nicaea I, canon 13: Gratian, Friedberg, CIC I, 1879 (Fontes witness GR-Fr)</title>
+        <title xml:lang="la" type="incipit">De his uero, qui recedunt ex corpore</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fontes</publisher>
+        <pubPlace>local</pubPlace>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">The Fontes encoding of this file (markup, apparatus, and editorial notes) is released under CC BY 4.0. The source texts and editions it transcribes remain under their own terms.</licence>
+        </availability>
+        <date when="2026-11-27"/>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <author>Aemilius Friedberg</author>
+          <title>Corpus Iuris Canonici</title>
+          <title type="short">CIC I</title>
+          <biblScope unit="volume">I (pars prior)</biblScope>
+          <title type="sub">Decretum Magistri Gratiani</title>
+          <pubPlace>Lipsiae</pubPlace>
+          <publisher>Tauchnitz</publisher>
+          <date when="1879">1879</date>
+          <biblScope>C.26 q.6 c.9</biblScope>
+          <biblScope unit="column">1037–1038 (canon on 1038)</biblScope>
+          <note>Not a critical edition. Included for comparison with the Editio Romana.</note>
+          <note type="verification">Status: VERIFIED. Latin read from page images of this edition, column 1038. Flagged non-critical.</note>
+        </bibl>
+        <listWit>
+          <witness xml:id="GR-Fr">Gratian, Decretum, Friedberg, CIC I, 1879, cols. 1037–1038 (non-critical edition)
+            <date>1879 (vulgate Decretum: mid-12th century; this edition 1879)</date>
+          </witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Orthography, ligatures, and punctuation of the cited edition are retained. Typographic line breaks of the printed page are not encoded. Verification status is stated in the source description.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <creation>
+        <date>1879 (vulgate Decretum: mid-12th century; this edition 1879)</date>
+      </creation>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-11-27">Encoded for the Fontes project from the verified witness list.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <body>
+      <div type="canon" n="C.26.q.6.c.9">
+        <note type="inscriptio">Item ex Concilio Niceno, [c. 12.]</note>
+        <head>C. IX. Cura et probatione episcopi morientes reconcilientur.</head>
+        <p>De his uero, qui recedunt ex corpore, antiquae legis regula obseruabitur etiam nunc ita, ut, si forte quis recedit ex corpore, necessario uitae suae non defraudetur uiatico. Quod si desperatus aliquis recepta communione superuixerit, sit inter eos, qui sola oratione communicant. De omnibus tamen his, qui a corpore recedunt, in dando eis communionem cura et probatio sit episcopi.</p>
+        <note type="correctores">Canon hic est ex prisca versione, quae est in collectione Isidori, et ibi est numero 12; graece tamen et apud Dionysium est 13.</note>
+      </div>
+    </body>
+  </text>
+</TEI>

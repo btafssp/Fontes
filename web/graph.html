@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Transmission graph — Nicaea I, c. 13</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header class="wide">
+  <nav class="crumb"><a href="index.html">Fontes</a> · Nicaea I, c. 13</nav>
+  <p class="kicker">Transmission graph</p>
+  <h1>Source relationships</h1>
+  <p class="sub">Edges record the relation asserted in <code>relations.xml</code>. Click an edge (or a node) to read the evidence and the confidence attached to it. Unverified witnesses and the absent Gratian 1 recension are drawn in a lighter style.</p>
+</header>
+<main class="wide">
+  <div class="legend">
+    <span><i style="color:#7a2e1f"></i>adaptation</span>
+    <span><i style="color:#2f4a6a"></i>excerpt</span>
+    <span><i class="dash" style="color:#6b5a2a"></i>parallel text (dependence unproven)</span>
+    <span><i class="dot" style="color:#5c564e"></i>uncertain attribution</span>
+  </div>
+  <div class="layout">
+    <div id="network" role="img" aria-label="Transmission graph of Nicaea I canon 13 witnesses"></div>
+    <aside class="panel" id="evidence">
+      <h2>Evidence</h2>
+      <p class="empty">Click an edge to see the evidence for that relation. Click a node for the witness description.</p>
+    </aside>
+  </div>
+</main>
+<footer class="wide">This page is a small custom view: TEI Publisher has no native transmission graph, so vis-network (vendored) reads <code>relations.xml</code> directly.</footer>
+<script src="vendor/vis-network.min.js"></script>
+<script>
+const TYPE_STYLE = {
+  "adaptation": {color: "#7a2e1f", dashes: false, width: 2.4},
+  "excerpt": {color: "#2f4a6a", dashes: false, width: 2.2},
+  "parallel-text": {color: "#6b5a2a", dashes: [8,6], width: 1.6},
+  "uncertain-attribution": {color: "#5c564e", dashes: [2,4], width: 1.4}
+};
+const GROUP_COLOR = {
+  oldest: {background: "#efe4d4", border: "#7a2e1f"},
+  hispana: {background: "#e4d6c6", border: "#5a2e1f"},
+  codes: {background: "#dce6dc", border: "#2f4a3a"},
+  unverified: {background: "#f3efe8", border: "#a39a8c"},
+  absent: {background: "#f6f1e8", border: "#c9c2b6"}
+};
+const WIT_GROUP = {
+  Caec:"oldest", Prisc:"oldest", Ingil:"oldest", DionI:"oldest", DionII:"oldest",
+  Hisp:"hispana", "GR-ER":"hispana", "GR-Fr":"hispana",
+  CIC17:"codes", CIC83:"codes", CCEO:"codes",
+  Trip:"unverified", Burch:"unverified", IvoD:"unverified",
+  GR1:"absent"
+};
+const localName = el => el.nodeName.replace(/^.*:/, "");
+const all = (el, name) => [...el.getElementsByTagName("*")].filter(c => localName(c) === name);
+const text = el => (el ? el.textContent : "").replace(/\s+/g, " ").trim();
+const ids = attr => (attr||"").split(/\s+/).map(s => s.replace(/^#/, "")).filter(Boolean);
+
+function show(html) {
+  document.getElementById("evidence").innerHTML = html;
+}
+
+fetch("data/relations.xml")
+  .then(r => r.text())
+  .then(src => {
+    const xml = new DOMParser().parseFromString(src, "application/xml");
+    const witDesc = {};
+    const nodes = [];
+    for (const w of all(xml, "witness")) {
+      const id = w.getAttribute("xml:id") || w.getAttribute("n");
+      if (!id) continue;
+      const desc = text(w);
+      witDesc[id] = desc;
+      const g = WIT_GROUP[id] || "unverified";
+      const dashed = g === "unverified" || g === "absent";
+      nodes.push({
+        id, label: id, title: desc, group: g,
+        color: GROUP_COLOR[g],
+        font: {face: "Palatino, serif", size: 16, color: "#1c1916"},
+        borderWidth: dashed ? 1 : 2,
+        shapeProperties: {borderDashes: dashed},
+        opacity: g === "absent" ? 0.7 : 1
+      });
+    }
+    const edges = [];
+    const edgeInfo = {};
+    let eid = 0;
+    for (const rel of all(xml, "relation")) {
+      const typ = rel.getAttribute("type") || "";
+      const label = rel.getAttribute("n") || typ;
+      const descs = all(rel, "desc").map(d => ({
+        type: d.getAttribute("type") || "",
+        text: text(d)
+      }));
+      const style = TYPE_STYLE[typ] || {color: "#333", dashes: false, width: 1};
+      const pairs = [];
+      const act = ids(rel.getAttribute("active"));
+      const pas = ids(rel.getAttribute("passive"));
+      const mut = ids(rel.getAttribute("mutual"));
+      for (const a of act) for (const b of pas) pairs.push([a, b, true]);
+      for (let i = 0; i < mut.length; i++) {
+        for (let j = i + 1; j < mut.length; j++) pairs.push([mut[i], mut[j], false]);
+      }
+      for (const [from, to, directed] of pairs) {
+        const id = "e" + (++eid);
+        edgeInfo[id] = {typ, label, from, to, directed, descs};
+        edges.push({
+          id, from, to,
+          arrows: directed ? {to: {enabled: true, scaleFactor: 0.7}} : undefined,
+          color: {color: style.color, highlight: style.color, hover: style.color},
+          dashes: style.dashes,
+          width: style.width,
+          title: label + ": " + from + (directed ? " → " : " — ") + to
+        });
+      }
+    }
+    const net = new vis.Network(
+      document.getElementById("network"),
+      {nodes: new vis.DataSet(nodes), edges: new vis.DataSet(edges)},
+      {
+        physics: {solver: "forceAtlas2Based", stabilization: {iterations: 200}},
+        interaction: {hover: true, tooltipDelay: 200},
+        nodes: {shape: "box", margin: 8, borderWidth: 2},
+        edges: {smooth: {type: "dynamic"}}
+      }
+    );
+    net.on("click", ev => {
+      if (ev.edges && ev.edges.length) {
+        const e = edgeInfo[ev.edges[0]];
+        if (!e) return;
+        const arrow = e.directed ? " → " : " — ";
+        const blocks = e.descs.map(d => `<p>${d.type ? `<strong>${d.type}.</strong> ` : ""}${escapeHtml(d.text)}</p>`).join("");
+        show(`<h2>${escapeHtml(e.label)}</h2>
+          <p class="meta">${escapeHtml(e.from)}${arrow}${escapeHtml(e.to)}</p>
+          ${blocks || "<p class='empty'>No evidence recorded.</p>"}`);
+        return;
+      }
+      if (ev.nodes && ev.nodes.length) {
+        const id = ev.nodes[0];
+        const related = Object.values(edgeInfo).filter(e => e.from === id || e.to === id);
+        const links = related.map(e => {
+          const other = e.from === id ? e.to : e.from;
+          return `<li><a href="#" data-edge="${Object.keys(edgeInfo).find(k => edgeInfo[k]===e)}">${escapeHtml(e.label)}</a> with ${escapeHtml(other)}</li>`;
+        }).join("");
+        show(`<h2>${escapeHtml(id)}</h2>
+          <p>${escapeHtml(witDesc[id]||"")}</p>
+          ${links ? `<p class="meta">Relations</p><ul>${links}</ul>` : "<p class='empty'>No relations recorded.</p>"}`);
+      }
+    });
+    document.getElementById("evidence").addEventListener("click", ev => {
+      const a = ev.target.closest("a[data-edge]");
+      if (!a) return;
+      ev.preventDefault();
+      net.selectEdges([a.dataset.edge]);
+      net.emit("click", {edges: [a.dataset.edge], nodes: []});
+    });
+  })
+  .catch(err => {
+    show(`<h2>Could not load relations</h2><p>${escapeHtml(err.message)}</p>`);
+  });
+
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="nicaea-c13-CCEO" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="en">Nicaea I, canon 13: CCEO 1990, c. 708 (Fontes witness CCEO)</title>
+        <title xml:lang="la" type="incipit">Curent Hierarchae loci ac parochi</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fontes</publisher>
+        <pubPlace>local</pubPlace>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">The Fontes encoding of this file (markup, apparatus, and editorial notes) is released under CC BY 4.0. The source texts and editions it transcribes remain under their own terms.</licence>
+        </availability>
+        <date when="2026-11-27"/>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Codex Canonum Ecclesiarum Orientalium</title>
+          <date when="1990">1990</date>
+          <biblScope>canon 708</biblScope>
+          <note>Official text, transcribed from the user's file 1990CCEO.docx / 1990CCEO.txt, described as basically accurate. Parallel to CIC 1983 c. 921. No CCEO parallel to CIC 922 was listed, and none was encoded.</note>
+          <note type="verification">Status: VERIFIED from that file.</note>
+        </bibl>
+        <listWit>
+          <witness xml:id="CCEO">Codex Canonum Ecclesiarum Orientalium 1990, canon 708
+            <date>1990</date>
+          </witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Orthography, ligatures, and punctuation of the cited edition are retained. Typographic line breaks of the printed page are not encoded. Verification status is stated in the source description.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <creation>
+        <date>1990</date>
+      </creation>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-11-27">Encoded for the Fontes project from the verified witness list.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <body>
+      <div type="canon" n="708">
+        <head>Can. 708</head>
+        <p>Curent Hierarchae loci ac parochi, ut omni diligentia christifideles instruantur de obligatione Divinam Eucharistiam suscipiendi in periculo mortis necnon temporibus a laudabilissima traditione vel iure particulari propriae Ecclesiae sui iuris statutis, praesertim vero tempore Paschali, in quo Christus Dominus eucharistica mysteria tradidit.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

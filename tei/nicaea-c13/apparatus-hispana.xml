@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?teipublisher odd="fontes.odd"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="nicaea-c13-apparatus-hispana" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="en">Nicaea I, can. 13: apparatus, Hispana / Gratian group (base GR-ER)</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fontes</publisher>
+        <pubPlace>local</pubPlace>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">The Fontes encoding of this file (markup, apparatus, and editorial notes) is released under CC BY 4.0. The source texts and editions it transcribes remain under their own terms.</licence>
+        </availability>
+        <date when="2026-11-27"/>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Apparatus of the Hispana / Gratian tradition of Nicaea I, can. 13</title>
+          <note type="verification">Base text (lem): GR-ER, Editio Romana 1582, C.26 q.6 c.9, pp. 1945–1946, official text, as encoded in gr-er.xml. Compared witnesses: GR-Fr (Friedberg, CIC I, 1879, col. 1038, non-critical) and Hisp (Turner, EOMIA I.2, Interpretatio Isidori, pp. 219, 221; Martínez Díez–Rodríguez page not reached). Witness files: gr-er.xml, gr-fr.xml, hisp.xml.</note>
+        </bibl>
+        <listWit>
+          <witness xml:id="GR-ER">Gratian, Editio Romana 1582 (official text; base)</witness>
+          <witness xml:id="GR-Fr">Gratian, Friedberg, CIC I, 1879, col. 1038 (non-critical)</witness>
+          <witness xml:id="Hisp">Collectio Hispana / Interpretatio Isidori (Turner)</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Alignments were first computed by CollateX 2.3 (Python), then checked against the encoded witness texts (those texts were read from verified page images) and corrected by hand. They are working suggestions for an apparatus, not historical conclusions about dependence, recension, or priority.</p>
+        <p>Normalization was used only to compute the alignment: u/v, i/j, ae-ligature, case, and punctuation. All readings below keep the original spelling of the source edition.</p>
+        <p>The apparatus uses parallel segmentation. @type on each app is addition, omission, substitution, or orthographic (spelling-only). Typographic line breaks are not encoded.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-27">Apparatus compiled from CollateX 2.3 output and hand-corrected against the Fontes TEI witnesses.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <body>
+      <div type="apparatus" n="hispana">
+        <p>
+          <app type="orthographic">
+            <lem wit="#GR-ER">DE</lem>
+            <rdg wit="#GR-Fr #Hisp">De</rdg>
+          </app>
+          his
+          <app type="orthographic">
+            <lem wit="#GR-ER">vero</lem>
+            <rdg wit="#GR-Fr #Hisp">uero</rdg>
+          </app>
+          qui recedunt ex corpore
+          <app type="orthographic">
+            <lem wit="#GR-ER">antiquæ</lem>
+            <rdg wit="#GR-Fr #Hisp">antiquae</rdg>
+          </app>
+          legis regula obseruabitur etiam nunc ita
+          <app type="orthographic">
+            <lem wit="#GR-ER">vt</lem>
+            <rdg wit="#GR-Fr #Hisp">ut</rdg>
+          </app>
+          si
+          <app type="omission">
+            <lem wit="#GR-ER #GR-Fr">forte</lem>
+            <rdg wit="#Hisp"/>
+          </app>
+          quis recedit ex corpore necessario
+          <app type="orthographic">
+            <lem wit="#GR-ER">vitæ suæ</lem>
+            <rdg wit="#GR-Fr #Hisp">uitae suae</rdg>
+          </app>
+          <app type="substitution">
+            <lem wit="#GR-ER">viatico non defraudetur</lem>
+            <rdg wit="#Hisp" type="orthographic">uiatico non defraudetur</rdg>
+            <rdg wit="#GR-Fr">non defraudetur uiatico</rdg>
+          </app>
+          <app type="orthographic">
+            <lem wit="#GR-ER">Quòd</lem>
+            <rdg wit="#GR-Fr">Quod</rdg>
+            <rdg wit="#Hisp">quod</rdg>
+          </app>
+          si
+          <app type="orthographic">
+            <lem wit="#GR-ER #GR-Fr">desperatus</lem>
+            <rdg wit="#Hisp">disperatus</rdg>
+          </app>
+          aliquis
+          <app type="substitution">
+            <lem wit="#GR-ER #GR-Fr">recepta</lem>
+            <rdg wit="#Hisp">accepta</rdg>
+          </app>
+          communione superuixerit sit inter
+          <app type="substitution">
+            <lem wit="#GR-ER #GR-Fr">eos</lem>
+            <rdg wit="#Hisp">illos</rdg>
+          </app>
+          qui
+          <app type="substitution">
+            <lem wit="#GR-ER #GR-Fr">sola oratione</lem>
+            <rdg wit="#Hisp">oratione sola</rdg>
+          </app>
+          communicant De omnibus
+          <app type="substitution">
+            <lem wit="#GR-ER">enim</lem>
+            <rdg wit="#GR-Fr #Hisp">tamen</rdg>
+          </app>
+          his qui
+          <app type="substitution">
+            <lem wit="#GR-ER">à</lem>
+            <rdg wit="#GR-Fr" type="orthographic">a</rdg>
+            <rdg wit="#Hisp">ex</rdg>
+          </app>
+          corpore recedunt in
+          <app type="substitution">
+            <lem wit="#GR-ER">tradendo</lem>
+            <rdg wit="#GR-Fr">dando</rdg>
+            <rdg wit="#Hisp">tradenda</rdg>
+          </app>
+          eis
+          <app type="substitution">
+            <lem wit="#GR-ER #GR-Fr">communionem</lem>
+            <rdg wit="#Hisp">communione</rdg>
+          </app>
+          cura
+          <app type="orthographic">
+            <lem wit="#GR-ER">&amp;</lem>
+            <rdg wit="#GR-Fr #Hisp">et</rdg>
+          </app>
+          probatio sit episcopi.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

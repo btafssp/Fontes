@@ -1,0 +1,132 @@
+/* Fontes — Nicaea I, c. 13 */
+:root {
+  --ink: #1c1916;
+  --muted: #5c564e;
+  --paper: #f6f1e8;
+  --panel: #fffdf8;
+  --rule: #d7cec1;
+  --accent: #7a2e1f;
+  --link: #6b3a2a;
+  --chip: #efe7db;
+}
+* { box-sizing: border-box; }
+html { font-size: 17px; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Palatino, "Palatino Linotype", "Iowan Old Style", "Times New Roman", serif;
+  line-height: 1.5;
+  min-height: 100vh;
+}
+a { color: var(--link); text-decoration-thickness: 1px; }
+a:hover { color: var(--accent); }
+header, main, footer { width: min(1100px, calc(100% - 2.5rem)); margin-inline: auto; }
+header { padding: 2rem 0 1rem; border-bottom: 1px solid var(--rule); margin-bottom: 1.5rem; }
+header.wide, main.wide, footer.wide { width: min(1600px, calc(100% - 1.5rem)); }
+.kicker {
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  color: var(--accent);
+  margin: 0 0 0.4rem;
+}
+h1 { font-weight: 600; font-size: 1.85rem; line-height: 1.2; margin: 0 0 0.4rem; }
+.lede, .sub { color: var(--muted); margin: 0; max-width: 42em; }
+nav.crumb {
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  font-size: 0.85rem;
+  margin-bottom: 0.6rem;
+}
+nav.crumb a { color: var(--muted); }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 3rem;
+  padding: 0;
+}
+.cards a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  background: var(--panel);
+  border: 1px solid var(--rule);
+  padding: 1.15rem 1.2rem 1.25rem;
+  text-decoration: none;
+  color: inherit;
+  min-height: 8.5rem;
+}
+.cards a:hover { border-color: var(--accent); }
+.cards strong { font-size: 1.15rem; color: var(--accent); }
+.cards span { color: var(--muted); font-size: 0.95rem; }
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 0 0 1rem;
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  font-size: 0.85rem;
+}
+.toolbar button, .chip {
+  background: var(--chip);
+  border: 1px solid var(--rule);
+  color: var(--ink);
+  padding: 0.3rem 0.7rem;
+  font: inherit;
+  cursor: pointer;
+}
+.toolbar button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--panel);
+  border-color: var(--accent);
+}
+.columns {
+  display: flex;
+  gap: 0.75rem;
+  overflow-x: auto;
+  padding-bottom: 1.5rem;
+  align-items: flex-start;
+}
+.wit {
+  background: var(--panel);
+  border: 1px solid var(--rule);
+  padding: 0.9rem 1rem 1.1rem;
+  min-width: 16rem;
+  flex: 1 0 16rem;
+}
+.wit header { width: auto; margin: 0 0 0.6rem; padding: 0; border: 0; }
+.siglum { font-family: "Avenir Next", "Segoe UI", sans-serif; font-size: 0.78rem; letter-spacing: 0.04em; color: var(--accent); margin: 0; }
+.wit h2 { font-size: 1.05rem; margin: 0.15rem 0 0.2rem; font-weight: 600; }
+.meta { font-size: 0.82rem; color: var(--muted); margin: 0; }
+.rubric { font-style: italic; color: var(--muted); margin: 0 0 0.5rem; }
+.inscriptio, .correctores, .note {
+  font-size: 0.88rem;
+  color: var(--muted);
+  border-left: 2px solid var(--rule);
+  padding-left: 0.6rem;
+  margin: 0 0 0.6rem;
+}
+.canon {
+  font-size: 1.02rem;
+  line-height: 1.55;
+  margin: 0;
+  hyphens: auto;
+}
+.canon + .canon { margin-top: 0.8rem; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) 22rem; gap: 1rem; }
+#network { height: 70vh; min-height: 28rem; background: var(--panel); border: 1px solid var(--rule); }
+.panel { background: var(--panel); border: 1px solid var(--rule); padding: 1rem; }
+.panel h2 { font-size: 1.1rem; margin: 0 0 0.5rem; }
+.panel .empty { color: var(--muted); }
+.legend { display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; font-family: "Avenir Next", "Segoe UI", sans-serif; font-size: 0.8rem; color: var(--muted); margin: 0 0 0.8rem; }
+.legend i { display: inline-block; width: 1.4rem; border-top: 2px solid currentColor; vertical-align: middle; margin-right: 0.3rem; }
+.legend i.dash { border-top-style: dashed; }
+.legend i.dot { border-top-style: dotted; }
+footer { border-top: 1px solid var(--rule); padding: 1.25rem 0 2rem; color: var(--muted); font-size: 0.85rem; }
+@media (max-width: 800px) {
+  .layout { grid-template-columns: 1fr; }
+  #network { height: 50vh; }
+}

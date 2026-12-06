@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="nicaea-c13-Ingil" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="en">Nicaea I, canon 13: Interpretatio codicis Ingilrami (Fontes witness Ingil)</title>
+        <title xml:lang="la" type="incipit">De his autem qui in exitu sunt constituti</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fontes</publisher>
+        <pubPlace>local</pubPlace>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">The Fontes encoding of this file (markup, apparatus, and editorial notes) is released under CC BY 4.0. The source texts and editions it transcribes remain under their own terms.</licence>
+        </availability>
+        <date when="2026-11-27"/>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <author>Cuthbert Hamilton Turner</author>
+          <title>Ecclesiae Occidentalis Monumenta Iuris Antiquissima</title>
+          <title type="short">EOMIA I.2</title>
+          <title type="sub">tomus I, fasciculi primi pars altera</title>
+          <pubPlace>Oxonii</pubPlace>
+          <publisher>e typographeo Clarendoniano</publisher>
+          <date when="1904">1904</date>
+          <biblScope unit="volume">I</biblScope>
+          <biblScope unit="part">2</biblScope>
+          <biblScope unit="canon">XX</biblScope>
+          <biblScope unit="page">131, 133</biblScope>
+          <ptr target="https://archive.org/details/ecclesiaeocciden01turn"/>
+          <note type="verification">Status: VERIFIED. Latin read from page images of the Internet Archive copy of Turner, EOMIA I.2 (Oxford 1904). The canon begins on p. 131, column IV (codicis Ingilrami), and continues on p. 133. Turner prints it on the same opening as Prisca XII and Caeciliana/Atticus XIII (the viaticum canon, Greek 13). Ingilrami's own number, printed in the margin, is xx. Typographic line-end hyphens (com-municans, inper-tiatur) are not encoded. The epitome in the lower part of these pages, and the canon Turner deferred to p. 139, are not this text and were not encoded.</note>
+        </bibl>
+        <listWit>
+          <witness xml:id="Ingil">Interpretatio codicis Ingilrami
+          </witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Orthography, ligatures, and punctuation of the cited edition are retained, with one normalization: the circumflex in printed <foreign xml:lang="la">constitutî</foreign> (EOMIA I.2, p. 133) is a typographic artifact and is given here as <foreign xml:lang="la">constituti</foreign>.</p>
+        <p>Typographic line breaks of the printed page are not encoded. Verification status is stated in the source description.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-27">Encoded for the Fontes project from Turner, EOMIA I.2, pp. 131, 133 (page images).</change>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <body>
+      <div type="canon" n="20">
+        <head>xx De reconciliatione danda morientibus.</head>
+        <p>De his autem qui in exitu sunt constituti, uetus et canonica lex in eis seruabitur et nunc. itaque si quis in exitu fuerit constitutus nouissimi et necessarii uiatici non fraudabitur. si autem dispectus communionem fuerit consecutus et eucharistiam sumpserit, postea uero inter uiuos fuerit inuentus, erit communicans orationi solae. similiter et super omnes qui in exitu sunt constituti, petentibus communionem episcopus cum deliberatione inpertiatur eucharistiam.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

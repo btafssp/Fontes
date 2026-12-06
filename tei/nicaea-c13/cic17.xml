@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="nicaea-c13-CIC17" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="en">Nicaea I, canon 13: Codex Iuris Canonici 1917, cc. 864–865 (Fontes witness CIC17)</title>
+        <title xml:lang="la" type="incipit">In periculo mortis, quavis ex causa procedat</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fontes</publisher>
+        <pubPlace>local</pubPlace>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">The Fontes encoding of this file (markup, apparatus, and editorial notes) is released under CC BY 4.0. The source texts and editions it transcribes remain under their own terms.</licence>
+        </availability>
+        <date when="2026-11-27"/>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Codex Iuris Canonici</title>
+          <date when="1917">1917</date>
+          <biblScope>canones 864, 865</biblScope>
+          <note>Official text, transcribed from the user's file 1917CIC.docx, described as basically accurate.</note>
+          <note type="verification">Status: VERIFIED from that file.</note>
+        </bibl>
+        <listWit>
+          <witness xml:id="CIC17">Codex Iuris Canonici 1917, canons 864–865
+            <date>1917</date>
+          </witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Orthography, ligatures, and punctuation of the cited edition are retained. Typographic line breaks of the printed page are not encoded. Verification status is stated in the source description.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <creation>
+        <date>1917</date>
+      </creation>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-11-27">Encoded for the Fontes project from the verified witness list.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <body>
+      <div type="canon" n="864">
+        <head>Can. 864</head>
+        <p>§1. In periculo mortis, quavis ex causa procedat, fideles sacrae communionis recipiendae praecepto tenentur.</p>
+        <p>§2. Etiamsi eadem die sacra communione fuerint refecti, valde tamen suadendum, ut in vitae discrimen adducti denuo communicent.</p>
+        <p>§3. Perdurante mortis periculo, sanctum Viaticum, secundum prudens confessarii consilium, pluries, distinctis diebus, administrari et licet et decet.</p>
+      </div>
+      <div type="canon" n="865">
+        <head>Can. 865</head>
+        <p>Sanctum Viaticum infirmis ne nimium differatur; et qui animarum curam gerunt, sedulo advigilent ut eo infirmi plene sui compotes reficiantur.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

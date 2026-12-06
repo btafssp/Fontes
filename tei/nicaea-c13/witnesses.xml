@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="nicaea-c13-listWit" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Witness list for Nicaea I, canon 13 (Fontes)</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fontes</publisher>
+        <pubPlace>local</pubPlace>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">The Fontes encoding of this file (markup, apparatus, and editorial notes) is released under CC BY 4.0. The source texts and editions it transcribes remain under their own terms.</licence>
+        </availability>
+        <date when="2026-11-27"/>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="Caec">
+            <name>Interpretatio Caeciliani</name>
+            <date>early 4th century</date>
+            <bibl>Turner, EOMIA I.2, Oxonii 1904, can. XIII, pp. 130, 132.</bibl>
+            <note type="status">verified</note>
+            <ptr target="caec.xml"/>
+          </witness>
+          <witness xml:id="Prisc">
+            <name>Interpretatio quae dicitur Prisca</name>
+            <date>5th century</date>
+            <bibl>Turner, EOMIA I.2, Oxonii 1904, can. XII, pp. 131, 133.</bibl>
+            <note type="status">verified</note>
+            <ptr target="prisc.xml"/>
+          </witness>
+          <witness xml:id="Ingil">
+            <name>Interpretatio codicis Ingilrami</name>
+            <bibl>Turner, EOMIA I.2, Oxonii 1904, can. xx, pp. 131, 133 (same opening as Prisca XII / Caeciliana XIII).</bibl>
+            <note type="status">verified</note>
+            <ptr target="ingil.xml"/>
+          </witness>
+          <witness xml:id="DionI">
+            <name>Collectio Dionysiana I</name>
+            <date>ca. 500</date>
+            <bibl>Text from Turner, EOMIA I.2, p. 267 (Interpretatio Dionysii I). Best edition: Strewe, Leipzig 1931 — not reached.</bibl>
+            <note type="status">verified-from-Turner; Strewe-unreached</note>
+            <ptr target="dion-i.xml"/>
+          </witness>
+          <witness xml:id="DionII">
+            <name>Collectio Dionysiana II</name>
+            <date>early 6th century</date>
+            <bibl>Turner, EOMIA I.2, p. 267 (Interpretatio Dionysii II).</bibl>
+            <note type="status">verified</note>
+            <ptr target="dion-ii.xml"/>
+          </witness>
+          <witness xml:id="Hisp">
+            <name>Collectio Hispana (Interpretatio Isidori)</name>
+            <date>7th century</date>
+            <bibl>Text from Turner, EOMIA I.2, pp. 219, 221, can. XII [XIII]. Best edition of the collection: Martínez Díez and Rodríguez, La colección canónica Hispana 3, Madrid 1982 — page not reached. Clavis HO01.001.12.</bibl>
+            <note type="status">verified-from-Turner; MD-R-page-unreached</note>
+            <ptr target="hisp.xml"/>
+          </witness>
+          <witness xml:id="Trip">
+            <name>Collectio Tripartita of Ivo of Chartres</name>
+            <date>late 11th century</date>
+            <bibl>Clavis IT02.01.012 (F76VAB). Brett/Nowak edition in progress. Incipit of the Hispana type. Latin not read.</bibl>
+            <note type="status">unverified</note>
+            <note>No text encoded. See witnesses/nicaea-c13-pending.md in the Fontes folder.</note>
+          </witness>
+          <witness xml:id="Burch">
+            <name>Burchard of Worms, Decretum 18.6</name>
+            <date>early 11th century (before 1023)</date>
+            <bibl>Clavis BU18.006 (F147VAB). Inscription Ex con. Niceno cap. 13; incipit De his qui ad exitum ueniunt (Dionysiana type). Editio Romana marginal: Burc. l. 18. c. 6. Latin not read.</bibl>
+            <note type="status">unverified</note>
+            <note>No text encoded. See witnesses/nicaea-c13-pending.md in the Fontes folder.</note>
+          </witness>
+          <witness xml:id="IvoD">
+            <name>Ivo of Chartres, Decretum 15.31</name>
+            <date>late 11th century</date>
+            <bibl>Clavis ID15.031 (F262VB–263RA). Inscription Ex con. Niceno cap. 13; same incipit type as Burchard. Editio Romana marginal: Iuo p. 15. c. 31. Latin not read.</bibl>
+            <note type="status">unverified</note>
+            <note>No text encoded. See witnesses/nicaea-c13-pending.md in the Fontes folder.</note>
+          </witness>
+          <witness xml:id="GR1">
+            <name>Gratian, Decretum, first recension</name>
+            <date>ca. 1140</date>
+            <bibl>Anders Winroth, Decretum Gratiani, First recension, edition in progress, dated 12 September 2026, pp. 763–766, C.26 q.6.</bibl>
+            <note type="status">absent</note>
+            <note>Locus checked in Winroth (12 September 2026). C.26 q.6 c.9 is not in the first recension. After c.5 the first recension proceeds to d.p.c.11, then c.12–c.14. Vulgate c.6–c.11, including this Nicene canon, belong to the second recension. No text file.</note>
+          </witness>
+          <witness xml:id="GR-ER">
+            <name>Gratian, Decretum, Editio Romana 1582 (official text)</name>
+            <date>1582</date>
+            <bibl>Romae, in aedibus Populi Romani, 1582, C.26 q.6 c.9, pp. 1945–1946. UCLA digital edition, ark:/21198/zz0014rx6c. Includes the Correctores Romani note.</bibl>
+            <note type="status">verified</note>
+            <ptr target="gr-er.xml"/>
+          </witness>
+          <witness xml:id="GR-Fr">
+            <name>Gratian, Decretum, Friedberg, CIC I, 1879</name>
+            <date>1879</date>
+            <bibl>Aemilius Friedberg, Corpus Iuris Canonici, CIC I (pars prior), Lipsiae 1879, C.26 q.6 c.9, cols. 1037–1038 (canon on 1038). Not a critical edition.</bibl>
+            <note type="status">verified</note>
+            <ptr target="gr-fr.xml"/>
+          </witness>
+          <witness xml:id="CIC17">
+            <name>Codex Iuris Canonici 1917, canons 864–865</name>
+            <date>1917</date>
+            <bibl>Official text, from the user's 1917CIC.docx.</bibl>
+            <note type="status">verified</note>
+            <ptr target="cic17.xml"/>
+          </witness>
+          <witness xml:id="CIC83">
+            <name>Codex Iuris Canonici 1983, canons 921–922</name>
+            <date>1983</date>
+            <bibl>Official text, from the user's 1983CIC.docx / 1983CIC.txt.</bibl>
+            <note type="status">verified</note>
+            <ptr target="cic83.xml"/>
+          </witness>
+          <witness xml:id="CCEO">
+            <name>Codex Canonum Ecclesiarum Orientalium 1990, canon 708</name>
+            <date>1990</date>
+            <bibl>Official text, from the user's 1990CCEO.docx / 1990CCEO.txt. Parallel to CIC 921; no CCEO parallel to CIC 922 encoded.</bibl>
+            <note type="status">verified</note>
+            <ptr target="cceo.xml"/>
+          </witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <revisionDesc>
+      <change when="2026-11-27">Witness list written for the Fontes TEI of Nicaea I, can. 13.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <p>Compiled from the editions cited in each witness entry. Texts of verified witnesses stand in the sibling files of this directory. Unverified witnesses have no text file. Gasparri (CICF) is omitted as non-critical and superseded. This file is the witness list for Nicaea I, can. 13. Verified texts are in the companion files named in each <gi>ptr</gi>. GR1 is recorded as absent from the first recension (locus checked). Trip, Burch, and IvoD are flagged unverified and have no text.</p>
+    </body>
+  </text>
+</TEI>

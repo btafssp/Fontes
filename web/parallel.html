@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Parallel text — Nicaea I, c. 13</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header class="wide">
+  <nav class="crumb"><a href="index.html">Fontes</a> · Nicaea I, c. 13</nav>
+  <p class="kicker">Parallel text</p>
+  <h1>Witnesses in facing columns</h1>
+  <p class="sub">Orthography, ligatures, and punctuation are those of the cited edition. Group the columns by tradition; scroll sideways when all columns are shown.</p>
+</header>
+<main class="wide">
+  <div class="toolbar" role="toolbar" aria-label="Witness groups">
+    <button type="button" data-group="oldest" aria-pressed="true">Older Latin / Dionysiana</button>
+    <button type="button" data-group="hispana" aria-pressed="false">Hispana / Gratian</button>
+    <button type="button" data-group="codes" aria-pressed="false">Modern codes</button>
+    <button type="button" data-group="ancient" aria-pressed="false">All ancient</button>
+    <button type="button" data-group="all" aria-pressed="false">All witnesses</button>
+  </div>
+  <div class="columns" id="columns">Loading witnesses…</div>
+</main>
+<footer class="wide">Unverified collections (Tripartita, Burchard, Ivo) and Gratian 1 (canon absent) are omitted here; they appear on the <a href="graph.html">transmission graph</a>.</footer>
+<script>
+const WITNESSES = [
+  {id:"Caec", file:"caec.xml", group:"oldest", name:"Interpretatio Caeciliani"},
+  {id:"Prisc", file:"prisc.xml", group:"oldest", name:"Interpretatio quae dicitur Prisca"},
+  {id:"Ingil", file:"ingil.xml", group:"oldest", name:"Interpretatio codicis Ingilrami"},
+  {id:"DionI", file:"dion-i.xml", group:"oldest", name:"Dionysiana I"},
+  {id:"DionII", file:"dion-ii.xml", group:"oldest", name:"Dionysiana II"},
+  {id:"Hisp", file:"hisp.xml", group:"hispana", name:"Collectio Hispana"},
+  {id:"GR-ER", file:"gr-er.xml", group:"hispana", name:"Gratian, Editio Romana 1582"},
+  {id:"GR-Fr", file:"gr-fr.xml", group:"hispana", name:"Gratian, Friedberg 1879"},
+  {id:"CIC17", file:"cic17.xml", group:"codes", name:"Codex Iuris Canonici 1917"},
+  {id:"CIC83", file:"cic83.xml", group:"codes", name:"Codex Iuris Canonici 1983"},
+  {id:"CCEO", file:"cceo.xml", group:"codes", name:"CCEO 1990"}
+];
+const localName = el => el && el.nodeName.replace(/^.*:/, "");
+const kids = (el, name) => [...(el||[]).children].filter(c => localName(c) === name);
+const all = (el, name) => [...(el||document).getElementsByTagName("*")].filter(c => localName(c) === name);
+const text = el => (el ? el.textContent : "").replace(/\s+/g, " ").trim();
+
+function extract(xml) {
+  const body = all(xml, "body")[0];
+  const header = all(xml, "teiHeader")[0];
+  const bibl = all(header, "bibl")[0];
+  const title = text((all(header, "title")||[])[0]);
+  let edition = "";
+  if (bibl) {
+    const bits = ["author","title","pubPlace","publisher","date"].map(n => text(kids(bibl,n)[0])).filter(Boolean);
+    const scopes = kids(bibl, "biblScope").map(s => `${s.getAttribute("unit")||""} ${text(s)}`.trim());
+    edition = [...bits, ...scopes].join(", ");
+  }
+  const heads = all(body, "head").map(text).filter(Boolean);
+  const notes = all(body, "note").map(n => ({type: n.getAttribute("type")||"note", text: text(n)}));
+  const paras = kids(body, "p").concat(all(body, "div").flatMap(d => kids(d, "p"))).map(text).filter(Boolean);
+  // de-duplicate if body/div both walked
+  const seen = new Set();
+  const unique = [];
+  for (const p of paras) { if (!seen.has(p)) { seen.add(p); unique.push(p); } }
+  return {title, edition, heads, notes, paras: unique};
+}
+
+function card(w, data) {
+  const el = document.createElement("article");
+  el.className = "wit";
+  el.id = w.id;
+  const notes = data.notes.map(n => `<p class="${n.type}">${n.type === "inscriptio" ? "Inscriptio. " : n.type === "correctores" ? "Correctores Romani. " : ""}${escapeHtml(n.text)}</p>`).join("");
+  const paras = data.paras.map(p => `<p class="canon">${escapeHtml(p)}</p>`).join("") || "<p class='meta'>No paragraph text.</p>";
+  el.innerHTML = `
+    <header>
+      <p class="siglum">${escapeHtml(w.id)}</p>
+      <h2>${escapeHtml(w.name)}</h2>
+      <p class="meta">${escapeHtml(data.edition || data.title)}</p>
+    </header>
+    ${data.heads.map(h => `<p class="rubric">${escapeHtml(h)}</p>`).join("")}
+    ${notes}
+    ${paras}`;
+  return el;
+}
+
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+
+const cache = new Map();
+async function loadOne(w) {
+  if (cache.has(w.id)) return cache.get(w.id);
+  const res = await fetch("data/" + w.file);
+  if (!res.ok) throw new Error(w.file + " " + res.status);
+  const xml = new DOMParser().parseFromString(await res.text(), "application/xml");
+  const data = extract(xml);
+  cache.set(w.id, data);
+  return data;
+}
+
+function visible(group) {
+  if (group === "all") return WITNESSES;
+  if (group === "ancient") return WITNESSES.filter(w => w.group !== "codes");
+  return WITNESSES.filter(w => w.group === group);
+}
+
+async function render(group) {
+  const root = document.getElementById("columns");
+  root.textContent = "Loading…";
+  try {
+    const list = visible(group);
+    const data = await Promise.all(list.map(loadOne));
+    root.replaceChildren(...list.map((w,i) => card(w, data[i])));
+  } catch (e) {
+    root.textContent = "Could not load the witness files: " + e.message;
+  }
+}
+
+document.querySelector(".toolbar").addEventListener("click", ev => {
+  const btn = ev.target.closest("button[data-group]");
+  if (!btn) return;
+  document.querySelectorAll(".toolbar button").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+  render(btn.dataset.group);
+});
+render("oldest");
+</script>
+</body>
+</html>

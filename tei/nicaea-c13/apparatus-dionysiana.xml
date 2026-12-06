@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?teipublisher odd="fontes.odd"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="nicaea-c13-apparatus-dionysiana" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title xml:lang="en">Nicaea I, can. 13: apparatus, older Latin / Dionysiana group (base DionI)</title>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fontes</publisher>
+        <pubPlace>local</pubPlace>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by/4.0/">The Fontes encoding of this file (markup, apparatus, and editorial notes) is released under CC BY 4.0. The source texts and editions it transcribes remain under their own terms.</licence>
+        </availability>
+        <date when="2026-11-27"/>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Apparatus of the older Latin / Dionysiana tradition of Nicaea I, can. 13</title>
+          <note type="verification">Base text (lem): DionI, Turner, EOMIA I.2, p. 267, Interpretatio Dionysii I, as encoded in dion-i.xml (Strewe 1931 not reached). Compared witnesses: DionII (Turner, EOMIA I.2, p. 267), Caec (Turner, EOMIA I.2, pp. 130, 132), Prisc (Turner, EOMIA I.2, pp. 131, 133), Ingil (Turner, EOMIA I.2, pp. 131, 133, can. xx). Witness files: dion-i.xml, dion-ii.xml, caec.xml, prisc.xml, ingil.xml.</note>
+          <note>CollateX proposed several word-level matches that grouped unrelated phrases (for example aligning Caec postulantibus…communionem with Dion communionem orationis…generaliter, and Prisc cum probatione ei oblationem tradat with Dion probabiliter). Those were rejected. The apparatus below is aligned by the three sense-units of the canon, with tighter readings only where the wording actually corresponds. The only verbal differences between DionI and DionII are the omission of uitae in DionII and disperatus for desperatus.</note>
+        </bibl>
+        <listWit>
+          <witness xml:id="DionI">Dionysiana I (Turner; base)</witness>
+          <witness xml:id="DionII">Dionysiana II (Turner)</witness>
+          <witness xml:id="Caec">Interpretatio Caeciliani (Turner)</witness>
+          <witness xml:id="Prisc">Interpretatio quae dicitur Prisca (Turner)</witness>
+          <witness xml:id="Ingil">Interpretatio codicis Ingilrami (Turner, EOMIA I.2, pp. 131, 133)</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Alignments were first computed by CollateX 2.3 (Python), then checked against the encoded witness texts (those texts were read from verified page images) and corrected by hand. They are working suggestions for an apparatus, not historical conclusions about dependence, recension, or priority.</p>
+        <p>Normalization was used only to compute the alignment: u/v, i/j, ae-ligature, case, and punctuation. All readings below keep the original spelling of the source edition.</p>
+        <p>The apparatus uses parallel segmentation. @type on each app is addition, omission, substitution, or orthographic (spelling-only). Typographic line breaks are not encoded.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc>
+      <change when="2026-11-27">Apparatus compiled from CollateX 2.3 output and hand-corrected against the Fontes TEI witnesses.</change>
+          <change when="2026-11-27">Added Ingil (Turner, EOMIA I.2, pp. 131, 133) to this group.</change>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <body>
+      <div type="apparatus" n="dionysiana">
+        <div type="clause" n="1">
+          <p>
+            <app type="substitution">
+              <lem wit="#DionI">De his qui ad exitum uitae ueniunt etiam nunc lex antiqua regularisque seruabitur, ita ut si quis egreditur e corpore ultimo et necessario</lem>
+              <rdg wit="#DionII">De his qui ad exitum ueniunt etiam nunc lex antiqua regularisque seruabitur, ita ut si quis egreditur e corpore ultimo et necessario</rdg>
+              <rdg wit="#Caec">Circa eos qui incipiunt exire de seculo lex synodalis et antiqua seruabitur, ut si quis in ultimo constitutus communionem quesierit non eum tali</rdg>
+              <rdg wit="#Prisc">uetus et canonica lex custodietur in eis et nunc; si qui mori speratur, nouissimo iubamine</rdg>
+              <rdg wit="#Ingil">De his autem qui in exitu sunt constituti, uetus et canonica lex in eis seruabitur et nunc. itaque si quis in exitu fuerit constitutus nouissimi et necessarii</rdg>
+            </app>
+            <app type="orthographic">
+              <lem wit="#DionI #DionII #Caec #Prisc">uiatico</lem>
+              <rdg wit="#Ingil">uiatici</rdg>
+            </app>
+            <app type="substitution">
+              <lem wit="#DionI #DionII">minime priuetur</lem>
+              <rdg wit="#Caec">debere fraudari</rdg>
+              <rdg wit="#Prisc">non priuetur</rdg>
+              <rdg wit="#Ingil">non fraudabitur</rdg>
+            </app>.
+          </p>
+        </div>
+        <div type="clause" n="2">
+          <p>
+            <app type="substitution">
+              <lem wit="#DionI #DionII">quod si</lem>
+              <rdg wit="#Caec #Ingil">si autem</rdg>
+              <rdg wit="#Prisc">si uero</rdg>
+            </app>
+            <app type="substitution">
+              <lem wit="#DionI #Caec">desperatus</lem>
+              <rdg wit="#DionII #Prisc">disperatus</rdg>
+              <rdg wit="#Ingil">dispectus</rdg>
+            </app>
+            <app type="addition">
+              <lem wit="#DionI #DionII #Prisc #Ingil"/>
+              <rdg wit="#Caec">a medicis</rdg>
+            </app>
+            <app type="substitution">
+              <lem wit="#DionI #DionII">et consecutus communionem oblationisque particeps factus</lem>
+              <rdg wit="#Caec">et oblationis uel communionis sacre particeps factus</rdg>
+              <rdg wit="#Prisc">eucaristia promerita et oblatione percepta</rdg>
+          <rdg wit="#Ingil">communionem fuerit consecutus et eucharistiam sumpserit</rdg>
+            </app>
+            <app type="substitution">
+              <lem wit="#DionI #DionII">iterum conualuerit</lem>
+              <rdg wit="#Caec">sanitatem receperit et post hec uixerit</rdg>
+              <rdg wit="#Prisc">iterum ad superstes redeat</rdg>
+          <rdg wit="#Ingil">postea uero inter uiuos fuerit inuentus</rdg>
+            </app>
+            <app type="substitution">
+              <lem wit="#DionI #DionII">sit inter eos qui communionem orationis tantummodo consequuntur</lem>
+              <rdg wit="#Caec">sit orans tantummodo cum his qui communicant, abstinens a communione se ipsum donec impleat tempus a magna synodo constitutum</rdg>
+              <rdg wit="#Prisc">sit inter eos qui orationibus tantum communicant</rdg>
+          <rdg wit="#Ingil">erit communicans orationi solae</rdg>
+            </app>.
+          </p>
+        </div>
+        <div type="clause" n="3">
+          <p>
+            <app type="substitution">
+              <lem wit="#DionI #DionII">generaliter autem omni cuilibet in exitu posito et poscenti sibi communionis gratiam tribui episcopus probabiliter ex oblatione dare debebit</lem>
+              <rdg wit="#Caec">postulantibus uero quibuslibet in fine suo communionem probabiliter episcopus dare debebit</rdg>
+              <rdg wit="#Prisc">omnino autem cuilibet morituro petenti sibi dari gratiam, episcopus cum probatione ei oblationem tradat</rdg>
+          <rdg wit="#Ingil">similiter et super omnes qui in exitu sunt constituti, petentibus communionem episcopus cum deliberatione inpertiatur eucharistiam</rdg>
+            </app>.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

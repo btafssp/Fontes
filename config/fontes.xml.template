@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE Configure PUBLIC "-//Jetty//Configure//EN" "http://www.eclipse.org/jetty/configure_9_3.dtd">
+<!-- Rendered into exist/etc/jetty/webapps/fontes.xml by start.command. Edit this template, not the rendered file. -->
+<Configure class="org.eclipse.jetty.server.handler.ContextHandler">
+  <Set name="contextPath">/fontes</Set>
+  <Set name="resourceBase">@FONTES_WEB@</Set>
+  <Set name="handler">
+    <New class="org.eclipse.jetty.server.handler.ResourceHandler">
+      <Set name="resourceBase">@FONTES_WEB@</Set>
+      <Set name="directoriesListed">false</Set>
+      <Set name="welcomeFiles">
+        <Array type="java.lang.String">
+          <Item>index.html</Item>
+        </Array>
+      </Set>
+    </New>
+  </Set>
+</Configure>
