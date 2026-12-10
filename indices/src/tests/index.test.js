@@ -69,7 +69,7 @@ check(/\.panel\{display:none;/.test(html), "panels hidden on screen by default")
 check(html.includes('#meta input[name="sec"]{position:absolute;left:-9999px}'), "radios are visually hidden");
 const sel = html.match(/<select id="coll">([\s\S]*?)<\/select>/)[1];
 const opts = [...sel.matchAll(/<option value="([^"]*)">([^<]*)<\/option>/g)].map((m) => [m[1], m[2]]);
-eq(opts.map((o) => o[0]).join("|"), "|canon|civil|X|VI|Clem.|Extrav. Io. XXII|Extrav. comm.|Decretum|Inst.|Dig.|Cod.|Nov.|Edicta|App.", "collection filter values");
+eq(opts.map((o) => o[0]).join("|"), "|canon|civil|X|VI|Clem.|Extrav. Io. XXII|Extrav. comm.|Decretum|Inst.|Dig.|Cod.|Nov.|Edicta|App.|Auth.", "collection filter values");
 eq(opts[0][1], "All collections", "filter label: all");
 eq(opts[1][1], "Canon law (all)", "filter label: canon law");
 eq(opts[2][1], "Civil law (all)", "filter label: civil law");
@@ -98,7 +98,8 @@ check(html.includes('<a href="https://creativecommons.org/licenses/by/4.0/">CC B
 check(html.includes("Copyright © 2026 Brian T. Austin."), "copyright line");
 check(html.includes("The source texts and editions (Reno, Grenoble, Gazlimed, and the others named under Sources) remain under their own terms."), "licence: source texts keep their own terms");
 check(!/MIT License|opensource\.org\/license\/mit/.test(html), "the earlier MIT wording is gone");
-check(html.includes("ligatures (ae/æ), u/v and i/j are ignored"), "How to search states the folding rules");
+check(html.includes("ligatures (ae/æ), u/v and i/j are ignored. So are h and the difference between ae, oe and e") && html.includes("<i>michi</i> = <i>mihi</i>") && html.includes("<i>coelum</i> = <i>caelum</i> = <i>celum</i>"), "How to search states the folding rules (ae/oe/e, h)");
+check(html.includes("<i>coll. ix tit. 1</i>") && html.includes("<i>Auth. coll. 4.1</i>") && html.includes("<i>Nov. 22 c. 3</i>") && html.includes("not Nov. 122 or 220"), "How to search states the exact locus search");
 check(html.includes("<i>(v)</i> = vulgate reading; <i>ult.</i> = last part of a chapter; † = listed only in the per-collection index of Ochoa–Diez; <i>(palea)</i> = a palea of the Decretum"), "Markers text");
 check(html.includes("Small numerals after an incipit (¹, ², …) distinguish homonyms."), "Markers: superscripts");
 check(html.includes("Titles are grouped when their text is identical after folding"), "Titles grouping rule");
@@ -157,7 +158,7 @@ check(statsHtml.includes("Dig.: 1 with no text on the Grenoble page; Cod.: 145 G
 section("sources");
 const srcHtml = html.match(/<section id="sources"[\s\S]*?<\/section>/)[0];
 const srcIds = [...srcHtml.matchAll(/<li id="(src-[a-z0-9-]+)">/g)].map((m) => m[1]);
-eq(srcIds.join(" "), "src-reno src-friedberg src-mgh src-intratext src-augustana src-grenoble src-kuttner src-donahue src-ochoa-1965 src-ochoa-1964 src-gazlimed src-nicolini", "source entries and order");
+eq(srcIds.join(" "), "src-reno src-friedberg src-mgh src-intratext src-augustana src-grenoble src-kuttner src-donahue src-krueger-auth src-ochoa-1965 src-ochoa-1964 src-gazlimed src-nicolini", "source entries and order");
 for (const u of [
   "https://www.digital-decretals.com/", "https://www.digital-decretals.com/abbreviations/",
   "https://geschichte.digitale-sammlungen.de/decretum-gratiani/online/angebot", "https://www.intratext.com/ixt/lat0833/",
@@ -176,8 +177,9 @@ for (const m of srcHtml.matchAll(/<a href="([^"]+)"/g)) check(/^https:\/\//.test
 
 section("corrigenda");
 const corr = html.match(/<section id="corrigenda"[\s\S]*?<\/section>/)[0];
-eq((corr.match(/<tbody>/g) || []).length, 6, "six corrigenda tables");
-eq((corr.match(/<tr><td>/g) || []).length, 27, "27 verified source errors");
+eq((corr.match(/<tbody>/g) || []).length, 7, "seven corrigenda tables");
+eq((corr.match(/<tr><td>/g) || []).length, 30, "30 verified source errors");
+check(corr.includes("Krueger") && corr.includes("Sacramenta puberum") && corr.includes("2, 27, 1") && corr.includes("Hallebeek"), "Corrigenda: Krueger Authenticae table, Sacramenta puberum 2, 26, 1 for 2, 27, 1 (Hallebeek)");
 eq((corr.match(/<p class="note">/g) || []).length, 1, "one Friedberg note");
 check(corr.includes("Ratio nulla") && corr.includes("Natio nulla"), "Corrigenda: Ratio / Natio nulla (Ochoa p. 45, Gazlimed)");
 check(/<h2>Corrigenda of the sources<\/h2>/.test(corr), "Corrigenda heading");
@@ -311,10 +313,10 @@ eq(loadPage(PAGE, { hash: "" }).tabs().length, 0, "empty hash opens nothing");
 
 // ---------------------------------------------------------------- folding and search
 section("folding");
-eq(fold("Æquitas"), "aequitas", "Æ folds to ae");
-eq(fold("æquitas"), "aequitas", "æ folds to ae");
-eq(fold("ǽ"), "ae", "ǽ folds to ae");
-eq(fold("Œconomus"), "oeconomus", "œ folds to oe");
+eq(fold("Æquitas"), "equitas", "Æ folds to e (ae = e)");
+eq(fold("æquitas"), "equitas", "æ folds to e (ae = e)");
+eq(fold("ǽ"), "e", "ǽ folds to e (ae = e)");
+eq(fold("Œconomus"), "economus", "œ folds to e (oe = e)");
 eq(fold("QUALITER"), "qualiter", "case");
 eq(fold("Qualíter"), "qualiter", "accents");
 eq(fold("vivere"), "uiuere", "v is u");
@@ -325,8 +327,8 @@ eq(fold("  Ab   illo,  usuram! "), "ab illo usuram", "punctuation and spaces col
 eq(fold("Dig. 4.7.8.1"), "dig 4 7 8 1", "numbers keep their digits");
 eq(fold(""), "", "empty string");
 eq(fold(12), "12", "numbers are stringified");
-eq(fold("ae"), "ae", "two-letter ae is kept as typed");
-check(fold("equitas") !== fold("aequitas"), "'equitas' does not fold to 'aequitas'");
+eq(fold("ae"), "e", "ae is e");
+eq(fold("equitas"), fold("aequitas"), "'equitas' folds like 'aequitas'");
 
 section("search");
 page.type(""); eq(res(), "", "empty query clears results"); eq(info(), "", "empty query clears info");
@@ -342,7 +344,7 @@ check(/Ad legem Iuliam maiestatis/.test(res()), "'maiest' finds Ad legem Iuliam 
 page.type("aequitas"); const nAeq = info();
 page.type("æquitas"); eq(info(), nAeq, "æ typed = ae typed");
 page.type("AEQUITAS"); eq(info(), nAeq, "AE capitals");
-page.type("equitas"); check(/0 incipits/.test(info()), "'equitas' (no ae) finds no incipit");
+page.type("equitas"); eq(info(), nAeq, "'equitas' (no ae) = 'aequitas'");
 page.type("zzzzqx"); check(/<p class="var">No title found\.<\/p>/.test(res()) && /No incipit found/.test(res()), "nonsense: no title, no incipit");
 eq(info(), "0 titles; 0 incipits", "info for no hits");
 page.type("a"); eq(findInc("a", "").length, 0, "one-letter query gives no incipits");
@@ -417,26 +419,26 @@ section("show-more");
 {
   page.setColl("");
   page.type("ius");
-  const nIusInc = findInc("ius", "").length;
+  const nIusInc = findInc("ius", "").length, nIusT = 78;
   check(nIusInc > 80, "'ius' has more than 80 incipits (" + nIusInc + ")");
-  eq(info(), "78 titles; " + nIusInc + " incipits (first 80 shown)", "'ius' first page");
+  eq(info(), nIusT + " titles; " + nIusInc + " incipits (first 80 shown)", "'ius' first page");
   eq(countOf(/class="inc"/g), 80, "80 incipits shown first");
   check(res().indexOf("Show more incipits (" + (nIusInc - 80) + " remaining)") >= 0, "Show more incipits (" + (nIusInc - 80) + " remaining)");
-  check(!/id="moreTit"/.test(res()), "no Show more titles with 78 titles");
+  check(!/id="moreTit"/.test(res()), "no Show more titles with 80 titles");
   page.clickRes({ id: "moreInc" });
   eq(countOf(/class="inc"/g), 280, "after Show more: 280 incipits");
-  eq(info(), "78 titles; " + nIusInc + " incipits (first 280 shown)", "info after show more");
+  eq(info(), nIusT + " titles; " + nIusInc + " incipits (first 280 shown)", "info after show more");
   check(res().indexOf("Show more incipits (" + (nIusInc - 280) + " remaining)") >= 0, (nIusInc - 280) + " remaining");
   page.type("ius"); eq(countOf(/class="inc"/g), 80, "typing resets to 80");
   page.clickRes({ id: "moreInc" }); page.setColl("civil"); eq(countOf(/class="inc"/g) <= 80, true, "changing the collection resets to 80");
   page.setColl("");
   page.type("de");
-  eq(info(), "1251 titles (first 80 shown); 3566 incipits (first 80 shown)", "'de' first page");
-  check(/Show more titles \(1171 remaining\)/.test(res()), "Show more titles (1171 remaining)");
+  eq(info(), "1260 titles (first 80 shown); 3566 incipits (first 80 shown)", "'de' first page");
+  check(/Show more titles \(1180 remaining\)/.test(res()), "Show more titles (1180 remaining)");
   eq(countOf(/<div class="g">/g), 80, "80 title groups shown");
   page.clickRes({ id: "moreTit" });
   eq(countOf(/<div class="g">/g), 280, "280 title groups after Show more titles");
-  check(/Show more titles \(971 remaining\)/.test(res()), "971 remaining");
+  check(/Show more titles \(980 remaining\)/.test(res()), "980 remaining");
   eq(page.get("incShown"), 80, "incipits stay at 80 while titles expand");
   page.clickRes({ id: "moreInc" }); eq(page.get("incShown"), 280, "incShown is 280 after expanding incipits");
   eq(page.get("titShown"), 280, "titShown stays 280");
@@ -528,7 +530,7 @@ section("prefixes");
   eq(findInc("jus", "").length, iusN, "'jus' = 'ius'");
   const qv = findInc("quaeu", "");
   check(qv.length > 0, "'quaeu' (prefix of quaevis / quaeve) finds incipits");
-  check(qv.every((h) => G("IH")[h[1]].indexOf(" quaeu") >= 0), "'quaeu' hits start with quaeu after folding");
+  check(qv.every((h) => G("IH")[h[1]].indexOf(" " + fold("quaeu")) >= 0), "'quaeu' hits start with quaeu after folding");
   const vel = findInc("vel", "");
   check(vel.length > 0, "'vel' (folds to uel) finds incipits");
   check(vel.every((h) => G("IH")[h[1]].indexOf(" uel") >= 0), "'vel' hits contain a word starting uel");
@@ -787,6 +789,345 @@ section("build");
   check(["@@CSS@@", "@@STATS@@", "@@SOURCES@@", "@@CORRIGENDA@@", "@@ABOUT@@", "@@CONTACT@@", "@@APP@@"].every((s) => tpl.split(s).length === 2), "page.html has each slot once");
   const app = fs.readFileSync(path.join(SRC, "template", "app.js"), "utf8");
   check(["@@D@@", "@@INC@@", "@@INS@@", "@@CIV@@", "@@MG@@", "@@IT@@", "@@RX@@"].every((s) => app.split(s).length === 2), "app.js has each data slot once");
+}
+
+// ---------------------------------------------------------------- Codex Authenticae (Krueger)
+section("authenticae");
+{
+  const AU = G("AU"), findAuth = G("findAuth"), auHTML = G("auHTML");
+  eq(AU.length, 223, "223 Authenticae");
+  eq(readData("authenticae.json").length, 223, "data/authenticae.json records");
+  check(AU.every((r, i) => r[0] === i + 1), "Krueger's order (seq 1..223)");
+  const firstInc = (q) => { const h = findAuth(q, ""); return h.length ? AU[h[0]][3] : null; };
+  eq(firstInc("Quas actiones"), "Quas actiones alias decennalis", "incipit: Quas actiones");
+  eq(firstInc("hoc ius porrectum"), "Hoc ius porrectum", "incipit: Hoc ius porrectum");
+  eq(firstInc("Talis alienatio"), "Talis alienatio", "incipit: Talis alienatio");
+  const ta = AU[findAuth("Talis alienatio", "")[0]];
+  eq(ta[1] + ">" + ta[2], "8,36,4>8,36,5", "Talis alienatio: printed 8,36,4, Krueger 8,36,5");
+  check(auHTML(findAuth("Talis alienatio", "")[0]).includes("Auth. ad C. 8, 36, 4 (Krueger 5)") && ta[5] === "CJ8.htm#8.36.5", "Talis alienatio displays (Krueger 5) and links to Cod. 8.36.5");
+  for (const q of ["Auth. ad C. 1, 2, 14", "auth 1.2.14", "C. 1.2.14"]) eq(findAuth(q, "").length, 12, "locus query " + q);
+  eq(findAuth("auth 8.36.5", "").map((i) => AU[i][3]).join(), "Talis alienatio", "Krueger locus query auth 8.36.5");
+  check(findAuth("Nov. 7 c. 1", "").some((i) => AU[i][3] === "Hoc ius porrectum"), "Novel chapter query Nov. 7 c. 1");
+  check(findAuth("nov 120.6.3", "").some((i) => AU[i][3] === "Hoc ius porrectum"), "Novel paragraph query nov 120.6.3");
+  check(findAuth("Nov. 72 c. 4", "").some((i) => AU[i][3] === "Minoris debitor"), "chapter range Nov. 72 c. 2—5 matches c. 4");
+  eq(findAuth("haeredibus", "").length, findAuth("heredibus", "").length, "ae/e folding is shared");
+  eq(findAuth("Quas actiones", "Dig.").length, 0, "hidden under another collection filter");
+  eq(findAuth("Quas actiones", "Auth.").length, 1, "shown under Auth.");
+  check(AU.filter((r) => r[4] === "integral").map((r) => r[1]).join() === "1,2,23,4,29,22", "two integral Authenticae");
+  eq(AU.filter((r) => r[4] === "Frid. I").length, 2, "two Frederick I rows");
+  eq(AU.filter((r) => r[4] === "Frid. II").length, 11, "eleven Frederick II rows");
+  check(AU.filter((r) => r[7]).length >= 9, "data notes present (blurred rows, shift, uncertain)");
+  // Vulgate lex numbers (krueger-vulgate-numbers.tsv): the printed table number N links to the Krueger lex whose vulgate number is N.
+  const shifted = {
+    "Causa quae fit": "1,3,32>1,3,31", "Clericus quoque": "1,3,32>1,3,31", "Statuimus ut nullus": "1,3,32>1,3,31",
+    "Licentiam habeat": "1,3,33>1,3,32", "Sed dignitas": "1,3,33>1,3,32", "Presbyteros aut": "1,3,33>1,3,32",
+    "Adscripticios": "1,3,36>1,3,35", "Si servus": "1,3,36>1,3,35",
+    "Episcopalis dignitas": "1,3,37>1,3,36", "Verum et si legitimo": "1,3,37>1,3,36",
+    "Si captivi": "1,3,48>1,3,47", "Presbyteros diacones": "1,3,51>1,3,50",
+    "Talis alienatio": "8,36,4>8,36,5", "Haec ita si pactum": "8,39,2>8,39,1",
+    "Sed hodie adultera": "9,9,29>9,9,28", "Si quis ei": "9,9,29>9,9,28",
+  };
+  for (const k of Object.keys(shifted)) { const r = AU.find((x) => x[3] === k); eq(r[1] + ">" + r[2], shifted[k], "vulgate lex: " + k + " " + shifted[k]); check(r[7].includes("printed as vulgate lex"), "note on shifted row " + k); }
+  eq(AU.filter((r) => r[1] !== r[2] && r[1].split(",").slice(0, 2).join() === r[2].split(",").slice(0, 2).join()).length, 16, "exactly 16 rows link to a different Krueger lex in the same title");
+  eq(AU.filter((r) => r[1] !== r[2]).length, 17, "17 rows link away from the printed locus (16 vulgate lex numbers + 1 misprinted title)");
+  eq(auHTML(AU.findIndex((x) => x[3] === "Haec ita si pactum")).includes("Auth. ad C. 8, 39, 2 (Krueger 1)"), true, "Haec ita si pactum displays (Krueger 1)");
+  eq(auHTML(AU.findIndex((x) => x[3] === "Sed hodie adultera")).includes("Auth. ad C. 9, 9, 29 (Krueger 28)"), true, "Sed hodie adultera displays (Krueger 28)");
+  const flagged = AU.filter((r) => /no lex has vulgate|two lexes carry/.test(r[7]));
+  eq(flagged.map((r) => r[1]).join(), "1,3,30", "one row flagged: no Krueger lex has vulgate number 30 in 1,3");
+  check(flagged[0][1] === flagged[0][2], "flagged row stays linked at the printed number");
+  { // Sacramenta puberum: the table prints 2, 26, 1; the Authentica stands after C. 2, 27 (28), 1 (Hallebeek, Ius Commune 22 (1995), p. 35)
+    const sp = AU.find((x) => x[3] === "Sacramenta puberum sponte facta"), i = AU.indexOf(sp);
+    eq(sp[1] + ">" + sp[2], "2,26,1>2,27,1", "Sacramenta puberum: printed 2, 26, 1 links to Krueger 2, 27, 1");
+    eq(sp[5], "CJ2.htm#2.27.1", "Sacramenta puberum: Grenoble anchor 2.27.1");
+    check(sp[7].includes("misprint") && sp[7].includes("2, 27 (28), 1"), "Sacramenta puberum: note names the misprint and the vulgate locus");
+    check(auHTML(i).includes("Auth. ad C. 2, 26, 1 (Krueger 2, 27, 1)") && auHTML(i).includes("Cod. 2.27.1 Grenoble"), "Sacramenta puberum: displays the printed locus and the Krueger locus");
+    eq(findAuth("auth 2.27.1", "").map((j) => AU[j][3]).join(), "Sacramenta puberum sponte facta", "Sacramenta puberum found by the Krueger locus auth 2.27.1");
+    eq(findAuth("auth 2.26.1", "").map((j) => AU[j][3]).join(), "Sacramenta puberum sponte facta", "Sacramenta puberum found by the printed locus auth 2.26.1");
+  }
+  for (const loc of ["4,20,11", "4,20,18", "4,20,19"]) check(AU.filter((r) => r[1] === loc).every((r) => r[1] === r[2] && !/not established/.test(r[7])), loc + " resolved: Krueger lex = printed, no flag");
+  { // independent check of every row against the data file
+    const tab = {};
+    for (const l of fs.readFileSync(path.join(SRC, "authenticae", "krueger-vulgate-numbers.tsv"), "utf8").split("\n")) {
+      if (!l || l[0] === "#" || l.startsWith("book\t")) continue;
+      const f = l.split("\t"); (tab[f[0] + "," + f[1]] = tab[f[0] + "," + f[1]] || {})[f[2]] = f[3];
+    }
+    let bad = 0;
+    for (const r of AU) {
+      const p = r[1].split(","), t = tab[p[0] + "," + p[1]], k = r[2].split(",")[2];
+      if (r[1] === "2,26,1") continue; // corrected title (Corrigenda), not a vulgate shift
+      if (!t || p.length < 3) { if (r[1] !== r[2]) bad++; continue; }
+      const v = t[k] !== undefined ? t[k] : k;
+      if (r[1] !== r[2] && v !== p[2]) bad++;
+    }
+    eq(bad, 0, "every shifted row: the Krueger lex's vulgate number equals the printed number");
+  }
+  page.el("coll").value = ""; page.type("Hoc ius porrectum");
+  check(res().includes('<h2 class="sec">Authenticae (1)</h2>') && res().includes("Nov07.htm#7.1") && res().includes("CJ1.htm#1.2.14"), "rendered: section, Novel and Codex links");
+  page.type("");
+}
+
+section("appendix");
+{
+  const places = {};
+  D.forEach((g) => g[1].forEach((p) => { if (p[0] === "App.") places[p[1]] = g[0]; }));
+  eq(Object.keys(places).sort().join("|"), "App. 1|App. 2|App. 3|App. 4|App. 5|App. 8", "App. title places: 1-5 and 8 only");
+  const want = {
+    "App. 1": "De adscripticiis et colonis",
+    "App. 2": "Iussio iustiniani imperatoris pro privilegio concilii byzaceni",
+    "App. 3": "Iussio iustiniani imperatoris pro privilegio concilii byzaceni",
+    "App. 4": "Ne quis metetur ob occasiones privatas aut publicas",
+    "App. 5": "De metaxa",
+    "App. 8": "Lex quae data est pro debitoribus in italia et sicilia",
+  };
+  for (const k of Object.keys(want)) eq(places[k], want[k], k + " rubric as printed by Schoell-Kroll (pp. 796-803)");
+  for (const k of ["App. 6", "App. 7", "App. 9"]) check(!(k in places), k + " has no title (Schoell-Kroll print no rubric)");
+  const appInc = CIV.filter((r) => /^App\. /.test(r[2])).map((r) => r[2]);
+  for (const k of ["App. 6", "App. 7.1", "App. 9"]) check(appInc.includes(k), k + " incipit is indexed");
+  const about = html.match(/<section id="about"[\s\S]*?<\/section>/)[0];
+  const gaps = about.slice(about.indexOf("<h3>Known gaps</h3>"), about.indexOf("<h3>Wishlist</h3>"));
+  const wish = about.slice(about.indexOf("<h3>Wishlist</h3>"));
+  check(gaps.includes("App. 6, 7, 9 (no rubric)") && gaps.includes("print no rubric for App. 6 or 9"), "Known gaps: App. 6, 7, 9 have no rubric in Schoell-Kroll");
+  check(gaps.includes("CONSTITUTIO PRAGMATICA") && gaps.includes("running head"), "Known gaps: running head Constitutio pragmatica named as a running head");
+  check(!wish.includes("App. 6"), "Wishlist: the App. 6, 7, 9 line is removed");
+  const sources = html.match(/<section id="sources"[\s\S]*?<\/section>/)[0];
+  check(sources.includes("The rubrics of the Appendix to the Novels (App. 1–9) were checked"), "Sources: Appendix rubrics checked against Schoell-Kroll");
+}
+
+// ---------------------------------------------------------------- vulgate titles and numbers (Donahue; Kuttner check)
+section("vulgate");
+{
+  const VDIR = path.join(SRC, "vulgate");
+  const tsv = (f) => fs.readFileSync(path.join(VDIR, f), "utf8").split("\n").filter((l) => l && !l.startsWith("#")).map((l) => l.split("\t"));
+  const table = (f) => { const [h, ...r] = tsv(f); return r.map((c) => Object.fromEntries(h.map((k, i) => [k, c[i] || ""]))); };
+  const vul = readData("vulgate.json");
+  // the builder is current and writes nothing new
+  const before = fs.readFileSync(path.join(SRC, "data", "vulgate.json"), "utf8");
+  const bv = cp.spawnSync("python3", [path.join(VDIR, "build_vulgate.py")], { encoding: "utf8" });
+  check(bv.status === 0, "build_vulgate.py runs: " + (bv.stderr || "").slice(0, 200));
+  eq(fs.readFileSync(path.join(SRC, "data", "vulgate.json"), "utf8"), before, "data/vulgate.json is up to date with the sources");
+  // every variant is on its place in the page; printed titles are unchanged
+  const places = {};
+  D.forEach((g) => g[1].forEach((p) => { places[p[1]] = [g, p]; }));
+  eq(D.map((g) => g[0]).join("|"), readData("canon-titles.json").concat(readData("civil-titles.json")).map((g) => g[0]).join("|"), "group (printed) titles unchanged by the vulgate variants");
+  let nv = 0;
+  for (const [code, vs] of Object.entries(vul.p)) {
+    const pv = places[code][1][9];
+    if (JSON.stringify(pv && pv.v) !== JSON.stringify(vs)) nv++;
+  }
+  eq(nv, 0, "every place in vulgate.json carries exactly its variants in the page");
+  eq(D.reduce((n, g) => n + g[1].filter((p) => p[9] && p[9].v).length, 0), Object.keys(vul.p).length, "no other place has variants");
+  const cnt = { "Dig.": { t: 0, n: 0, s: 0, p: 0 }, "Cod.": { t: 0, n: 0, s: 0, p: 0 }, "Nov.": { t: 0, n: 0, s: 0, p: 0 } };
+  for (const [code, vs] of Object.entries(vul.p)) { const c = cnt[code.split(" ")[0]]; c.p++; vs.forEach((v) => c[v[0]]++); }
+  eq(JSON.stringify(cnt), JSON.stringify({ "Dig.": { t: 5, n: 3, s: 23, p: 28 }, "Cod.": { t: 152, n: 2, s: 116, p: 236 }, "Nov.": { t: 117, n: 171, s: 0, p: 168 } }), "counts added per collection (titles, notes, shifted numbers, places)");
+  eq(JSON.stringify(vul.meta.counts["Cod."]), JSON.stringify({ n: 2, s: 116, t: 152 }), "meta counts match");
+  const stats = html.match(/<section id="stats"[\s\S]*?<\/section>/)[0];
+  const vrow = (k) => (stats.match(new RegExp("<tr><td>" + k.replace(".", "\\.") + "</td><td class=\"n\">(\\d+)</td><td class=\"n\">(\\d+)</td><td class=\"n\">(\\d+)</td></tr>")) || []).slice(1).map(Number).join(",");
+  eq(vrow("Dig."), "28,5,26", "Stats: Dig. vulgate variants");
+  eq(vrow("Cod."), "236,152,118", "Stats: Cod. vulgate variants");
+  eq(vrow("Nov."), "168,117,171", "Stats: Nov. vulgate variants");
+
+  // every Donahue Novel title is found, at its Novel
+  const dn = table("donahue-nov.tsv");
+  eq(dn.length, 171, "Donahue Novellae table: 171 rows");
+  let nTitles = 0; const missing = [];
+  page.el("coll").value = "";
+  for (const r of dn) {
+    if (r.title_1604 === "[None]") continue;
+    let nov = r.no.replace(/^\*\s*/, "").split(" ")[0];
+    if (r.seq === "309" && r.l1604 === "33") nov = "33";
+    let q = r.title_1604, target = "Nov. " + parseInt(nov, 10);
+    if (/^Incipit/.test(q)) { target = "Nov. 8"; }
+    else nTitles++;
+    page.type(q);
+    if (!res().includes('<span class="loc">' + target + (target === "Nov. 8" ? "" : "")) ) missing.push(nov + ": " + q.slice(0, 40));
+  }
+  eq(nTitles, 164, "164 Novel titles in Donahue's table (166 rows with a title less the two Incipit headings)");
+  eq(missing.join(" | "), "", "every Donahue Novel title (and the Incipit heading of 8 Edictum / 8 Notitia) finds its Novel");
+  // every vulgate title variant is found at its place
+  const bad = [];
+  for (const [code, vs] of Object.entries(vul.p)) for (const v of vs) if (v[0] === "t") { page.type(v[1]); if (!res().includes('<span class="loc">' + code)) bad.push(code + ": " + v[1].slice(0, 40)); }
+  eq(bad.join(" | "), "", "every vulgate title variant (Dig., Cod., Nov.) finds its place");
+  page.type("");
+
+  // samples: Digest and Codex
+  const samples = [["Unde liberi", "Dig. 38.6"], ["Pro soluto", "Dig. 41.3"], ["De privilegiis creditorum", "Dig. 42.5"], ["De aqua quotidiana", "Dig. 43.20"],
+    ["De praepositis agentium in rebus", "Cod. 12.20"], ["De calculi errore", "Cod. 2.5"], ["De his qui ad ecclesias confugiunt vel ibi exclamant", "Cod. 1.12"],
+    ["Nemini licere signum salvatoris christi humi", "Cod. 1.8"], ["Ut omnes iudices tam civiles quam militares post administrationem depositam", "Cod. 1.49"]];
+  for (const [q, code] of samples) { page.type(q); check(res().includes('<span class="loc">' + code), "vulgate title '" + q + "' finds " + code); }
+  page.type("");
+  // numbering shown and searchable
+  const html1 = (code) => G("placeHTML")(places[code][1]);
+  const shows = (code, txt) => html1(code).includes("vulg. no. " + txt);
+  check(shows("Cod. 8.11", "Cod. 8.12") && shows("Cod. 8.58", "Cod. 8.59"), "Cod. 8.11 -> vulgate 8.12 (Book 8 +1 after the inserted De novi operis nunciatione)");
+  check(!html1("Cod. 8.10").includes("vulg. no.") && !html1("Cod. 8.9").includes("vulg. no."), "Cod. 8.9, 8.10 have no vulgate number");
+  check(shows("Cod. 10.32", "Cod. 10.31") && shows("Cod. 10.56", "Cod. 10.55") && !html1("Cod. 10.57").includes("vulg. no.") && !places["Cod. 10.31"], "Cod. 10.32-10.56 are one lower; 10.57 on is not shown (unresolved)");
+  check(shows("Cod. 12.21", "Cod. 12.22") && !html1("Cod. 12.20").includes("vulg. no. Cod."), "Cod. 12.21 -> vulgate 12.22");
+  check(!html1("Cod. 2.8").includes("vulg. no.") && !html1("Cod. 11.3").includes("vulg. no."), "Book 2 and Book 11: no vulgate number (sources conflict or are silent)");
+  check(shows("Dig. 38.7", "Dig. 38.8") && shows("Dig. 41.4", "Dig. 41.5") && shows("Dig. 42.6", "Dig. 42.7") && shows("Dig. 37.8", "Dig. 37.9") && shows("Dig. 37.9", "Dig. 37.8"), "Dig. numbering: 38, 41, 42 shifted; 37.8 and 37.9 reversed");
+  check(html1("Nov. 35").includes("vulg. Lyon 1604: no. 36 [Donahue: i.e. 35], Coll. 4.14, col. 241"), "Nov. 35 shows the Lyon 1604 number, collatio.title and column");
+  check(html1("Nov. 33").includes("vulg. Lyon 1604: no. 33, Coll. 4.12, col. 238") && html1("Nov. 33").includes("Auth. Coll. 4.4"), "Nov. 33: Lyon 4.12 beside Kuttner's Auth. Coll. 4.4");
+  check(html1("Nov. 8").includes("Incipit : Scriptum est exemplar") && html1("Nov. 8").includes("Iusiurandum quod praestatur ab his qui administrationem accipiunt"), "Nov. 8: Edictum / Notitia headings and the Iusiurandum title");
+  check(html1("Nov. 32").includes("no title printed (Donahue [None])") && !/<i>\[None\]<\/i>/.test(res() + html1("Nov. 32")), "[None] is never shown as a title");
+  page.type("Lyon 1604 Coll 4.14"); check(res().includes('<span class="loc">Nov. 35'), "the Lyon placement note is searchable");
+  page.type("cod 8.12"); check(res().includes('<span class="loc">Cod. 8.11') && res().includes('<span class="loc">Cod. 8.12'), "searching 8.12 finds the vulgate 8.12 (= Cod. 8.11) as well as Cod. 8.12");
+  page.type("");
+  check(places["Cod. 8.10"][1][9].vulg === "De novi operis nunciatione" && places["Cod. 4.24"][1][9].vulg === "De pignoraticia actione", "Ochoa-Diez vulgate titles are kept");
+  // sources: Kuttner tables, internal agreement and the comparison
+  const ki = table("kuttner-index.tsv"), kt = table("kuttner-tabula.tsv");
+  eq(ki.length, 98, "Kuttner Index titulorum: 98 rubrics (pp. 82-85)");
+  eq(kt.length, 171, "Kuttner Tabula altera: 171 rows (168 Novels + 8 Edictum, Notitia, Iusiurandum; pp. 86-88)");
+  eq(new Set(kt.map((r) => parseInt(r.nov, 10))).size, 168, "Tabula altera covers Nov. 1-168");
+  let disagree = 0;
+  for (const r of ki) { const rows = kt.filter((x) => x.coll === r.coll.replace(",", ",")); if (!rows.some((x) => x.nov === r.nov)) disagree++; }
+  eq(disagree, 0, "Kuttner's Index and Tabula altera agree on the Novella of each of the 98 rubrics");
+  const chk = table("nov-check.tsv");
+  eq(chk.length, 171, "nov-check.tsv: every Donahue row compared");
+  eq(chk.filter((r) => r.status !== "agree").map((r) => r.nov + "=" + r.status).join(" "), "8I=notation 23=asterisk 33=row; asterisk 34=asterisk 35=asterisk 57=coll 65=asterisk 69=coll 82=coll 86=coll 100=coll 106=rubric 110=rubric 114=coll", "the 14 Donahue-Kuttner disagreements");
+  eq(tsv("lyon-vs-kuttner-placement.tsv").length - 1, 72, "72 Novels have a Lyon 1604 collatio.title different from Kuttner's");
+  check(about_has("72 Novels") && corr.includes("Nov. 23, 33, 34, 35 and 65") && corr.includes("distinguas a tit."), "About and Corrigenda state the comparison results");
+  eq(tsv("krueger-spotcheck.tsv").slice(1).filter((r) => r[0] === "8" && r[6] === "agrees").length, 29, "Krueger spot-check: 29 Book 8 headings agree");
+  eq(tsv("krueger-spotcheck.tsv").slice(1).filter((r) => r[0] === "12" && r[6] === "agrees").length, 18, "Krueger spot-check: 18 Book 12 headings agree");
+  eq(tsv("krueger-spotcheck.tsv").slice(1).filter((r) => r[0] === "2" && r[6] === "DISAGREES").length, 36, "Krueger spot-check: 36 Book 2 headings disagree with Donahue's note 17");
+  const gaps = html.match(/<section id="about"[\s\S]*?<\/section>/)[0];
+  check(gaps.includes("Cod. Book 2: Krueger’s title headings") && gaps.includes("Cod. Book 11") && gaps.includes("Cod. 10.57 onward") && gaps.includes("[None]"), "Known gaps lists what the vulgate step leaves out");
+  check(!/vulg\.[^<]{0,80}(?:civil|canon)-law/i.test(html), "no hyphenated civil law / canon law");
+}
+function about_has(t) { return html.match(/<section id="about"[\s\S]*?<\/section>/)[0].includes(t); }
+
+// ---------------------------------------------------------------- Reno rubrics moved to the right Novel
+section("reno-moves");
+{
+  const places = {};
+  for (const g of D) for (const p of g[1]) places[p[1]] = p;
+  const moved = [["48", "47", "ut praep. imp. nom.", "Ut praeponatur imperatoris nomen documentis"], ["71", "76", "haec constit. interpret.", "Haec constitutio interpretatur priorem constitutionem"],
+    ["109", "114", "ut divin. iuss. subscr. hab. glor. quaest.", "Ut divinae iussiones subscriptionem habeant gloriosi quaestoris"], ["133", "128", "de collator.", "De collatoribus et aliis capitulis"]];
+  for (const [from, to, abbr, rubric] of moved) {
+    const a = places["Nov. " + from], b = places["Nov. " + to];
+    check(b[2].includes(abbr) && b[3].some((x) => x.includes(rubric)) && b[6].some((x) => x.startsWith(rubric)), "Nov. " + to + " carries Reno's abbreviation and rubric");
+    check(b[3][0].startsWith("Reno, printed as Nov. " + from + ", here at Nov. " + to + " ("), "Nov. " + to + ": Reno's own number is kept in the note");
+    check(!a[2].length && !a[3].length && !a[6].length, "Nov. " + from + " no longer carries Reno's strings");
+  }
+  const tsvRows = fs.readFileSync(path.join(SRC, "vulgate", "reno-moves.tsv"), "utf8").trim().split("\n").slice(1).map((l) => l.split("\t"));
+  eq(tsvRows.map((r) => r[0] + ">" + r[1] + ":" + r[2]).join(" "), "48>47:283 71>76:379 109>114:533 133>128:636", "reno-moves.tsv: rows and Schoell-Kroll pages");
+  const corr = html.match(/<section id="corrigenda"[\s\S]*?<\/section>/)[0];
+  for (const pg of ["p. 283", "p. 379", "p. 533", "p. 636"]) check(corr.includes("Schöll–Kroll, <i>Corpus iuris civilis</i> III (1895), " + pg), "Corrigenda cite Schöll–Kroll " + pg);
+}
+
+// ---------------------------------------------------------------- locus search
+section("locus");
+{
+  page.setColl("");
+  const groups = () => [...res().matchAll(/<div class="g"><h3>/g)].length;
+  const allLocs = () => [...res().split('<h2 class="sec">Incipits')[0].matchAll(/<span class="loc">([^<]*?)(?: <span class="flag"|<\/span>)/g)].map((m) => m[1]);
+  const of = (code) => allLocs().filter((l) => l.indexOf(code) === 0);
+  const locs = () => allLocs().filter((l) => /^Nov\./.test(l)); // a title group also shows its Inst./Dig./Cod. places
+  const titlesN = () => +(info().match(/^(\d+) title/) || [])[1];
+  const incN = () => +(info().match(/(\d+) incipit/) || [])[1];
+  const authN = () => +((res().match(/Authenticae \((\d+)\)/) || [])[1] || 0);
+  // collatio: exact numbers, Roman or Arabic
+  for (const q of ["coll. 9 tit. 1", "coll. ix tit. 1", "Coll. IX tit. I", "collatio 9 titulus 1", "Auth. coll. 9.1", "coll. 9,1", "coll 9.1", "coll. viiii tit. i", "coll. 9, tit. 1"]) {
+    page.type(q); eq(titlesN(), 1, "'" + q + "': 1 title"); eq(locs().join("|"), "Nov. 118", "'" + q + "' = Nov. 118 (coll. 9.1) only"); eq(incN(), 0, "'" + q + "': no incipits"); eq(authN(), 0, "'" + q + "': no Authenticae");
+  }
+  for (const q of ["Auth. coll. 4.1", "coll. 4,1", "coll 4.1", "coll. iv tit. 1", "coll. iv tit. i", "coll. iiii tit. i", "Auth. coll. 4, 1", "Auth. coll. IV.I"]) {
+    page.type(q); eq(locs().join("|"), "Nov. 22", "'" + q + "' = Nov. 22 (coll. 4.1) only, not 4.10-4.17"); eq(titlesN(), 1, "'" + q + "': one title group");
+  }
+  page.type("Auth. coll. 4.1"); eq(info(), "1 title; 0 incipits", "'Auth. coll. 4.1' info");
+  page.type("coll. 9"); eq(titlesN(), 15, "'coll. 9': the 15 titles of collatio 9"); eq(locs()[0], "Nov. 118", "'coll. 9' starts with 9.1");
+  page.type("coll. ix"); eq(titlesN(), 15, "'coll. ix' = 'coll. 9'");
+  page.type("coll. 10"); eq(titlesN(), 0, "'coll. 10': no such collatio");
+  page.type("coll. 9 tit. 16"); eq(titlesN(), 0, "'coll. 9 tit. 16': no such titulus");
+  // every collatio.title of the data finds exactly the Novels that carry it, in all spellings
+  const ROM = ["", "i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix"];
+  const want = {};
+  // a title group is shown whole: all the Novels of the group that carries the collatio.title
+  for (const g of D) for (const p of g[1]) if (p[8] && p[8].items) for (const it of p[8].items) { const w = (want[it.coll] = want[it.coll] || new Set()); for (const q of g[1]) if (q[0] === "Nov.") w.add(q[1]); }
+  const keys = Object.keys(want);
+  check(keys.length >= 90, "collatio.title data: " + keys.length + " distinct loci");
+  let bad = 0;
+  for (const k of keys) {
+    const [c, t] = k.split(".");
+    for (const q of ["Auth. coll. " + c + "." + t, "coll. " + ROM[+c] + " tit. " + t, "coll. " + c + "," + t]) {
+      page.type(q); if (locs().sort().join("|") !== [...want[k]].sort().join("|") || incN() !== 0 || titlesN() > 2) { bad++; console.log("  locus mismatch:", q, locs()); }
+    }
+  }
+  eq(bad, 0, "every collatio.title searched three ways finds exactly its Novel(s)");
+  // Novels
+  const civNov22 = IREC.filter((r) => r.k === "v" && /^Nov\. 22(?![\d])/.test(r.loc[0])).length;
+  check(civNov22 > 20, "Nov. 22 has incipits in the data (" + civNov22 + ")");
+  for (const q of ["Nov. 22", "nov 22", "Nov.22", "Novella 22", "nov. 22"]) {
+    page.type(q); eq(titlesN(), 1, "'" + q + "': 1 title"); eq(locs()[0], "Nov. 22", "'" + q + "' = Nov. 22"); eq(incN(), civNov22, "'" + q + "': all incipits of Nov. 22, none of 122, 220");
+    check(findInc(q, "").every((h) => /^Nov\. 22(?![\d])/.test(IREC[h[1]].loc[0])), "'" + q + "': incipit loci start Nov. 22");
+  }
+  page.type("Nov. 22"); eq(authN(), 19, "'Nov. 22' still lists its 19 Authenticae");
+  page.type("Nov. 2"); eq(locs().join("|"), "Nov. 2", "'Nov. 2' is not 22, 120-129 or 200");
+  page.type("Nov. 122"); eq(locs().join("|"), "Nov. 122", "'Nov. 122' = Nov. 122 only");
+  page.type("Nov. 220"); eq(info(), "0 titles; 0 incipits", "'Nov. 220': nothing");
+  const n223 = IREC.filter((r) => r.k === "v" && /^Nov\. 22\.3(?![\d])/.test(r.loc[0])).length;
+  check(n223 > 0, "Nov. 22.3 has incipits");
+  for (const q of ["Nov. 22 c. 3", "nov 22 cap. 3", "Nov. 22.3", "nov 22 c 3"]) {
+    page.type(q); eq(titlesN(), 1, "'" + q + "': title Nov. 22"); eq(locs()[0], "Nov. 22", "'" + q + "' goes to Nov. 22"); eq(incN(), n223, "'" + q + "': the incipits of Nov. 22.3 only");
+  }
+  page.type("Nov. 22 praef."); eq(incN(), IREC.filter((r) => r.k === "v" && r.loc[0] === "Nov. 22 praef.").length, "'Nov. 22 praef.' = its preface incipit");
+  page.type("Nov. 22.2 pr."); check(findInc("Nov. 22.2 pr.", "").every((h) => IREC[h[1]].loc[0] === "Nov. 22.2 pr."), "'Nov. 22.2 pr.' finds that locus exactly");
+  page.type("Nov. 120.6.3"); eq(titlesN(), 1, "Nov. 120.6.3: title Nov. 120"); eq(locs()[0], "Nov. 120", "Nov. 120.6.3 goes to Nov. 120");
+  // other collections keep working
+  page.type("Dig. 48.4"); eq(of("Dig.").join("|"), "Dig. 48.4", "'Dig. 48.4' = that title"); check(findInc("Dig. 48.4", "").length > 6 && findInc("Dig. 48.4", "").every((h) => /^Dig\. 48\.4(?![\d])/.test(IREC[h[1]].loc[0])), "'Dig. 48.4': its incipits only");
+  page.type("Dig. 48.4.1"); eq(of("Dig.").join("|"), "Dig. 48.4", "'Dig. 48.4.1' goes to Dig. 48.4"); check(findInc("Dig. 48.4.1", "").every((h) => /^Dig\. 48\.4\.1(?![\d])|^Dig\. 48\.4 /.test(IREC[h[1]].loc[0])), "'Dig. 48.4.1': incipits of 48.4.1");
+  page.type("Dig. 4.7"); eq(of("Dig.").join("|"), "Dig. 4.7", "'Dig. 4.7' is not 4.70 or 14.7");
+  page.type("Dig. 48"); eq(titlesN(), Object.keys(places0("Dig.")).filter((k) => /^Dig\. 48\./.test(k)).length, "'Dig. 48': every title of book 48");
+  page.type("Cod. 1.2"); eq(of("Cod.").join("|"), "Cod. 1.2", "'Cod. 1.2' = that title (not 1.20-1.29 nor 11.2)");
+  page.type("Cod. 8.12"); check(of("Cod.").includes("Cod. 8.12") && of("Cod.").includes("Cod. 8.11"), "'Cod. 8.12' also finds the title whose vulgate number it is (Cod. 8.11)");
+  page.type("Inst. 1.1"); eq(of("Inst.").join("|"), "Inst. 1.1", "'Inst. 1.1' = that title only");
+  page.type("Edicta 2"); eq(of("Edicta").join("|"), "Edicta 2", "'Edicta 2' = that edictum (not 12)");
+  page.type("App. 1"); eq(of("App.").join("|"), "App. 1", "'App. 1' = that appendix");
+  page.setColl("canon"); page.type("Nov. 22"); eq(info(), "0 titles; 0 incipits", "collection filter 'canon': no Nov. 22");
+  page.setColl("civil"); page.type("Nov. 22"); eq(titlesN(), 1, "collection filter 'civil' keeps Nov. 22");
+  page.setColl("Nov."); page.type("coll. 9 tit. 1"); eq(locs().join("|"), "Nov. 118", "collection filter Nov. keeps the collatio search");
+  page.setColl("");
+  // other kinds of query are untouched
+  page.type("X 5.17"); check(titlesN() >= 0, "canon locus query still runs");
+  page.type("de nuptiis"); check(titlesN() > 0, "text query (de nuptiis) still finds titles");
+  page.type("coll. 4 tit"); check(titlesN() >= 0, "unparsable collatio query falls back to text without error");
+  // Authenticae locus search unchanged
+  for (const [q, n] of [["Auth. ad C. 1, 2, 14", 12], ["auth 1.2.14", 12], ["C. 1.2.14", 12], ["Nov. 7 c. 1", 1], ["nov 120.6.3", 1], ["Auth. coll. 4.1", 0], ["coll. ix tit. 1", 0]]) {
+    eq(G("findAuth")(q, "").length, n, "Authenticae for '" + q + "'");
+  }
+  function places0(code) { const o = {}; for (const g of D) for (const p of g[1]) if (p[0] === code) o[p[1]] = p; return o; }
+}
+
+// ---------------------------------------------------------------- spelling normalization
+section("spelling");
+{
+  page.setColl("");
+  const incN = () => +(info().match(/(\d+) incipit/) || [])[1];
+  const titlesN = () => +(info().match(/^(\d+) title/) || [])[1];
+  const groups = [["michi", "mihi"], ["nichil", "nihil"], ["praeceptum", "preceptum"], ["coelum", "caelum", "celum"], ["aequitas", "equitas"], ["Praecepta", "preceptis"].slice(0, 1).concat(["precepta"]), ["Michi", "MIHI"]];
+  for (const g of groups) {
+    eq(new Set(g.map(fold)).size, 1, "fold: " + g.join(" = "));
+    page.type(g[0]); const base = info();
+    for (const w of g.slice(1)) { page.type(w); eq(info(), base, "'" + w + "' finds what '" + g[0] + "' finds"); }
+    check(incN() + titlesN() > 0, "'" + g[0] + "' finds something (" + base + ")");
+  }
+  eq(fold("Christus"), fold("cristus"), "h is ignored: Christus = cristus");
+  eq(fold("charta"), fold("carta"), "h is ignored: charta = carta");
+  eq(fold("hic"), fold("ic"), "initial h is ignored");
+  check(fold("monacus") !== fold("monachus"), "documented limit: intervocalic ch counts as h, so monacus and monachus differ");
+  check(fold("praecepta") === fold("precepta") && fold("pœna") === fold("pena") && fold("poena") === fold("pena"), "ae, oe and e are the same letter");
+  eq(fold("Æ"), fold("e"), "Æ = e"); eq(fold("œ"), fold("oe"), "œ = oe"); eq(fold("coelum"), "celum", "coelum folds to celum");
+  // i/j and u/v were already folded and still are
+  eq(fold("iustitia"), fold("justitia"), "i = j"); eq(fold("vivere"), fold("uiuere"), "u = v"); eq(fold("Iulius"), fold("julius"), "I = J");
+  page.type("iustitia"); const nj = info(); page.type("justitia"); eq(info(), nj, "i/j in a query");
+  page.type("vel"); const nv = info(); page.type("uel"); eq(info(), nv, "u/v in a query");
+  // incipits are found whichever spelling is typed
+  const mihi = findInc("mihi", ""), michi = findInc("michi", "");
+  check(mihi.length > 100 && michi.length === mihi.length, "'michi' and 'mihi' find the same " + mihi.length + " incipits");
+  eq(findInc("praeceptum", "").length, findInc("preceptum", "").length, "'praeceptum' and 'preceptum' find the same incipits");
+  eq(findInc("coelum", "").length, findInc("caelum", "").length, "'coelum' and 'caelum' find the same incipits");
+  eq(findInc("celum", "").length, findInc("caelum", "").length, "'celum' and 'caelum' find the same incipits");
+  check(findInc("caelum", "").length >= 2, "'caelum' finds incipits");
+  check(findInc("nihil", "").length === findInc("nichil", "").length && findInc("nihil", "").length > 100, "'nihil' and 'nichil' find the same incipits");
+  // the page has no highlighting of matched text, so none can be lost
+  check(!/<mark|class="hl"/.test(html), "the page does not highlight matches (nothing to preserve)");
 }
 
 console.log((failed ? "FAILED " + failed + " of " : "OK ") + total + " checks" + (failed ? "" : " passed") + " in " + (Date.now() - t0) + " ms");

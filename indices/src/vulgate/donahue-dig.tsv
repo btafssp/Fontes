@@ -1,0 +1,430 @@
+# Source: Charles Donahue, Jr., Vulgate Corpus Iuris Civilis "metadata" (Ames Foundation), https://amesfoundation.law.harvard.edu/digital/CJCiv/CJCivMetadataDig.html (page last updated 11/06/26)
+# Table: Tomus I-III: titles corresponding to the modern edition (D.1-D.50). Titles are those of the Lyon 1604 edition (Gothofredus), verbatim; the footnote numeral printed after a title is split off into 'fn' and its text into 'fn_text'.
+image	col	modcite	title	fn	fn_text
+77	53	D.1.1	De iustitia et iure		
+81	62	D.1.2	De origine iuris et omnium magistratuum et successione prudentium		
+86	72	D.1.3	De legibus senatusque consultis et longa consuetudine		
+92	84	D.1.4	De constitutionibus principum		
+93	86	D.1.5	De statu hominum		
+97	94	D.1.6	De his qui sui vel alieni iuris sunt		
+100	100	D.1.7	De adoptionibus et emancipationibus et aliis modis quibus potestas solvitur		
+107	114	D.1.8	De divisione rerum et qualitate		
+110	119	D.1.9	De senatoribus		
+112	124	D.1.10	De officio consulis		
+113	125	D.1.11	De officio praefecti praetorio		
+113	126	D.1.12	De officio praefecti urbi		
+114	128	D.1.13	De officio quaestoris		
+115	130	D.1.14	De officio praetorum		
+116	131	D.1.15	De officio praefecti vigilum		
+117	133	D.1.16	De officio proconsulis et legati		
+121	141	D.1.17	De officio praefecti augustalis		
+121	142	D.1.18	De officio praesidis		
+125	150	D.1.19	De officio procuratoris caesaris vel rationalis		
+126	152	D.1.20	De officio iuridici		
+127	153	D.1.21	De officio eius, cui mandata est iurisdictio		
+129	157	D.1.22	De officio adsessorum		
+132	163	D.2.1	De iurisdictione		
+138	175	D.2.2	Quod quisque iuris in alterum statuerit, ut ipse eodem iure utatur		
+141	181	D.2.3	Si quis ius dicenti non obtemperaverit		
+142	183	D.2.4	De in ius vocando		
+147	194	D.2.5	Si quis in ius vocatus non ierit sive quis eum vocaverit, quem ex edicto non debuerit		
+148	196	D.2.6	In ius vocati ut eant aut satis vel cautum dent		
+149	197	D.2.7	Ne quis eum qui in ius vocabitur vi eximat		
+150	200	D.2.8	Qui satisdare cogantur vel iurato promittant vel suae promissioni committantur		
+157	214	D.2.9	Si ex noxali causa agatur, quemadmodum caveatur		
+159	217	D.2.10	De eo per quem factum erit quominus quis in iudicio sistat		
+161	221	D.2.11	Si quis cautionibus in iudicio sistendi causa factis non obtemperaverit		
+168	235	D.2.12	De feriis et dilationibus et diversis temporibus		
+171	241	D.2.13	De edendo		
+177	254	D.2.14	De pactis		
+206	312	D.2.15	De transactionibus		
+214	327	D.3.1	De postulando		
+219	337	D.3.2	De his qui notantur infamia		
+228	355	D.3.3	De procuratoribus et defensoribus		
+253	404	D.3.4	Quod cuiuscumque universitatis nomine vel contra eam agatur		
+257	411	D.3.5	De negotiis gestis		
+284	465	D.3.6	De calumniatoribus		
+287	472	D.4.1	De in integrum restitutionibus		
+290	477	D.4.2	Quod metus causa gestum erit		
+303	503	D.4.3	De dolo malo		
+316	530	D.4.4	De minoribus viginti quinque annis		
+343	584	D.4.5	De capite minutis		
+346	590	D.4.6	Ex quibus causis maiores viginti quinque annis in integrum restituuntur		
+359	616	D.4.7	De alienatione iudicii mutandi causa facta		
+363	624	D.4.8	De receptis: qui arbitrium receperint ut sententiam dicant		
+382	661	D.4.9	Nautae caupones stabularii ut recepta restituant		
+387	671	D.5.1	De iudiciis: ubi quisque agere vel conveniri debeat		
+409	715	D.5.2	De inofficioso testamento		
+424	746	D.5.3	De hereditatis petitione		
+455	808	D.5.4	Si pars hereditatis petatur		
+460	817	D.5.5	De possessoria hereditatis petitione		
+460	818	D.5.6	De fideicommissaria hereditatis petitione		
+461	819	D.6.1	De rei vindicatione		
+484	866	D.6.2	De publiciana in rem actione		
+491	879	D.6.3	Si ager vectigalis, id est emphyteuticarius, petatur	2	Godefroy brackets id est . His bracketing may indicate the more common Vulgate title.
+491	880	D.7.1	De usu fructu et quemadmodum quis utatur fruatur		
+511	920	D.7.2	De usu fructu adcrescendo		
+515	927	D.7.3	Quando dies usus fructus legati cedat		
+515	928	D.7.4	Quibus modis usus fructus vel usus amittitur		
+521	939	D.7.5	De usu fructu earum rerum, quae usu consumuntur vel minuuntur		
+523	944	D.7.6	Si usus fructus petetur vel ad alium pertinere negetur		
+525	948	D.7.7	De operis servorum		
+526	949	D.7.8	De usu et habitatione		
+530	958	D.7.9	Usufructuarius quemadmodum caveat		
+536	969	D.8.1	De servitutibus		
+540	977	D.8.2	De servitutibus praediorum urbanorum		
+549	996	D.8.3	De servitutibus praediorum rusticorum		
+558	1014	D.8.4	Communia praediorum tam urbanorum quam rusticorum		
+563	1024	D.8.5	Si servitus vindicetur vel ad alium pertinere negetur		
+571	1040	D.8.6	Quemadmodum servitutes amittuntur		
+576	1050	D.9.1	Si quadrupes pauperiem fecisse dicatur		
+579	1055	D.9.2	Ad legem aquiliam		
+597	1092	D.9.3	De his, qui effuderint vel deiecerint		
+600	1098	D.9.4	De noxalibus actionibus		
+611	1119	D.10.1	Finium regundorum		
+613	1124 4	D.10.2	Familiae erciscundae		
+631	1159	D.10.3	Communi dividundo		
+639	1176	D.10.4	Ad exhibendum		
+646	1190	D.11.1	De interrogationibus in iure faciendis et interrogatoriis actionibus		
+653	1204	D.11.2	De quibus rebus ad eundem iudicem eatur		
+654	1205	D.11.3	De servo corrupto		
+657	1211	D.11.4	De fugitivis		
+658	1213	D.11.5	De aleatoribus		
+659	1215	D.11.6	Si mensor falsum modum dixerit		
+660	1218	D.11.7	De religiosis et sumptibus funerum et ut funus ducere liceat		
+667	1231	D.11.8	De mortuo inferendo et sepulchro aedificando		
+668	1233	D.12.1	De rebus creditis si certum petetur et de condictione		
+687	1271	D.12.2	De iureiurando sive voluntario sive necessario sive iudiciali		
+701	1300	D.12.3	De in litem iurando		
+704	1306	D.12.4	De condictione causa data causa non secuta		
+712	1322	D.12.5	De condictione ob turpem vel iniustam causam		
+714	1326	D.12.6	De condictione indebiti		
+735	1368	D.12.7	De condictione sine causa		
+737	1371	D.13.1	De condictione furtiva		
+741	1379	D.13.2	De condictione ex lege		
+741	1379	D.13.3	De condictione triticiaria		
+743	1383	D.13.4	De eo quod certo loco dari oportet		
+748	1393	D.13.5	De pecunia constituta		
+754	1406	D.13.6	Commodati vel contra		
+762	1422	D.13.7	De pigneraticia actione vel contra.;		
+775	1448	D.14.1	De exercitoria actione		
+780	1458	D.14.2	De lege rodia [rhodia] de iactu		
+785	1467	D.14.3	De institoria actione		
+791	1479	D.14.4	De tributoria actione		
+795	1488	D.14.5	Quod cum eo, qui in aliena potestate est, negotium gestum esse dicetur		
+798	1493	D.14.6	De senatus consulto macedoniano		
+804	1505	D.15.1	De peculio		
+827	1551	D.15.2	Quando de peculio actio annalis est		
+828	1554	D.15.3	De in rem verso		
+837	1571	D.15.4	Quod iussu		
+838	1574	D.16.1	Ad senatus consultum velleianum		
+849	1596	D.16.2	De compensationibus		
+852	1602	D.16.3	Depositi vel contra		
+865	1628	D.17.1	Mandati vel contra		
+893	1684	D.17.2	Pro socio		
+913	1724	D.18.1	De contrahenda emptione et de pactis inter emptorem et venditorem compositis et quae res venire non possunt		
+931	1759	D.18.2	De in diem addictione		
+935	1768	D.18.3	De lege commissoria		
+937	1771	D.18.4	De hereditate vel actione vendita		
+943	1784	D.18.5	De rescindenda venditione et quando licet ab emptione discedere		
+945	1788	D.18.6	De periculo et commodo rei venditae		
+950	1798	D.18.7	De servis exportandis: vel si ita mancipium venierit ut manumittatur vel contra		
+952	1802	D.19.1	De actionibus empti venditi		
+974	1845	D.19.2	Locati conducti		
+993	1884	D.19.3	De aestimatoria		
+994	1885	D.19.4	De rerum permutatione		
+995	1887	D.19.5	De praescriptis verbis et in factum actionibus		
+1003	1903	D.20.1	De pignoribus et hypothecis et qualiter ea contrahantur et de pactis eorum		
+1013	1924	D.20.2	In quibus causis pignus vel hypotheca tacite contrahitur		
+1014	1926	D.20.3	Quae res pignori vel hypothecae datae olbigari non possunt		
+1016	1929	D.20.4	Qui potiores in pignore vel hypotheca habeantur et de his qui in priorum creditorum locum succedunt		
+1023	1943	D.20.5	De distractione pignorum et hypothecarum		
+1025	1948	D.20.6	Quibus modis pignus vel hypotheca solvitur		
+1030	1958	D.21.1	De aedilicio edicto et redhibitione et quanti minoris		
+1049	1996	D.21.2	De evictionibus et duplae stipulatione		
+1069	2036	D.21.3	De exceptione rei venditae et traditae		
+1070	2038	D.22.1	De usuris et fructibus et causis et omnibus accessionibus et mora		
+1084	2065	D.22.2	De nautico faenore		
+1086	2069	D.22.3	De probationibus et praesumptionibus		
+1093	2083	D.22.4	De fide instrumentorum et amissione eorum		
+1093	2084	D.22.5	De testibus		
+1099	2095	D.22.6	De iuris et facti ignorantia		
+1103	2103	D.23.1	De sponsalibus		
+1104	2106	D.23.2	De ritu nuptiarum		
+1114	2125	D.23.3	De iure dotium		
+1132	2161	D.23.4	De pactis dotalibus		
+1137	2172	D.23.5	De fundo dotali		
+1140	2177	D.24.1	De donationibus inter virum et uxorem		
+1160	2218	D.24.2	De divortiis et repudiis		
+23	1	D.24.3	Soluto matrimonio dos quemadmodum petatur		
+55	66	D.25.1	De impensis in res dotales factis		
+59	73	D.25.2	De actione rerum amotarum		
+65	85	D.25.3	De agnoscendis et alendis liberis vel parentibus vel patronis vel libertis		
+71	98	D.25.4	De inspiciendo ventre custodiendoque partu		
+74	104	D.25.5	Si ventris nomine muliere in possessionem missa eadem possessio dolo malo ad alium translata esse dicatur		
+76	107	D.25.6	Si mulier ventris nomine in possessione calumniae causa esse dicetur		
+77	109	D.25.7	De concubinis		
+78	111	D.26.1	De tutelis		
+82	120	D.26.2	De testamentaria tutela		
+89	134	D.26.3	De confirmando tutore vel curatore		
+92	139	D.26.4	De legitimis tutoribus		
+95	146	D.26.5	De tutoribus et curatoribus datis ab his qui ius dandi habent, et qui et in quibus causis specialiter dari possunt	7	Godefroy brackets ‘ab his’, ‘et qui’ and ‘in’.
+100	155	D.26.6	Qui petant tutores vel curatores et ubi petantur		
+101	158	D.26.7	De administratione et periculo tutorum et curatorum qui gesserint vel non et de agentibus vel conveniendis uno vel pluribus		
+133	222	D.26.8	De auctoritate et consensu tutorum et curatorum		
+138	232	D.26.9	Quando ex facto tutoris vel curatoris minores agere vel conveniri possunt		
+140	235	D.26.10	De suspectis tutoribus et curatoribus		
+145	245	D.27.1	De excusationibus		
+172	300	D.27.2	Ubi pupillus educari vel morari debeat et de alimentis ei praestandis		
+175	305	D.27.3	De tutelae et rationibus distrahendis et utili curationis causa actione		
+182	320	D.27.4	De contraria tutelae et utili actione		
+185	325	D.27.5	De eo qui pro tutore prove curatore negotia gessit		
+186	327	D.27.6	Quod falso tutore auctore gestum esse dicatur		
+189	334	D.27.7	De fideiussoribus et nominatoribus et heredibus tutorum et curatorum		
+191	338	D.27.8	De magistratibus conveniendis		
+194	344	D.27.9	De rebus eorum, qui sub tutela vel cura sunt, sine decreto non alienandis vel supponendis		
+200	356	D.27.10	De curatoribus furioso et aliis extra minores dandis		
+204	363	D.28.1	Qui testamenta facere possunt et quemadmodum testamenta fiant		
+212	380	D.28.2	De liberis et postumis heredibus instituendis vel exheredandis	8	Godefroy brackets ‘et’.
+233	421	D.28.3	De iniusto rupto irrito facto testamento		
+242	439	D.28.4	De his quae in testamento delentur inducuntur vel inscribuntur		
+245	445	D.28.5	De heredibus instituendis		
+282	519	D.28.6	De vulgari et pupillari substitutione		
+307	570	D.28.7	De condicionibus institutionum		
+317	589	D.28.8	De iure deliberandi		
+319	593	D.29.1	De testamento militis		
+332	619	D.29.2	De adquirenda vel omittenda hereditate		
+367	690	D.29.3	Testamenta quemadmodum aperiuntur inspiciantur et describantur		
+370	696	D.29.4	Si quis omissa causa testamenti ab intestato vel alio modo possideat hereditatem		
+380	716	D.29.5	De senatus consulto silaniano et claudiano: quorum testamenta ne aperiantur		
+391	738	D.29.6	Si quis aliquem testari prohibuerit vel coegerit		
+392	739	D.29.7	De iure codicillorum		
+563	1081	D.33.1	De annuis legatis et fideicommissis		
+574	1104	D.33.2	De usu et de usu fructu et reditu et habitatione et operis per legatum vel fideicommissum datis	10	Godefroy brackets ‘et reditu’.
+587	1130	D.33.3	De servitute legata		
+589	1134	D.33.4	De dote praelegata		
+598	1151	D.33.5	De optione vel electione legata		
+603	1161	D.33.6	De tritico vino vel oleo legato		
+606	1168	D.33.7	De instructo vel instrumento legato		
+621	1197	D.33.8	De peculio legato		
+629	1214	D.33.9	De penu legata		
+633	1221	D.33.10	De suppellectile legata		
+636	1228	D.34.1	De alimentis vel cibariis legatis		
+648	1252	D.34.2	De auro argento mundo ornamentis unguentis veste vel vestimentis et statuis legatis		
+664	1284	D.34.3	De liberatione legata		
+680	1315	D.34.4	De adimendis vel transferendis legatis vel fideicommissis		
+691	1337	D.34.5	De rebus dubiis		
+701	1358	D.34.6	De his quae poenae causa relinquuntur		
+702	1359	D.34.7	De regula catoniana		
+703	1362	D.34.8	De his quae pro non scriptis habentur		
+704	1364	D.34.9	De his quae ut indignis auferuntur		
+715	1385	D.35.1	De condicionibus et demonstrationibus et causis et modis eorum, quae in testamento scribuntur		
+751	1458	D.35.2	Ad legem falcidiam		
+804	1563	D.35.3	Si cui plus, quam per legem falcidiam licuerit, legatum esse dicetur		
+810	1575	D.36.1	Ad senatus consultum trebellianum		
+880	1716	D.36.2	Quando dies legatorum vel fideicommissorum cedat		
+893	1742	D.36.3	Ut legatorum seu fideicommissorum servandorum causa caveatur		
+902	1760	D.36.4	Ut in possessionem legatorum vel fideicommissorum servandorum causa esse liceat		
+912	1779	D.37.1	De bonorum possessionibus		
+918	1791	D.37.2	Si tabulae testamenti extabunt		
+918	1791	D.37.3	De bonorum possessione furioso infanti muto surdo caeco competente		
+919	1793	D.37.4	De bonorum possessione contra tabulas		
+931	1817	D.37.5	De legatis praestandis contra tabulas bonorum possessione petita		
+938	1832	D.37.6	De collatione bonorum		
+946	1848	D.37.7	De dotis collatione		
+953	1861	D.37.8	De coniungendis cum emancipato liberis eius	11	This title and the following one are reversed in the Vulgate edition, as they are in most of the manuscripts. The order here is Mommsen’s.
+949	1853	D.37.9	De ventre in possessionem mittendo et curatore eius		
+957	1869	D.37.10	De carboniano edicto		
+966	1887	D.37.11	De bonorum possessione secundum tabulas		
+971	1898	D.37.12	Si a parente quis manumissus sit		
+973	1901	D.37.13	De bonorum possessione ex testamento militis		
+973	1902	D.37.14	De iure patronatus		
+977	1910	D.37.15	De obsequiis parentibus et patronis praestandis		
+979	1914	D.38.1	De operis libertorum		
+987	1930	D.38.2	De bonis libertorum		
+999	1954	D.38.3	De libertis universitatium		
+1000	1955	D.38.4	De adsignandis libertis		
+1002	1959	D.38.5	Si quid in fraudem patroni factum sit		
+1006	1967	D.38.6	Si tabulae testamenti nullae extabunt, unde liberi		
+1006	1967		Unde liberi	12	The Vulgate edition inserts this title between D.38.6.1 and D.38.6.2, with the result that all subsequent titles in the book are numbered one higher.
+1008	1971	D.38.7	Unde legitimi		
+1009	1974	D.38.8	Unde cognati		
+1011	1977	D.38.9	De successorio edicto		
+1013	1981	D.38.10	De gradibus et adfinibus et nominibus eorum		
+1019	1993	D.38.11	Unde vir et uxor		
+1019	1994	D.38.12	De veteranorum et militum successione		
+1020	1995	D.38.13	Quibus non competit bonorum possessio		
+1020	1996	D.38.14	Ut ex legibus senatusve consultis bonorum possessio detur		
+1020	1996	D.38.15	Quis ordo in possessionibus servetur		
+1022	2000	D.38.16	De suis et legitimis heredibus		
+1026	2008	D.38.17	Ad senatus consultum tertullianum et orphitianum		
+27	1	D.39.1	De operis novi nuntiatione		
+43	34	D.39.2	De damno infecto et de suggrundis et proiectionibus		
+78	103	D.39.3	De aqua et aquae pluviae arcendae		
+94	135	D.39.4	De publicanis et vectigalibus et commissis		
+101	150	D.39.5	De donationibus		
+113	174	D.39.6	De mortis causa donationibus et capionibus		
+123	194	D.40.1	De manumissionibus		
+128	204	D.40.2	De manumissis vindicta		
+131	210	D.40.3	De manumissionibus quae servis ad universitatem pertinentibus imponuntur		
+132	211	D.40.4	De manumissis testamento		
+144	235	D.40.5	De fideicommissariis libertatibus		
+167	282	D.40.6	De ademptione libertatis		
+168	283	D.40.7	De statuliberis		
+182	312	D.40.8	Qui sine manumissione ad libertatem perveniunt		
+184	315	D.40.9	Qui et a quibus manumissi liberi non fiunt et ad legem aeliam sentiam		
+190	328	D.40.10	De iure aureorum anulorum		
+191	329	D.40.11	De natalibus restituendis		
+192	331	D.40.12	De liberali causa		
+201	350	D.40.13	Quibus ad libertatem proclamare non licet		
+203	353	D.40.14	Si ingenuus esse dicetur		
+204	355	D.40.15	Ne de statu defunctorum post quinquennium quaeratur		
+205	357	D.40.16	De collusione detegenda		
+206	359	D.41.1	De adquirendo rerum dominio		
+226	400	D.41.2	De adquirenda vel amittenda possessione		
+252	451	D.41.3	De usurpationibus et usucapionibus		
+270	487		Pro soluto	13	The Vulgate edition inserts this title between D.41.3.45 and D.41.3.46, beginning a new numbering of the four subsequent leges and renumbering all subsequent titles in the book numbered one higher.
+271	490	D.41.4	Pro emptore		
+278	503	D.41.5	Pro herede vel pro possessore		
+279	505	D.41.6	Pro donato		
+280	507	D.41.7	Pro derelicto		
+281	510	D.41.8	Pro legato		
+282	512	D.41.9	Pro dote		
+283	514	D.41.10	Pro suo		
+285	517	D.42.1	De re iudicata et de effectu sententiarum et de interlocutionibus		
+303	554	D.42.2	De confessis		
+306	559	D.42.3	De cessione bonorum		
+307	562	D.42.4	Quibus ex causis in possessionem eatur		
+313	573	D.42.5	De rebus auctoritate iudicis possidendis seu vendundis		
+318	583		De privilegiis creditorum	14	The Vulgate edition inserts this title between D.42.5.15 and D.42.5.16, beginning a new numbering of the twenty-four subsequent leges and renumbering all subsequent titles in the book one higher.
+324	595	D.42.6	De separationibus		
+327	602	D.42.7	De curatore bonis dando		
+329	605	D.42.8	Quae in fraudem creditorum facta sunt ut restituantur		
+339	626	D.43.1	De interdictis sive extraordinariis actionibus, quae pro his competunt		
+342	631	D.43.2	Quorum bonorum		
+343	633	D.43.3	Quod legatorum		
+345	638	D.43.4	Ne vis fiat ei, qui in possessionem missus erit		
+348	643	D.43.5	De tabulis exhibendis		
+350	647	D.43.6	Ne quid in loco sacro fiat		
+350	648	D.43.7	De locis et itineribus publicis		
+351	649	D.43.8	Ne quid in loco publico vel itinere fiat		
+356	659	D.43.9	De loco publico fruendo		
+356	660	D.43.10	De via publica et si quid in ea factum esse dicatur		
+357	661	D.43.11	De via publica et itinere publico reficiendo		
+358	663	D.43.12	De fluminibus. Ne quid in flumine publico ripave eius fiat, quo peius navigetur		
+359	666	D.43.13	Ne quid in flumine publico fiat, quo aliter aqua fluat, atque uti priore aestate fluxit		
+361	670	D.43.14	Ut in flumine publico navigare liceat		
+362	671	D.43.15	De ripa munienda		
+362	672	D.43.16	De vi et de vi armata		
+373	693	D.43.17	Uti possidetis		
+377	701	D.43.18	De superficiebus		
+379	705	D.43.19	De itinere actuque privato		
+384	715	D.43.20	De aqua cottidiana et aestiva	15	Vulgate has De aqua quotidiana .
+390	727	D.43.21	De rivis		
+392	731	D.43.22	De fonte		
+393	733	D.43.23	De cloacis		
+394	735	D.43.24	Quod vi aut clam		
+406	760	D.43.25	De remissionibus		
+407	761	D.43.26	De precario		
+411	770	D.43.27	De arboribus caedendis		
+412	772	D.43.28	De glande legenda		
+412	772	D.43.29	De homine libero exhibendo		
+414	776	D.43.30	De liberis exhibendis, item ducendis		
+416	780	D.43.31	Utrubi		
+416	780	D.43.32	De migrando		
+417	782	D.43.33	De salviano interdicto		
+430	807	D.44.1	De exceptionibus praescriptionibus et praeiudiciis		
+434	815	D.44.2	De exceptione rei iudicatae		
+447	841	D.44.3	De diversis temporalibus praescriptionibus et de accessionibus possessionum		
+451	850	D.44.4	De doli mali et metus exceptione		
+465	877	D.44.5	Quarum rerum actio non datur		
+467	881	D.44.6	De litigiosis		
+468	883	D.44.7	De obligationibus et actionibus		
+483	913	D.45.1	De verborum obligationibus		
+544	1035	D.45.2	De duobus reis constituendis		
+550	1047	D.45.3	De stipulatione servorum		
+560	1068	D.46.1	De fideiussoribus et mandatoribus		
+582	1112	D.46.2	De novationibus et delegationibus		
+591	1129	D.46.3	De solutionibus et liberationibus		
+629	1205	D.46.4	De acceptilatione		
+634	1215	D.46.5	De stipulationibus praetoriis		
+638	1224	D.46.6	Rem pupilli vel adulescentis salvam fore		
+641	1230	D.46.7	Iudicatum solvi		
+648	1244	D.46.8	Ratam rem haberi et de ratihabitione		
+658	1263	D.47.1	De privatis delictis		
+659	1266	D.47.2	De furtis		
+688	1323	D.47.3	De tigno iuncto		
+689	1325	D.47.4	Si is, qui testamento liber esse iussus erit, post mortem domini ante aditam hereditatem subripuisse aut corrupisse quid dicetur		
+691	1329	D.47.5	Furti adversus nautas caupones stabularios		
+691	1330	D.47.6	Si familia furtum fecisse dicetur		
+694	1335	D.47.7	Arborum furtim caesarum		
+695	1338	D.47.8	Vi bonorum raptorum et de turba		
+700	1348	D.47.9	De incendio ruina naufragio rate nave expugnata		
+703	1354	D.47.10	De iniuriis et famosis libellis		
+720	1387	D.47.11	De extraordinariis criminibus		
+722	1391	D.47.12	De sepulchro violato		
+724	1396	D.47.13	De concussione		
+725	1397	D.47.14	De abigeis		
+726	1399	D.47.15	De praevaricatione		
+727	1401	D.47.16	De receptatoribus		
+727	1401	D.47.17	De furibus balneariis		
+727	1402	D.47.18	De effractoribus et expilatoribus		
+731	1410	D.48.1	De publicis iudiciis		
+735	1418	D.48.2	De accusationibus et inscriptionibus		
+2951	[1430] 16	D.48.3	De custodia et exhibitione reorum		
+745	1437	D.48.4	Ad legem iuliam maiestatis		
+747	1441	D.48.5	Ad legem iuliam de adulteriis coercendis		
+764	1476	D.48.6	Ad legem iuliam de vi publica		
+766	1479	D.48.7	Ad legem iuliam de vi privata		
+767	1481	D.48.8	Ad legem corneliam de siccariis et veneficis		
+770	1487	D.48.9	De lege pompeia de parricidiis		
+771	1490	D.48.10	De lege cornelia de falsis et de senatus consulto liboniano		
+780	1508	D.48.11	De lege iulia repetundarum		
+782	1511	D.48.12	De lege iulia de annona		
+782	1512	D.48.13	Ad legem iuliam peculatus et de sacrilegis et de residuis		
+785	1517	D.48.14	De lege iulia ambitus		
+785	1518	D.48.15	De lege fabia de plagiariis		
+787	1521	D.48.16	Ad senatus consultum turpillianum et de abolitionibus criminum		
+792	1532	D.48.17	De requirendis vel absentibus damnandis		
+793	1534	D.48.18	De quaestionibus		
+800	1547	D.48.19	De poenis		
+812	1572	D.48.20	De bonis damnatorum		
+814	1576	D.48.21	De bonis eorum, qui ante sententiam vel mortem sibi consciverunt vel accusatorem corruperunt		
+816	1580	D.48.22	De interdictis et relegatis et deportatis		
+818	1584	D.48.23	De sententiam passis et restitutis		
+819	1585	D.48.24	De cadaveribus punitorum		
+819	1586	D.49.1	De appellationibus et relegationibus		
+828	1603	D.49.2	A quibus appellari non licet		
+828	1604	D.49.3	Quis a quo appelletur		
+829	1605	D.49.4	Quando appellandum sit et intra quae tempora		
+832	1611	D.49.5	De appellationibus recipiendis vel non		
+833	1614	D.49.6	De libellis dimissoriis, qui apostoli dicuntur		
+833	1614	D.49.7	Nihil innovari appellatione interposita		
+834	1616	D.49.8	Quae sententiae sine appellatione rescindantur		
+835	1618	D.49.9	An per alium causae appellationum reddi possunt		
+836	1619	D.49.10	Si tutor vel curator magistratusve creatus appellaverit		
+836	1620	D.49.11	Eum qui appellaverit in provincia defendi		
+836	1620	D.49.12	Apud eum, a quo appellatur, aliam causam agere compellendum		
+837	1621	D.49.13	Si pendente appellatione mors intervenerit		
+837	1622	D.49.14	De iure fisci		
+855	1657	D.49.15	De captivis et de postliminio et redemptis ab hostibus		
+866	1679	D.49.16	De re militari		
+873	1693	D.49.17	De castrensi peculio		
+879	1705	D.49.18	De veteranis		
+880	1707	D.50.1	Ad municipalem et de incolis		
+890	1728	D.50.2	De decurionibus et filiis eorum		
+894	1736	D.50.3	De albo scribendo		
+895	1737	D.50.4	De muneribus et honoribus		
+902	1751	D.50.5	De vacatione et excusatione munerum		
+905	1757	D.50.6	De iure immunitatis		
+907	1762	D.50.7	De legationibus		
+909	1766	D.50.8	De administratione rerum ad civitates pertinentium		
+913	1773	D.50.9	De decretis ab ordine faciendis		
+914	1775	D.50.10	De operibus publicis		
+915	1778	D.50.11	De nundinis		
+916	1779	D.50.12	De pollicitationibus		
+919	1786	D.50.13	De variis et extraordinariis cognitionibus et si iudex litem suam fecisse dicetur		
+922	1792	D.50.14	De proxeneticis		
+923	1793	D.50.15	De censibus		
+925	1798	D.50.16	De verborum significatione		
+958	1864	D.50.17	De diversis regulis iuris antiqui		

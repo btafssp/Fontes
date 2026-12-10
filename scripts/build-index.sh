@@ -6,4 +6,8 @@
 set -euo pipefail
 source "$(dirname "${BASH_SOURCE[0]}")/env.sh"
 command -v python3 >/dev/null 2>&1 || { echo "python3 not found" >&2; exit 1; }
+# Authenticae: krueger-rows.txt -> data/authenticae.json (writes only on change), then the page.
+python3 "$FONTES_ROOT/indices/src/authenticae/build_authenticae.py" >&2
+# Vulgate variants: indices/src/vulgate/*.tsv (Donahue, Kuttner) -> data/vulgate.json (writes only on change).
+python3 "$FONTES_ROOT/indices/src/vulgate/build_vulgate.py" >&2
 exec python3 "$FONTES_ROOT/indices/src/build_index.py" "$@"

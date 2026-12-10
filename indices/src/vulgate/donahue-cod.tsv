@@ -1,0 +1,767 @@
+# Source: Charles Donahue, Jr., Vulgate Corpus Iuris Civilis "metadata" (Ames Foundation), https://amesfoundation.law.harvard.edu/digital/CJCiv/CJCivMetadataCod.html (page last updated 11/06/26)
+# Table: Codex 1-9 (CJCivMetadataCod.html) and Codex 10-12 ('Tres Libri', on CJCivMetadataNov.html). Titles are those of the Lyon 1604 edition (Gothofredus), verbatim; the footnote numeral printed after a title is split off into 'fn' and its text into 'fn_text'.
+image	col	modcite	title	fn	fn_text
+52	col. 12	CJ.1.1	De summa trinitate et de fide catholica et ut nemo de ea publice contendere audeat		
+60	col. 28	CJ.1.2	De sacrosanctis ecclesiis et de rebus et privilegiis earum		
+79	col. 66	CJ.1.3	De episcopis et clericis et orphanotrophis et xenodochis et brephotrophis, ptochotrophis, et asceteriis et monachis et privilegiis eorum et castrensi peculio et de redimendis captivis et de nuptiis clericorum vetitis seu permissis	1	Modern ed.: De episcopis et clericis et orphanotrophis et brephotrophis et xenodochis et asceteriis et monachis et privilegio eorum et castrensi peculio et de redimendis captivis et de nuptiis clericorum vetitis seu permissis
+114	col. 135	CJ.1.4	De episcopali audientia et de diversis capitulis, quae ad ius curamque et reverentiam pertinent pontificalem		
+128	col. 164	CJ.1.5	De haereticis et Manichaeis et samaritis		
+134	col. 176	CJ.1.6	Ne sanctum baptisma iteretur		
+135	col. 177	CJ.1.7	De apostatis		
+136	col. 179	CJ.1.8	Nemini licere signum salvatoris christi humi vel in silice vel in marmore aut insculpere aut pingere	2	Modern ed. omits humi and reads sculpere for insculpere
+136	col. 180 3	CJ.1.9	De iudaeis et caelicolis		
+138	col. 186	CJ.1.10	Ne christianum mancipium haereticus vel iudaeus vel paganus habeat vel possideat vel circumcidat	4	Modern ed. reverses iudaeus and paganus
+138	col. 186	CJ.1.11	De paganis sacrificiis et templis		
+140	col. 187	CJ.1.12	De his qui ad ecclesias confugiunt vel ibi exclamant [et ne quis ab ecclesia extrahatur]	5	Modern ed. omits bracketed portion
+143	col. 194	CJ.1.13	De his qui in ecclesiis manumittuntur		
+144	col. 196	CJ.1.14	De legibus et constitutionibus principum et edictis		
+148	col. 204	CJ.1.15	De mandatis principum		
+149	col. 205	CJ.1.16	De senatus consultis		
+149	col. 206	CJ.1.17	De veteri iure enucleando et de auctoritate iuris prudentium qui in digestis referuntur	6	Modern ed. omits de
+160	col. 228	CJ.1.18	De iuris et facti ignorantia		
+163	col. 234	CJ.1.19	De precibus imperatori offerendis et de quibus rebus supplicare liceat vel non		
+166	col. 239	CJ.1.20	Quando libellus principi datus litis contestationem facit		
+166	col. 240	CJ.1.21	Ut lite pendente vel post provocationem aut definitivam sententiam nulli liceat imperatori supplicare		
+167	col. 241	CJ.1.22	Si contra ius utilitatemve publicam vel per mendacium fuerit aliquid postulatum vel impetratum		
+169	col. 245	CJ.1.23	De diversis rescriptis et pragmaticis sanctionibus		
+171	col. 249	CJ.1.24	De statuis et imaginibus		
+171	col. 250	CJ.1.25	De his qui ad statuas confugiunt		
+171	col. 250	CJ.1.26	De officio praefeci praetoriorum orientis et Illyrici	7	Modern ed.: De officio praefectorum praetorio orientis et Illyrici
+172	col. 251	CJ.1.27	De officio praefecti praetorio Africae et de omni eiusdem dioeceseos statu		
+176	col. 259	CJ.1.28	De officio praefecti urbis		
+177	col. 261	CJ.1.29	De officio magistri militum		
+177	col. 262	CJ.1.30	De officio quaestoris		
+178	col. 263	CJ.1.31	De officio magistri officiorum		
+178	col. 264	CJ.1.32	De officio comitis sacrarum largitionum		
+178	col. 264	CJ.1.33	De officio comitis rerum privatarum		
+179	col. 265	CJ.1.34	De officio comitis sacri patrimonii	8	Modern ed. uses patrimonii instead of palatii
+179	col. 265	CJ.1.35	De officio proconsulis et legati		
+179	col. 265	CJ.1.36	De officio comitis orientis		
+179	col. 266	CJ.1.37	De officio praefecti augustalis		
+179	col. 266	CJ.1.38	De officio vicarii		
+179	col. 266	CJ.1.39	De officio praetorum		
+180	col. 267	CJ.1.40	De officio rectoris provinciae		
+181	col. 269	CJ.1.41	Ut nulli patriae suae administratio sine speciali permissu principis permittatur		
+181	col. 270	CJ.1.42	De quadrimenstruis brevibus	9	Modern ed.: De quadrimenstruis tam civilibus quam militaribus brevibus
+181	col. 270	CJ.1.43	De officio praefecti vigilum		
+181	col. 270	CJ.1.44	De officio praefecti annonae		
+181	col. 270	CJ.1.45	De officio civilium iudicum		
+181	col. 270	CJ.1.46	De officio iudicum militarium		
+182	col. 271	CJ.1.47	Ne rei militaris comitibus et tribunis lavacra praestentur	10	Modern ed. reverses rei militaris and comitibus and reads vel for et
+182	col. 271	CJ.1.48	De officio diversorum iudicum		
+182	col. 272	CJ.1.49	Ut omnes iudices tam civiles quam militares post administrationem depositam quinquaginta dies in civitatibus vel certis locis permaneant	11	Modern ed. puts iudices after militares
+183	col. 274	CJ.1.50	De officio eius qui vicem alicuius iudicis vel prefidis obtinet	12	Modern ed. omits vel prefidis
+183	col. 274	CJ.1.51	De adsessoribus et domesticis et cancellariis iudicum		
+185	col. 278	CJ.1.52	De annonis et capitatione administantium et eorum adsessorum aliorumve publicas solicitudines gerentium vel eorum qui aliquas consecuti sunt dignitates	13	Modern ed.: De annonis et capitu administrantium vel adsessorum aliorumve publicas sollicitudines gerentium vel eorum, qui aliquas consecuti sunt dignitates
+186	col. 279	CJ.1.54	De modo multarum, quae ab iudicibus infliguntur		
+187	col. 281	CJ.1.55	De defensoribus civitatum		
+188	col. 283	CJ.1.56	De magistratibus municipalibus		
+188	col. 283	CJ.1.57	De officio iuridici Alexandriae		
+188	col. 284	CJ.2.1	De edendo		
+192	col. 291 14	CJ.2.2	De in ius vocando		
+193 15	col. 296	CJ.2.3	De pactis		
+206	col. 314	CJ.2.4	De transactionibus		
+219	col. 340	CJ.2.5	De calculi errore	16	Modern ed. reverses caluli and errore
+220	col. 341	CJ.2.6	De postulando		
+222	col. 346	CJ.2.7	De advocatis diversorum iudiciorum	17	Modern ed. indicates that some mss. begin a new title at CJ.2.7.20, but Lyon 1604 is like the modern ed.
+229	col. 359	CJ.2.8	De advocatis fisci		
+229	col. 360	CJ.2.9	De errore advocatorum vel libellos seu preces concipientium		
+230	col. 361	CJ.2.10	Ut quae desunt advocatis partium iudex suppleat		
+230	col. 362	CJ.2.11	Ex quibus causis infamia inrogatur	18	Modern ed.: De causis, ex quibus infamia alicui inrogatur
+234	col. 370	CJ.2.12	De procuratoribus		
+243	col. 388	CJ.2.13	Ne liceat potentioribus patrocinium litigantibus praestare vel actiones in se transferre		
+244	col. 389	CJ.2.14	De his, qui potentiorum nomine titulos praediis adfigunt vel eorum nomina in lite praetendunt		
+244	col. 390	CJ.2.15	Ut nemo privatus titulos praediis suis vel alienis imponat vel vela regalia suspendat		
+245	col. 392	CJ.2.16	Ut nemini liceat sine iudicis auctoriate signa rebus imponere alienis	19	Modern ed.: Ut nemini liceat sine iudicis auctoritate signa imprimere rebus, quas alius tenet
+245	col. 392	CJ.2.17	Ne fiscus vel res publica procurationem alicui patrocinii causa in lite praestet		
+246	col. 394	CJ.2.18	De negociis	20	Modern ed.: De negotiis gestis
+252	col. 406	CJ.2.19	De his quae vi metusve causa gesta sunt		
+256	col. 413	CJ.2.20	De dolo malo		
+258	col. 418	CJ.2.21	De in integrum restitutione minorum viginti quinque annis		
+261	col. 423	CJ.2.22	De filio familias minore		
+261	col. 424	CJ.2.23	De fideiussoribus minorum		
+262	col. 425	CJ.2.24	Si tutor vel curator intervenerit		
+263	col. 428	CJ.2.25	Si in communi eademque causa in integrum restitutio postuletur		
+264	col. 429	CJ.2.26	Si adversus rem iudicatam [restitutio postletur]	21	Modern ed. omits bracketed portion
+265	col. 432	CJ.2.27	Si adversus venditionem		
+266	col. 434	CJ.2.28	Si adversus venditionem pignorum	22	Modern ed. reads pignoris for pignorum
+267	col. 435	CJ.2.29	Si adversus donationem		
+267	col. 436	CJ.2.30	Si adversus libertatem		
+269	col. 439	CJ.2.31	Si adversus transactionem vel divisionem [in integrum minor restitui velit]	23	Modern ed. omits in integrum
+269	col. 440	CJ.2.32	Si adversus solutionem a tutore vel a se factam	24	Modern ed. reads debitore for tutore
+270	col. 441	CJ.2.33	Si adversus dotem		
+270	col. 442	CJ.2.34	Si adversus delictum suum		
+271	col. 443	CJ.2.35	Si adversus usucapionem		
+271	col. 443	CJ.2.36	Si adversus fiscum		
+272	col. 445	CJ.2.37	Si adversus creditorem		
+272	col. 446	CJ.2.38	Si minor ab hereditate se abstineat	25	Modern ed.: Si ut se hereditate abstineat
+273	col. 448	CJ.2.39	Si ut omissam hereditatem vel bonorum possessionem vel quid aliud adquirat		
+274	col. 449	CJ.2.40	In quibus causis in integrum restitutio necessaria non est		
+275	col. 451	CJ.2.41	Qui et adversus quos in integrum restitui non possunt		
+276	col. 454	CJ.2.42	Si minor se maiorem dixerit vel [maior] probatus fuerit	26	Modern ed. omits maior
+278	col. 457	CJ.2.43	Si saepius in integrum restitutio postuletur		
+278	col. 458	CJ.2.44	De his qui veniam aetatis impetraverunt		
+280	col. 461	CJ.2.45	Si maior factus ratum habuerit		
+280	col. 462	CJ.2.46	Ubi et apud quem cognitio in integrum restitutionis agitanda sit	27	Modern ed. omits in integrum
+281	col. 464	CJ.2.47	De reputationibus, quae fiunt in iudicio in integrum restitutionis		
+282	col. 465	CJ.2.48	Etiam per procuratorem causam in integrum restitutionis agi posse		
+282	col. 465	CJ.2.49	In integrum restitutione postulata ne quid novi fiat		
+282	col. 466	CJ.2.50	De restitutione militum et eorum qui rei publicae causa afuerunt		
+284	col. 470	CJ.2.51	De uxoribus militum vel eorum qui rei publicae causa absunt		
+285	col. 471	CJ.2.52	De temporibus in integrum restitutionis tam minorum aliarumque personarum, quae restitui possunt, quam etiam heredum eorum	28	Modern ed. omits etiam
+288	col. 478	CJ.2.53	Quibus ex causis maiores in integrum restituuntur		
+290	col. 481	CJ.2.54	De alienatione iudicii mutandi causa facta		
+290	col. 482	CJ.2.55	De receptis arbitris	29	Modern ed. omits arbitris
+294	col. 489	CJ.2.56	De satisdando		
+294	col. 490	CJ.2.57	De formulis et impetratione actionum sublatis		
+295	col. 491	CJ.2.58	De iureiurando propter calumniam dando		
+301	col. 503	CJ.3.1	De iudiciis		
+314	col. 529	CJ.3.2	De sportulis et sumptibus in diversis iudiciis faciendis et de exsecutoribus litium		
+316	col. 533	CJ.3.3	De pedaneis iudicibus		
+317	col. 536	CJ.3.4	Qui pro sua iurisdictione iudices dare darive possunt		
+318	col. 537	CJ.3.5	Ne quis in sua causa iudicet vel ius sibi dicat	30	Modern ed. reverses ius and sibi
+318	col. 538	CJ.3.6	Qui legitimam personam [standi] in iudiciis habent vel non	31	Modern ed. omits standi
+319	col. 539	CJ.3.7	Ut nemo invitus agere vel accusare cogatur		
+319	col. 539	CJ.3.8	De ordine iudiciorum		
+321	col. 543	CJ.3.9	De litis contestatione		
+322	col. 545	CJ.3.10	De plus petitionibus		
+323	col. 547	CJ.3.11	De dilationibus		
+325	col. 551	CJ.3.12	De feriis		
+327	col. 556	CJ.3.13	De iurisdictione omnium iudicum et de foro competenti		
+329	col. 560	CJ.3.14	Quando imperator inter pupillos vel viduas vel [alias] miserabiles personas cognoscat et ne exhibeantur	32	Modern ed. omits alias
+330	col. 561	CJ.3.15	Ubi de criminibus agi oportet		
+331	col. 564	CJ.3.16	Ubi de possessione agi oportet		
+332	col. 565	CJ.3.17	Ubi fideicommissum peti oportet		
+332	col. 565	CJ.3.18	Ubi conveniatur qui certo loco dare promisit		
+332	col. 565	CJ.3.19	Ubi in rem actio exerceri debet		
+333	col. 568	CJ.3.20	Ubi de hereditate agatur vel ubi heredes scripti in possessionem mitti postulare debeant	33	Modern ed.: Ubi de hereditate agatur et ubi scripti heredes in possessionem mitti postulare debent
+333	col. 568	CJ.3.21	Ubi de ratiociniis tam publicis quam privatis agi oportet	34	Modern ed.: Ubi agi oportet de ratiociniis tam privatis quam publicis
+334	col. 569	CJ.3.22	Ubi causa status agi debeat		
+335	col. 571	CJ.3.23	Ubi quis de curiali vel cohortali aliave condicione conveniatur		
+336	col. 573	CJ.3.24	Ubi senatores vel clarissimi civiliter vel criminaliter conveniantur		
+337	col. 576	CJ.3.25	In quibus causis militantes fori praescriptione uti non possunt		
+338	col. 577	CJ.3.26	Ubi causae fiscales vel divinae domus hominumque eius agantur		
+339	col. 580	CJ.3.27	Quando liceat unicuique sine iudice se vindicare vel publicam devotionem	35	Modern ed. reverses se and vindicare
+340	col. 581	CJ.3.28	De inofficioso testamento		
+353	col. 608	CJ.3.29	De inofficiosis donationibus		
+357	col. 615	CJ.3.30	De inofficiosis dotibus		
+357	col. 615	CJ.3.31	De petitione hereditatis		
+362	col. 626	CJ.3.32	De rei vindicatione		
+369	col. 639	CJ.3.33	De usu fructu et habitatione et ministerio servorum		
+374	col. 650	CJ.3.34	De servitutibus et de aqua		
+378	col. 657	CJ.3.35	De lege aquilia		
+379	col. 659	CJ.3.36	Familiae erciscundae		
+386	col. 674	CJ.3.37	Communi dividundo		
+388	col. 677	CJ.3.38	Communia utriusque iudicii tam familiae erciscundae quam communi dividundo		
+391	col. 683	CJ.3.39	Finium regundorum		
+392	col. 686	CJ.3.40	De consortibus eiusdem litis		
+393	col. 687	CJ.3.41	De noxalibus actionibus		
+394	col. 689	CJ.3.42	Ad exhibendum		
+396	col. 693	CJ.3.43	De aleatoribus et alearum lusu	36	Modern ed.: De aleae lusu et aleatoribus
+397	col. 695	CJ.3.44	De religiosis et sumptibus funerum et aleae lusus [sic] et aleatoribus	37	Modern ed. omits et aleae lusus et aleatoribus
+399	col. 700	CJ.4.1	De rebus creditis et iureiurando	38	Modern ed. adds de before iureiurando
+404	col. 710	CJ.4.2	Si certum petatur		
+409	col. 719	CJ.4.3	De suffragio		
+410	col. 721	CJ.4.4	De prohibita sequestratione pecuniae		
+410	col. 722	CJ.4.5	De condictione indebiti		
+413	col. 727	CJ.4.6	De condictione ob causam datorum		
+416	col. 633	CJ.4.7	De condictione ob turpem causam		
+417	col. 736	CJ.4.8	De condictione furtiva		
+417	col. 736	CJ.4.9	De condictione ex lege et sine causa vel iniusta causa		
+418	col. 738	CJ.4.10	De obligationibus et actionibus		
+422	col. 745	CJ.4.11	Ut actiones et ab heredibus et contra heredes incipiant	39	Modern ed. reads herede for heredibus and heredem for heredes
+422	col. 745	CJ.4.12	Ne uxor pro marito vel maritus pro uxore vel mater pro filio conveniatur		
+423	col. 748	CJ.4.13	Ne filius pro patre vel pater pro filio emancipato vel libertus pro patrono vel seruus pro domino conveniatur	40	Modern ed. omits vel seruus pro domino
+425	col. 751	CJ.4.14	An servus ex suo facto post manumissionem teneatur	41	Modern ed. reads ex for pro ; 1604 ed. notes ex as a variant
+426	col. 753	CJ.4.15	Quando fiscus vel privatus debitoris sui debitores convenire possit vel debeat	42	Modern ed.: Quando fiscus vel privatus debitoris sui debitores exigere potest
+427	col. 755	CJ.4.16	De hereditariis actionibus	43	Modern ed. reverses hereditariis and actionibus
+428	col. 758	CJ.4.17	Ex delictis defunctorum in quantum heredes conveniantur		
+429	col. 759	CJ.4.18	De constituta pecunia		
+431	col. 763	CJ.4.19	De probationibus		
+437	col. 776	CJ.4.20	De testibus		
+444	col. 790	CJ.4.21	De fide instrumentorum et amissione eorum [et de apochis] et antapochis faciendis et de his quae sine scriptura fieri possunt		
+454	col. 809	CJ.4.22	Plus valere quod agitur quam quod simulate concipitur		
+454	col. 810	CJ.4.23	De commodato		
+455	col. 811	CJ.4.24	De actione pigneraticia	44	Modern ed. reverses pigneraticia and actione
+458	col. 817	CJ.4.25	De institoria et exercitoria actione	45	Modern ed. reverses institoria and exercitoria
+459	col. 819	CJ.4.26	Quod cum eo qui in aliena est potestate negotium gestum esse dicitur, vel de peculio seu quod iussu aut de in rem verso	46	Modern ed. reverses est and potestate
+463	col. 827	CJ.4.27	Per quas personas nobis adquiritur		
+464	col. 830	CJ.4.28	Ad senatus consultum Macedonianum		
+466	col. 834	CJ.4.29	Ad senatus consultum velleianum		
+473	col. 847	CJ.4.30	De non numerata pecunia		
+479	col. 860	CJ.4.31	De compensationibus		
+482	col. 866	CJ.4.32	De usuris		
+489	col. 880	CJ.4.33	De nautico fenore		
+490	col. 882	CJ.4.34	Depositi vel contra	47	Modern ed. omits vel contra
+493	col. 888	CJ.4.35	Mandati vel contra	48	Modern ed. omits vel contra
+499	col. 900	CJ.4.36	Si servus extero se emi mandaverit	49	Modern ed. omits extero
+500	col. 901	CJ.4.37	Pro socio		
+501	col. 904	CJ.4.38	De contrahenda emptione et venditione	50	Modern ed. omits et venditione
+505	col. 911	CJ.4.39	De hereditate vel actione vendita		
+507	col. 915	CJ.4.40	Quae res vendi non possunt et qui vendere vel mecari vetantur	51	Modern ed. reads venire for vendi and emere for mercari ; 1604 ed. notes both variants as in omnibus sc. manuscriptis
+507	col. 916	CJ.4.41	Quae res exportari non debeant		
+508	col. 917	CJ.4.42	De eunuchis		
+508	col. 918	CJ.4.43	De patribus qui filios suos distraxerunt	52	Modern ed. omits suos
+509	col. 919	CJ.4.44	De rescindenda venditione		
+513	col. 927	CJ.4.45	Quando liceat ab emptione discedere		
+513	col. 928	CJ.4.46	Si propter publicas pensitationes venditio fuerit celebrata		
+514	col. 930	CJ.4.47	Sine censu vel reliquis fundum comparari non posse		
+515	col. 932	CJ.4.48	De periculo et commodo rei venditae		
+517	col. 935	CJ.4.49	De actionibus empti et venditi		
+520	col. 942	CJ.4.50	Si quis alteri vel sibi sub alterius nomine vel aliena pecunia emerit	53	Modern ed. adds vel after nomine
+522	col. 946	CJ.4.51	De rebus alienis non alienandis et de prohibita rerum alienatione vel hypotheca		
+524	col. 950	CJ.4.52	De communium rerum alienatione		
+525	col. 952	CJ.4.53	Rem alienam gerentibus non interdici rerum suarum alienatione		
+525	col. 952	CJ.4.54	De pactis inter emptorem et venditorem compositis		
+527	col. 956	CJ.4.55	Si servus exportandus veneat		
+528	col. 958	CJ.4.56	Si mancipium ita venierit, ne prostituatur		
+529	col. 960	CJ.4.57	Si mancipium ita fuerit alienatum, ut manumittatur vel contra		
+531	col. 964	CJ.4.58	De aediliciis actionibus		
+533	col. 967	CJ.4.59	De monopoliis et conventu negotiatorum illicito vel artificio ergolaboru necnon balneatorum prohibitis et pactionibus illicitis	54	Modern ed.: De monopoliis et de conventu negotiatorum illicito vel artificum ergolaborumque nec non balneatorum prohibitis illicitisque pactionibus
+533	col. 968	CJ.4.61	De vectigalibus et commissis		
+535	col. 972	CJ.4.62	Vectigalia nova instituti non posse		
+535	col. 972	CJ.4.63	De commerciis et mercatoribus		
+537	col. 975	CJ.4.64	De rerum permutatione et praescriptis verbis	56	Modern ed. adds de before praescriptis and actione after verbis
+539	col. 979	CJ.4.65	De locato et conducto		
+547	col. 995	CJ.4.66	De iure emphyteutico	57	Modern ed. reverses iure and emphyteutico
+549	col. 1000	CJ.5.1	De sponsalibus et arris sponsaliciis et proxeneticis		
+551	col. 1004	CJ.5.2	Si rector provinciae vel ad eum pertinentes sponsalia dederint		
+552	col. 1005	CJ.5.3	De donationibus ante nuptias vel propter nuptias et sponsaliciis		
+558	col. 1018	CJ.5.4	De nuptiis		
+566	col. 1034	CJ.5.5	De incestis et inutilibus nuptiis		
+569	col. 1040	CJ.5.6	De interdicto matrimonio inter pupillam et tutorem seu curatorem filiosque eorum	58	Modern ed. reads liberosque for filiosque
+571	col. 1043	CJ.5.7	Si quacumque praeditus potestate vel ad eum pertinentes ad suppositarum iurisdictioni suae adspirare temptaverint nuptias		
+571	col. 1044	CJ.5.8	Si nuptiae ex rescripto petantur		
+572	col. 1045	CJ.5.9	De secundis nuptiis		
+582	col. 1066	CJ.5.10	Si secundo nupserit mulier, cui maritus usum fructum reliquerit		
+583	col. 1067	CJ.5.11	De dotis promissione vel nuda pollicitatione		
+584	col. 1070	CJ.5.12	De iure dotium		
+594	col. 1090	CJ.5.13	De rei uxoriae actione in ex stipulatu actionem transfusa et de natura dotibus praestita		
+600	col. 1102	CJ.5.14	De pactis conventis tam super dote quam super donatione ante nuptias et paraphernis		
+604	col. 1109	CJ.5.15	De dote cauta et non numerata		
+605	col. 1112	CJ.5.16	De donationibus inter virum et uxorem et a parentibus in liberos factis et de ratihabitione		
+612	col. 1125	CJ.5.17	De repudiis et iudicio de moribus sublato		
+617	col. 1135	CJ.5.18	Soluto matrimonio dos quemadmodum petatur	59	Modern ed. reverses dos and quemadmodum
+619	col. 1140	CJ.5.19	Si dos constante matrimonio soluta fuerit		
+619	col. 1140	CJ.5.20	Ne fideiussores vel mandatores dotium dentur		
+620	col. 1141	CJ.5.21	Rerum amotarum		
+620	col. 1142	CJ.5.22	Ne pro dote mulieris bona quondam mariti addicantur id est in solidum dentur	60	Modern ed.: Ne pro dote mulieri bona mariti addicantur
+621	col. 1143	CJ.5.23	De fundo dotali		
+621	col. 1143	CJ.5.24	Divortio facto apud quem liberi morari vel educari debeant	61	Modern ed. uses debent instead of debeant
+621	col. 1144	CJ.5.25	De alendis liberis ac parentibus		
+622	col. 1145	CJ.5.26	De concubinis		
+622	col. 1145	CJ.5.27	De naturalibus liberis et matribus eorum et ex quibus casibus iusti efficiuntur		
+628	col. 1158	CJ.5.28	De testamentaria tutela.	62	Modern ed. reverses testamentaria and tutela
+630	col. 1161	CJ.5.29	De confirmando tutore		
+631	col. 1163	CJ.5.30	De legitima tutela		
+632	col. 1165	CJ.5.31	Qui petant tutores vel curatores		
+633	col. 1168	CJ.5.32	Ubi petantur tutores vel curatores		
+633	col. 1168	CJ.5.33	De tutoribus et curatoribus illustrium vel clarissimarum personarum		
+634	col. 1170	CJ.5.34	Qui dare tutores vel curatores possunt et qui dari possunt	63	Modern ed. omits first possunt
+637	col. 1175	CJ.5.35	Quando mulier tutelae officio fungi potest		
+639	col. 1179	CJ.5.36	In quibus casibus tutorem vel curatorem habenti tutor vel curator dari potest	64	Modern ed. replaces casibus with causis and omits vel curatorem
+640	col. 1181	CJ.5.37	De administratione tutorum et curatorum et de pecunia pupillari feneranda vel deponenda		
+648	col. 1197	CJ.5.38	De periculo tutorum et curatorum		
+649	col. 1199	CJ.5.39	Quando ex facto tutoris vel curatoris minores agere vel conveniri possunt		
+649	col. 1200	CJ.5.40	Si ex pluribus tutoribus vel curatoribus omnes vel unus agere pro minore vel conveniri possunt		
+650	col. 1201	CJ.5.41	Ne tutor vel curator vectigal conducat		
+650	col. 1201	CJ.5.42	De tutore vel curatore qui satis non dedit		
+651	col. 1204	CJ.5.43	De suspectis [tutoribus vel curatoribus]	65	Modern ed. omits bracketed portion
+652	col. 1206	CJ.5.44	De in litem dando tutore vel curatore		
+653	col. 1208	CJ.5.45	De eo qui pro tutore negotia gessit		
+654	col. 1209	CJ.5.46	Si mater indemnitatem promiserit		
+654	col. 1210	CJ.5.47	Si contra matris voluntatem tutor datus sit		
+654	col. 1210	CJ.5.48	Ut causae post pubertatem adsit tutor		
+655	col. 1211	CJ.5.49	Ubi pupilli educari debeant	66	Modern ed.: Ubi pubilli educentur
+655	col. 1212	CJ.5.50	De alimentis pupillo praestandis		
+656	col. 1213	CJ.5.51	Arbitrium tutelae		
+658	col. 1218	CJ.5.52	De dividenda tutela et pro qua parte quisque tutorum conveniatur		
+659	col. 1220	CJ.5.53	De in litem iurando		
+661	col. 1223	CJ.5.54	De heredibus tutorum vel curatorum	67	Modern ed. omits vel curatorum
+661	col. 1224	CJ.5.55	Si tutor vel curator non gesserit	68	Modern ed. omits vel curator
+662	col. 1225	CJ.5.56	De usuris pupillaribus		
+662	col. 1226	CJ.5.57	De fideiussoribus tutorum seu curatorum		
+663	col. 1227	CJ.5.58	De contrario iudicio tutelae	69	Modern ed. omits tutelae
+664	col. 1229	CJ.5.59	De auctoritate praestanda		
+665	col. 1231	CJ.5.60	Quando tutores vel curatores esse desinant	70	Modern ed. reverses tutores and curatores
+665	col. 1231	CJ.5.61	De actore a tutore seu curatore dando		
+665	col. 1232	CJ.5.62	De excusationibus tutorum et curatorum et de temporibus earum	71	Modern ed. omits tutorem et curatorum and de
+669	col. 1239	CJ.5.63	Si tutor vel curator falsis adlegationibus excusatus sit	72	Modern ed. omits tutor vel curator
+669	col. 1240	CJ.5.64	Si tutor rei publicae causa aberit		
+670	col. 1241	CJ.5.65	De excusatione veteranorum		
+670	col. 1241	CJ.5.66	Qui numero liberorum se excusant		
+670	col. 1242	CJ.5.67	Qui aetate		
+670	col. 1242	CJ.5.68	Qui morbo		
+670	col. 1242	CJ.5.69	Qui numero tutelarum		
+671	col. 1243	CJ.5.70	De curatore furiosi vel prodigi		
+674	col. 1250	CJ.5.71	De praediis vel aliis rebus minorum sine decreto non alienandis vel obligandis		
+678	col. 1257	CJ.5.72	Quando decreto opus non est		
+678	col. 1258	CJ.5.73	Si quis ignorans rem minoris esse sine decreto comparavit		
+679	col. 1260	CJ.5.74	Si maior factus sine decreto factam alienationem ratam habuerit		
+681	col. 1263	CJ.5.75	De magistratibus conveniendis		
+682	col. 1266	CJ.6.1	De servis fugitivis et libertis mancipiisque civitatum artificibus et ad diversa opera deputatis et ad rem privatam vel dominicam pertinentibus	73	Modern ed. reverses servis and fugitivis
+685	col. 1272	CJ.6.2	De furtis et de servo corrupto		
+693	col. 1288	CJ.6.3	De operis libertorum		
+696	col. 1294	CJ.6.4	De bonis libertorum et de iure patronatus		
+699	col. 1299	CJ.6.5	Si in fraudem patroni a libertis alienatio facta est	74	Modern ed. omits a libertis
+699	col. 1300	CJ.6.6	De obsequiis patronis praestandis		
+700	col. 1302	CJ.6.7	De libertis et eorum liberis		
+702	col. 1305	CJ.6.8	De iure aureorum anulorum et de natalibus restituendis		
+702	col. 1306	CJ.6.9	Qui admitti ad bonorum possessionem possunt et intra quod tempus		
+704	col. 1310	CJ.6.10	Quando non petentium partes petentibus accrescat	75	Modern ed. reads adcrescunt for accrescat
+705	col. 1311	CJ.6.11	De bonorum possessione secundum tabulas		
+706	col. 1313	CJ.6.12	De bonorum possessione contra tabulas quam praetor liberis pollicetur		
+706	col. 1313	CJ.6.13	De bonorum possessione contra tabulas liberti, quae patronis vel liberis eorum datur		
+706	col. 1314	CJ.6.14	Unde liberi		
+708	col. 1317	CJ.6.15	Unde legitimi et unde cognati		
+709	col. 1319	CJ.6.16	De edicto successorio	76	Modern ed. reverses successorio and edicto
+710	col. 1321	CJ.6.17	De carboniano edicto		
+710	col. 1322	CJ.6.18	Unde vir et uxor		
+711	col. 1323	CJ.6.19	De repudianda bonorum possessione		
+711	col. 1324	CJ.6.20	De collationibus		
+718	col. 1338	CJ.6.21	De testamento militis		
+722	col. 1345	CJ.6.22	Qui facere testamentum possunt vel non possunt	77	Modern ed. reverses testamenta and facere and adds a second possunt after vel non
+725	col. 1352	CJ.6.23	De testamentis: quemadmodum testamenta ordinantur		
+736	col. 1373	CJ.6.24	De heredibus instituendis et quae personae heredes institui non possunt		
+739	col. 1379	CJ.6.25	De institutionibus et substitutionibus et restitutionibus sub condicione factis	78	Modern ed. reads seu for first et and omits et restitutionibus
+742	col. 1386	CJ.6.26	De impuberum et aliis substitutionibus	79	Modern ed. adds de before aliis
+746	col. 1394	CJ.6.27	De necessariis servis heredibus instituendis vel substituendis	80	Modern ed. adds et before servis
+749	col. 1399	CJ.6.28	De liberis praeteritis vel exheredatis		
+752	col. 1406	CJ.6.29	De postumis heredibus instituendis vel exheredandis vel praeteritis		
+754	col. 1409	CJ.6.30	De iure deliberandi et de adeunda vel adquirenda hereditate		
+764	col. 1430	CJ.6.31	De repudianda vel abstinenda hereditate		
+766	col. 1433	CJ.6.32	Quemadmodum testamenta aperiantur inspiciantur et describantur	81	Modern ed. reverses testamenta and aperiantur
+766	col. 1434	CJ.6.33	De edicto divi Hadriani tollendo et quemadmodum scriptus heres in possessionem mittatur		
+769	col. 1439	CJ.6.34	Si quis aliquem testari prohibuerit vel coegerit		
+769	col. 1440	CJ.6.35	De his quibus ut indignis hereditates auferuntur et ad senatus consultum silanianum	82	Modern ed. omits hereditates
+773	p. 1445b 83	CJ.6.36	De codicillis		
+776	p. 1448b	CJ.6.37	De legatis		
+782	p. 1454b	CJ.6.38	De verborum et rerum significatione		
+784	p. 1456b	CJ.6.39	Si omissa sit causa testamenti		
+785	p. 1457a	CJ.6.40	De indicta viduitate et lege iulia miscella tollenda	84	Modern ed. adds de before lege
+786	p. 1452b	CJ.6.41	De his quae poenae nomine in testamento vel codicillis scribuntur vel relinquuntur	85	Modern ed. omits scribuntur vel
+787	p. 1459a	CJ.6.42	De fideicommissis		
+796	p. 1468a	CJ.6.43	Communia de legatis et fideicommissis et de in rem missione tollenda		
+800	p. 1472b	CJ.6.44	De falsa causa adiecta legato vel fideicommisso		
+801	col. 1474 86	CJ.6.45	De his quae sub modo legata vel fideicommissa relinquuntur		
+802	col. 1476	CJ.6.46	De condicionibus insertis tam legatis quam fideicommissis et libertatibus		
+804	col. 1480	CJ.6.47	De usuris et fructibus legatorum vel fideicommissorum		
+805	col. 1481	CJ.6.48	De incertis personis		
+805	col. 1482	CJ.6.49	Ad senatus consultum trebellianum		
+809	col. 1490	CJ.6.50	Ad legem falcidiam		
+814	col. 1500	CJ.6.51	De caducis tollendis		
+821	col. 1509	CJ.6.52	De his qui ante apertas tabulas hereditates transmittunt		
+821	col. 1510	CJ.6.53	Quando dies legati vel fideicommissi cedit		
+822	col. 1512	CJ.6.54	Ut in possessionem legatorum vel fideicommissorum servandorum causa mittatur et quando satisdari debeat	87	Modern ed. reads debet for debeat
+824	col. 1515	CJ.6.55	De suis et legitimis liberis et ex filia nepotibus ab intestato venientibus		
+826	col. 1520	CJ.6.56	Ad senatus consultum tertullianum		
+829	col. 1525	CJ.6.57	Ad senatus consultum orfitianum		
+830	col. 1527	CJ.6.58	De legitimis heredibus		
+834	col. 1536	CJ.6.59	Communia de successionibus		
+837	col. 1541	CJ.6.60	De bonis maternis et materni generis		
+839	col. 1545	CJ.6.61	De bonis, quae liberis in potestate patris constitutis ex matrimonio vel alias adquiruntur, et eorum administratione	88	Modern ed. omits patris and reads aliter for alias
+847	col. 1561	CJ.6.62	De hereditatibus decurionum naviculariorum cohortalium militum et fabricensium		
+847	col. 1562	CJ.7.1	De vindicta libertate et apud consilium manumissione		
+848	col. 1563	CJ.7.2	De testamentaria manumissione		
+851	col. 1570	CJ.7.3	De lege fufia caninia tollenda		
+851	col. 1570	CJ.7.4	De fideicommissariis libertatibus		
+855	col. 1578	CJ.7.5	De dediticia libertate tollenda		
+855	col. 1578	CJ.7.6	De latina libertate tollenda et per certos modos in civitatem Romanam transfusa		
+859	col. 1585	CJ.7.7	De communi servo manumisso	89	Modern ed. reverses communi and servo
+861	col. 1589	CJ.7.8	De servo pignori dato manumisso		
+862	col. 1591	CJ.7.9	De servis rei publicae manumittendis		
+863	col. 1593	CJ.7.10	De his qui a non domino manumissi sunt		
+864	col. 1595	CJ.7.11	Qui manumittere non possunt et ne in fraudem creditorum manumittatur		
+865	col. 1597	CJ.7.12	Qui non possunt ad libertatem pervenire		
+865	col. 1598	CJ.7.13	Pro quibus causis servi praemium libertatem accipiunt	90	Modern ed. reverses libertatem and accipiunt
+866	col. 1600	CJ.7.14	De ingenuis manumissis		
+868	col. 1604	CJ.7.15	Communia de manumissionibus		
+870	col. 1607	CJ.7.16	De liberali causa		
+876	col. 1620	CJ.7.17	De adsertione tollenda		
+878	col. 1623	CJ.7.18	Quibus ad libertatem proclamare non licet et de rebus eorum, qui ad libertatem proclamare non prohibentur		
+879	col. 1625	CJ.7.19	De ordine cognitionum		
+880	col. 1628	CJ.7.20	De collusione detegenda		
+881	col. 1629	CJ.7.21	Ne de statu defunctorum post quinquennium quaeratur		
+882	col. 1632	CJ.7.22	De longi temporis praescriptione, quae pro libertate et non adversus libertatem opponitur		
+883	col. 1633	CJ.7.23	De peculio eius qui libertatem meruit		
+883	col. 1634	CJ.7.24	De senatus consulto claudiano tollendo		
+884	col. 1635	CJ.7.25	De nudo iure quiritium tollendo	91	Modern ed. adds ex before iure
+884	col. 1636	CJ.7.26	De usucapione pro emptore vel transactione		
+886	col. 1639	CJ.7.27	De usucapione pro donato		
+886	col. 1640	CJ.7.28	De usucapione pro dote		
+886	col. 1640	CJ.7.29	De usucapione pro herede		
+887	col. 1641	CJ.7.30	Communia de usucapionibus		
+888	col. 1643	CJ.7.31	De usucapione transformanda et de sublata differentia rerum mancipi et nec mancipi		
+889	col. 1645	CJ.7.32	De adquirenda et retinenda possessione		
+893	col. 1654	CJ.7.33	De praescriptione longi temporis decem vel viginti annorum		
+896	col. 1660	CJ.7.34	In quibus causis cessat longi temporis praescriptio		
+897	col. 1662	CJ.7.35	Quibus non obiciatur longi temporis praescriptio		
+899	col. 1665	CJ.7.36	Si adversus creditorem praescriptio opponatur	92	Modern ed. omits Si and praescriptio opponatur
+899	col. 1666	CJ.7.37	De quadriennii praescriptione		
+901	col. 1670	CJ.7.38	Ne rei dominicae vel templorum vindicatio temporis praescriptione submoveatur	93	Modern ed. reads exceptione for praescriptione
+902	col. 1672	CJ.7.39	De praescriptione xxx vel xl annorum		
+910	col. 1688	CJ.7.40	De annali exceptione italici contractus tollenda et de diversis temporibus et exceptionibus et praescriptionibus et interruptionibus earum		
+913	col. 1694	CJ.7.41	De adluvionibus et paludibus et de pascuis ad alium statum translatis		
+914	col. 1696	CJ.7.42	De sententiis praefectorum praetorio		
+915	col. 1697	CJ.7.43	Quomodo et quando iudex sententiam proferre debet praesentibus partibus vel una parte absente	94	Modern ed. omits parte
+919	col. 1705	CJ.7.44	De sententiis ex periculo recitandis		
+920	col. 1707	CJ.7.45	De sententiis et interlocutionibus omnium iudicum		
+924	col. 1716	CJ.7.46	De sententia, quae sine certa quantitate prolata est	95	Modern ed. reads profertur for prolata est
+928	col. 1723	CJ.7.47	De sententiis, quae pro eo quod interest proferuntur		
+930	col. 1727	CJ.7.48	Si non a competenti iudice iudicatum esse dicatur.		
+931	col. 1729	CJ.7.49	De poena iudicis, qui male iudicavit, vel eius, qui iudicem vel adversarium corrumpere curavit		
+932	col. 1731	CJ.7.50	Sententiam rescindi non posse		
+932	col. 1732	CJ.7.51	De fructibus et litis expensis		
+935	col. 1737	CJ.7.52	De re iudicata		
+936	col. 1739	CJ.7.53	De exsecutione rei iudicatae		
+937	col. 1742	CJ.7.54	De usuris rei iudicatae		
+939	col. 1745	CJ.7.55	Si plures una sententia condemnati sunt		
+939	col. 1746	CJ.7.56	Quibus res iudicata non nocet		
+940	col. 1747	CJ.7.57	Comminationes epistulas programmata subscriptiones auctoritatem rei iudicatae non habere		
+941	col. 1750	CJ.7.58	Si ex falsis instrumentis vel testimoniis iudicatum erit	96	Modern ed. reads sit for erit
+942	col. 1752	CJ.7.59	De confessis		
+943	col. 1753	CJ.7.60	Res inter alios acta vel iudicata aliis non nocere	97	Modern ed. omits Res
+943	col. 1754	CJ.7.61	De relationibus		
+944	col. 1756	CJ.7.62	De appellationibus et consultationibus		
+956	col. 1780	CJ.7.63	De temporibus et reparationibus appellationum seu consultationum		
+961	col. 1790	CJ.7.64	Quando provocare non est necesse	98	Modern ed. reverses non est and necesse
+964	col. 1795	CJ.7.65	Quorum appellationes non recipiantur		
+966	col. 1800	CJ.7.66	Si pendente appellatione mors intervenerit		
+967	col. 1802	CJ.7.67	De his qui per metum iudicis non appellaverunt		
+968	col. 1803	CJ.7.68	Si unus ex pluribus appellaverit		
+968	col. 1804	CJ.7.69	Si de momentaria possessione fuerit appellatum		
+969	col. 1805	CJ.7.70	Ne liceat in una eademque causa tertio provocare vel post duas sententias iudicum, quas definitio praefectorum roboraverit, eas retractare		
+969	col. 1806	CJ.7.71	Qui bonis cedere possunt		
+971	col. 1810	CJ.7.72	De bonis auctoritate iudicis possidendis seu venumdandis et de separationibus bonorum	99	Modern ed. omits bonorum
+975	col. 1818	CJ.7.73	De privilegio fisci		
+976	col. 1820	CJ.7.74	De privilegio dotis		
+977	col. 1821	CJ.7.75	De revocandis his quae in fraudem creditorum alienata sunt	100	Modern ed. reads per for in and omits creditorum
+981	col. 1829	CJ.8.1	De interdictis		
+983	col. 1833	CJ.8.2	Quorum bonorum		
+984	col. 1836	CJ.8.3	Quorum legatorum	101	Modern ed. reads Quod for Quorum
+985	col. 1837	CJ.8.4	Unde vi		
+991	col. 1849	CJ.8.5	Si per vim vel alio modo absentis perturbata sit possessio		
+992	col. 1851	CJ.8.6	Uti possidetis		
+993	col. 1853	CJ.8.7	De tabulis exhibendis		
+994	col. 1855	CJ.8.8	De liberis exhibendis seu de ducendis et de libero homine exhibendo	102	Modern ed. reverses libero and homine
+994	col. 1856	CJ.8.9	De precario et salviano interdicto	103	Modern ed. adds de before salviano
+995	col. 1857	CJ.8.10	De aedificiis privatis		
+1000	col. 1867		De novi operis nunciatione	104	Modern ed. joins the contents of this title to the preceding and gives them no rubric
+1000	col. 1868	CJ.8.11	De operibus publicis		
+1002	col. 1872	CJ.8.12	De ratiociniis operum publicorum et de patribus civitatum		
+1003	col. 1874	CJ.8.13	De pignoribus et hypothecis	105	Modern ed. omits vel hypotheca
+1009	col. 1885	CJ.8.14	In quibus causis pignus vel hypotheca tacite contrahitur		
+1010	col. 1887	CJ.8.15	Si aliena res pignori data sit		
+1011	col. 1890	CJ.8.16	Quae res pignori obligari possunt vel non et qualiter pignus contrahatur		
+1013	col. 1894	CJ.8.17	Qui potiores in pignore habeantur		
+1018	col. 1904	CJ.8.18	De his qui in priorum creditorum locum succedunt		
+1019	col. 1906	CJ.8.19	Si antiquior creditor pignus vendiderit		
+1020	col. 1907	CJ.8.20	Si communis res pignori data sit	106	Modern ed.: Si communis res pignorata sit
+1020	col. 1907	CJ.8.21	De praetorio pignore et ut in actionibus debitorum missio praetorii pignoris procedat	107	Modern ed. adds etiam before debitorum
+1020	col. 1908	CJ.8.22	Si in causa iudicati pignus captum sit		
+1021	col. 1909	CJ.8.23	Si pignus pignori datum sit		
+1022	col. 1911	CJ.8.24	De partu pignoris et omni causa		
+1022	col. 1911	CJ.8.25	De remissione pignoris		
+1024	col. 1915	CJ.8.26	Etiam ob chirographariam pecuniam pignus teneri posse	108	Modern ed. omits posse
+1025	col. 1917	CJ.8.27	De distractione pignorum		
+1028	col. 1923	CJ.8.28	Debitorem venditionem pignorum impedire non posse		
+1028	col. 1924	CJ.8.29	Si vendito pignore agatur		
+1029	col. 1926	CJ.8.30	De luitione pignoris		
+1030	col. 1927	CJ.8.31	Si unus ex pluribus heredibus creditoris vel debitoris partem suam debiti solverit vel acceperit		
+1030	col. 1927	CJ.8.32	Si pignoris conventionem numeratio pecunia secuta non fuerit	109	Modern ed. omits pecuniae and reads sit for fuerit
+1030	col. 1928	CJ.8.33	De iure dominii impetrando		
+1032	col. 1931	CJ.8.34	De pactis pignorum et de lege commissoria in pignoribus rescindenda	110	Modern ed. reverses lege and commissoria
+1033	col. 1933	CJ.8.35	De exceptionibus seu praescriptionibus	111	Modern ed. reads sive for seu
+1036	col. 1939	CJ.8.36	De litigiosis		
+1037	col. 1942	CJ.8.37	De contrahenda et committenda stipulatione		
+1042	col. 1951	CJ.8.38	De inutilibus stipulationibus		
+1043	col. 1953	CJ.8.39	De duobus reis stipulandi et promittendi	112	Modern ed. adds duobus reis before promittendi
+1045	col. 1957	CJ.8.40	De fideiussoribus et mandatoribus		
+1051	col. 1970	CJ.8.41	De novationibus et delegationibus		
+1053	col. 1974	CJ.8.42	De solutionibus et liberationibus		
+1058	col. 1983	CJ.8.43	De acceptilationibus		
+1058	col. 1984	CJ.8.44	De evictionibus		
+1065	col. 1997	CJ.8.45	Creditorem evictionem pignoris non debere	113	Modern ed. omits pignoris
+1066	col. 1999	CJ.8.46	De patria potestate		
+1067	col. 2002	CJ.8.47	De adoptionibus		
+1071	col. 2010	CJ.8.48	De emancipationibus liberorum		
+1073	col. 2013	CJ.8.49	De ingratis liberis		
+1073	col. 2014	CJ.8.50	De postliminio reversis et redemptis ab hostibus	114	Modern ed. omits reversis and adds de before redemptis
+1077	col. 2022	CJ.8.51	De infantibus expositis liberis et servis et de his qui sanguinolentos nutriendos acceperunt	115	Modern ed. adds emptos vel before nutriendos
+1079	col. 2025	CJ.8.52	Quae sit longa consuetudo		
+1080	col. 2027	CJ.8.53	De donationibus		
+1090	col. 2047	CJ.8.54	De donationibus quae sub modo vel condicione vel ex certo tempore conficiuntur	116	Modern ed. adds ex before certo
+1091	col. 2049	CJ.8.55	De revocandis donationibus		
+1093	col. 2054	CJ.8.56	De donationibus causa mortis	117	Modern ed.: De mortis causa donationibus
+1094	col. 2056	CJ.8.57	De infirmandis poenis caelibatus et orbitatis et decimariis sublatis		
+1095	col. 2057	CJ.8.58	De iure liberorum		
+1095	col. 2058	CJ.9.1	Qui accusare non possunt		
+1099	col. 2066	CJ.9.2	De accusationibus et inscriptionibus		
+1104	col. 2075	CJ.9.3	De exhibendis vel transmittendis reis		
+1105	col. 2077	CJ.9.4	De custodia reorum		
+1107	col. 2082	CJ.9.5	De privatis carceribus inhibendis		
+1108	col. 2083	CJ.9.6	Si reus vel accusator mortuus fuerit		
+1109	col. 2085	CJ.9.7	Si quis imperatori maledixerit		
+1109	col. 2085	CJ.9.8	Ad legem iuliam maiestatis	118	Modern ed.: De mulieribus quae servis propriis se iunxerunt
+1111	col. 2090	CJ.9.9	Ad legem iuliam de adulteriis et de stupro		
+1122	col. 2111	CJ.9.10	Si quis eam cuius tutor fuerit corruperit		
+1122	col. 2111	CJ.9.11	De mulieribus quae se propriis servis iunxerunt		
+1122	col. 2112	CJ.9.12	Ad legem iuliam de vi publica seu privata		
+1125	col. 2117	CJ.9.13	De raptu virginum seu viduarum nec non sanctimonialium		
+1126	col. 2120	CJ.9.14	De emendatione servorum		
+1126	col. 2120	CJ.9.15	De emendatione propinquorum		
+1127	col. 2121	CJ.9.16	Ad legem corneliam de sicariis		
+1128	col. 2123	CJ.9.17	De his qui parentes vel liberos occiderunt		
+1128	col. 2124	CJ.9.18	De maleficiis et mathematicis et ceteris similibus		
+1130	col. 2127	CJ.9.19	De sepulchro violato		
+1132	col. 2131	CJ.9.20	Ad legem fabiam deplagiariis	119	Modern ed. omits de plagiariis
+1133	col. 2135	CJ.9.21	Ad legem viselliam		
+1133	col. 2135	CJ.9.22	Ad legem corneliam de falsis		
+1139	col. 2145	CJ.9.23	De his qui sibi adscribunt in testamento		
+1140	col. 2148	CJ.9.24	De falsa moneta		
+1141	col. 2150	CJ.9.25	De mutatione nominis		
+1141	col. 2150	CJ.9.26	Ad legem iuliam de ambitu		
+1142	col. 2151	CJ.9.27	Ad legem iuliam repetundarum		
+1143	col. 2154	CJ.9.28	De crimine peculatus		
+1143	col. 2154	CJ.9.29	De crimine sacrilegii		
+1144	col. 2155	CJ.9.30	De seditiosis et de his qui plebem contra rempublicam audent colligere	120	Modern ed.: De seditiosis et his qui plebem audent contra publicam quietem colligere
+1144	col. 2156	CJ.9.31	Quando civilis actio criminali praeiudicet et an utraque ab eodem exerceri possit	121	Modern ed. reads potest for possit
+1145	col. 2158	CJ.9.32	De crimine expilatae hereditatis.		
+1146	col. 2160	CJ.9.33	Vi bonorum raptorum		
+1147	col. 2161	CJ.9.34	De crimine stellionatus		
+1147	col. 2162	CJ.9.35	De iniuriis		
+1149	col. 2165	CJ.9.36	De famosis libellis		
+1149	col. 2166	CJ.9.37	De abigeis		
+1149	col. 2166	CJ.9.38	De nili aggeribus non rumpendis		
+1149	col. 2166	CJ.9.39	De his qui latrones vel in aliis criminibus reos occultaverint		
+1150	col. 2168	CJ.9.40	De requirendis reis	122	Modern ed. omits reis
+1151	col. 2170	CJ.9.41	De quaestionibus		
+1154	col. 2176	CJ.9.42	De abolitionibus		
+1155	col. 2178	CJ.9.43	De generali abolitione		
+1156	col. 2179	CJ.9.44	Ut intra certum tempus criminalis quaestio terminetur		
+1157	col. 2181	CJ.9.45	Ad senatus consultum turpillianum		
+1158	col. 2183	CJ.9.46	De calumniatoribus		
+1159	col. 2185	CJ.9.47	De poenis		
+1162	col. 2192	CJ.9.48	Ne sine iussu principis certis iudicibus liceat confiscare		
+1162	col. 2193	CJ.9.49	De bonis proscriptorum seu damnatorum	123	Modern ed. reads conscriptorum for proscriptorum
+1165	col. 2197	CJ.9.50	De bonis eorum qui mortem sibi consciscentium	124	Modern ed. omits qui mortem
+1165	col. 2198	CJ.9.51	De sententiam passis et restitutis		
+19	1	CJ.10.1	De iure fisci		
+21	6	CJ.10.2	De conveniendis fisci debitoribus.		
+23	10	CJ.10.3	De fide et iure hastae fiscalis et de adiectionibus		
+25	13	CJ.10.4	De venditione rerum fiscalium cum privatis communium		
+25	14	CJ.10.5	Ne fiscus rem quam vendidit evincat		
+25	14	CJ.10.6	De his qui ex publicis rationibus mutuam pecuniam acceperunt		
+26	15	CJ.10.7	Poenis fiscalibus creditores praeferri		
+26	15	CJ.10.8	De fiscalibus usuris		
+26	16	CJ.10.9	De sententiis adversus fiscum latis retractandis		
+27	17	CJ.10.10	De bonis vacantibus et de incorporatione		
+28	19	CJ.10.11	De delatoribus		
+29	21	CJ.10.12	De petitionibus bonorum sublatis		
+30	23	CJ.10.13	De his qui se deferunt		
+30	24	CJ.10.14	Si liberalitatis imperialis socius sine herede decesserit	1	Modern ed. reads defecerit for decesserit
+30	24	CJ.10.15	De thesauris		
+31	26	CJ.10.16	De annona et tributis		
+33	29	CJ.10.17	De indictionibus		
+34	31	CJ.10.18	De superindicto		
+34	31	CJ.10.19	De exactionibus tributorum		
+36	35	CJ.10.20	De superexactionibus		
+36	36	CJ.10.21	De capiendis et distrahendis pignoribus tributorum causa		
+36	36	CJ.10.22	De apochis publicis et de descriptionibus curialibus et de distributionibus ciuilibus	2	Modern ed.: De apochis publicis et descriptionibus curialium
+37	38	CJ.10.23	De canone largitionalium titulorum		
+39	41	CJ.10.24	Ne operae a collatoribus exigantur		
+39	41	CJ.10.25	De immunitate nemini concedenda		
+39	41	CJ.10.26	De conditis in publicis horreis		
+40	43	CJ.10.27	Ut nemini liceat in emptione specierum se excusare et de munere sitocomiae	3	Modern ed. reads coemptione for emptione and sitoniae for sitocomiae
+40	43	CJ.10.28	De collatione donatorum vel relevatorum aut translatorum seu adaeratorum		
+40	44	CJ.10.29	De collatione aeris		
+40	44	CJ.10.30	De discussoribus	4	The modern ed., on the basis of Greek lists, posits that there was once a title 10.31, which we do not have. As a result all the numerical references to titles in 1604 ed. from here on are one less that than those in the modern ed.
+41	45	CJ.10.32	De decurionibus et filiis eorum et qui decuriones habeantur et quibus modis a fortuna curiae liberentur	5	Modern ed. reads habentur for habeantur and omits the second et
+51	66	CJ.10.33	Si servus aut libertus ad decurionatum aspiraverit	6	Modern ed. reverses servus and libertus and reads adspiraverit for aspiraverit
+51	66	CJ.10.34	De praediis decurionum sine decreto non alienandis	7	Modern ed. reads curialium for decurionum
+52	68	CJ.10.35	Quando et quibus quarta pars debetur ex bonis decurionum et de modo distributionis eorum	8	Modern ed. reverses quarta pars and debetur
+54	72	CJ.10.36	De imponenda lucratiua descriptione	9	Modern ed. reads lucrativis for lucratiua
+56	75	CJ.10.37	De praebendo salario		
+56	75	CJ.10.38	Si curialis relicta civitate rus habitare maluerit		
+56	75	CJ.10.39	De municipibus et originariis		
+57	77	CJ.10.40	De incolis et ubi quis domicilium habere videtur et de his qui studiorum causa in aliena civitate degunt	10	Modern ed. reads alia for aliena
+58	80	CJ.10.41	De muneribus et honoribus non continuandis inter patrem et filium et de intervallis	11	Modern ed. reverses muneribus and honoribus
+59	81	CJ.10.42	De muneribus patrimoniorum		
+60	83	CJ.10.43	Quemadmodum civilia munera indicuntur		
+60	84	CJ.10.44	De his qui sponte publica munera suberunt	12	Modern ed. omits publica and reads susceperunt for suberunt
+61	86	CJ.10.45	De his qui a principe vacationem acceperunt		
+61	86	CJ.10.46	De vacatione publici muneris	13	Modern ed. omits publici
+62	87	CJ.10.47	De decretis decurionum super immunitate quibusdam concedenda		
+62	87	CJ.10.48	De excusationibus munerum		
+64	92	CJ.10.49	De quibus muneribus vel praestationibus nemini liceat se excusare		
+65	94	CJ.10.50	Qui aetate se [vel professione] excusant	14	Modern ed. omits bracketed portion
+66	95	CJ.10.51	Qui morbo [se excusant]		
+66	95	CJ.10.52	De his qui numero liberorum vel paupertate excusationem meruerunt		
+67	97	CJ.10.53	De professoribus et medicis		
+68	100	CJ.10.54	De athletis		
+69	101	CJ.10.55	De his qui non impletis stipendiis sacramento soluti sunt		
+69	101	CJ.10.56	Quibus muneribus excusantur hi, qui post impletam militiam vel advocationem per provincias suis commodis vacantes commorantur et de privilegiis eorum et de conductoribus vectigalium fisci	15	Modern ed. omits et de conductoribus vectigalium fisci
+69	101	CJ.10.57	De conductoribus vectigalium fisci.		
+69	102	CJ.10.58	De libertinis		
+69	102	CJ.10.59	De infamibus		
+70	103	CJ.10.60	De reis postulatis		
+70	103	CJ.10.61	De his qui in exsilium dati vel ab ordine moti sunt	16	Modern ed. omits ab
+70	103	CJ.10.62	De filiis familias et quemadmodum pro his pater teneatur	17	Modern ed. reverses pro his and pater
+70	104	CJ.10.63	De peculo successorum parentis		
+71	105	CJ.10.64	De mulieribus in quo loco munera sexui congruentia et honores agnoscant		
+71	105	CJ.10.65	De legationibus		
+72	108	CJ.10.66	De excusationibus artificum		
+73	109	CJ.10.67	De potioribus ad munera nominandis		
+73	109	CJ.10.68	Si propter inimicitias creatio facta sit		
+73	110	CJ.10.69	De sumptuum recuperatione		
+73	110	CJ.10.70	Si post creationem quis decesserit		
+73	110	CJ.10.71	De tabulariis scribis logographis et censualibus		
+74	112	CJ.10.72	De susceptoribus praepositis et arcariis		
+76	116	CJ.10.73	De ponderatoribus et auri illatione		
+77	117	CJ.10.74	De auri publici prosecutoribus		
+77	117	CJ.10.75	De his quae ex publica collatione illata sunt non usurpandis		
+77	118	CJ.10.76	De auro coronario		
+77	118	CJ.10.77	De irenarchis		
+77	118	CJ.10.78	De argenti pretio quod thesauris infertur		
+78	119	CJ.11.1	De tollenda lustralis auri collatione		
+78	119	CJ.11.2	De naviculariis seu naucleris publicas species transportantibus et de tollenda lustralis auri collatione	18	Modern ed. omits et de tollenda lustralis auri collatione
+79	121	CJ.11.3	De praediis et omnibus rebus naviculariorum	19	Modern ed.: De praediis naviculariorum
+79	122	CJ.11.4	De navibus non excusandis		
+80	123	CJ.11.5	Ne quid oneri publico imponatur		
+80	123	CJ.11.6	De naufragiis		
+81	125	CJ.11.7	De metallariis et metallis et procuratoribus metallorum		
+82	128	CJ.11.8	De murilegulis et gynaeciariis et procuratoribus gynaecii et de monetariis et bastagariis		
+84	132	CJ.11.9	De vestibus holoveris et auratis et de intinctione sacri muricis		
+85	133	CJ.11.10	De fabricensibus		
+86	136	CJ.11.11	De veteris numismatis potestate		
+87	137	CJ.11.12	Nulli licere in frenis et equestribus sellis et in balteis margaritas et smaragdos et hyacinthos aptare et de artificibus palatinis		
+87	138	CJ.11.13	De classicis		
+87	138	CJ.11.14	De decurialibus urbis romae	20	Modern ed. reads decuriis for decurialibus
+88	139	CJ.11.15	De privilegiis corporatorum urbis romae		
+88	139	CJ.11.16	De pistoribus		
+88	139	CJ.11.17	De suariis et susceptoribus vini et ceteris corporatis		
+88	140	CJ.11.18	De collegiatis et chartopratis et nummulariis		
+89	141	CJ.11.19	De studiis liberalibus urbis romae et Constantinopolitanae		
+89	142	CJ.11.20	De Honoratorum vehiculis		
+89	142	CJ.11.21	De privilegiis urbus Constantinopolitanae		
+89	142	CJ.11.22	De metropoli Beryto		
+90	143	CJ.11.23	De canone frumentario urbis romae		
+90	144	CJ.11.24	De frumento urbis Constantinopolitanae		
+91	145	CJ.11.25	De annonis civilibus		
+91	145	CJ.11.26	De mendicantibus validis		
+91	146	CJ.11.27	De nautis tiberinis		
+91	146	CJ.11.28	De frumento alexandrino		
+92	147	CJ.11.29	De Alexandriae primatibus		
+92	147	CJ.11.30	De iure rei publicae		
+92	148	CJ.11.31	De administratione rerum publicarum		
+93	149	CJ.11.32	De vendendis rebus civitatis		
+93	150	CJ.11.33	De debitoribus civitatum		
+94	152	CJ.11.34	De periculo nominatorum		
+95	153	CJ.11.35	De periculo eorum qui pro magistratibus intervenerunt		
+95	153	CJ.11.36	Quo quisque ordine conveniatur		
+96	155	CJ.11.37	Ne quis liber invitus actum rei publicae gerere cogatur		
+96	155	CJ.11.38	Sumptus iniuncti muneris ad omnes collegas pertinere	21	Modern ed. reverses sumptus and iniuncti muneris
+96	155	CJ.11.39	De his qui ex officio quod administraverunt conveniuntur		
+96	156	CJ.11.40	De solutionibus et liberationibus debitorum civitatis		
+96	156	CJ.11.41	De spectaculis et scaenicis et lenonibus		
+97	158	CJ.11.42	De expensis ludorum publicorum	22	Modern ed. reverses ludorum and publicorum
+97	158	CJ.11.43	De aquaeductu		
+100	163	CJ.11.44	De gladiatoribus penitus tollendis		
+100	164	CJ.11.45	De venatione ferarum		
+100	164	CJ.11.46	De maiuma		
+100	164	CJ.11.47	Ut armorum usus inscio principe interdictus sit		
+100	164	CJ.11.48	De agricolis et censitis et colonis	23	Modern ed. omits first et and reads vel for second et
+111	185	CJ.11.49	De capitatione civium censibus eximenda		
+111	185	CJ.11.50	In quibus causis coloni censiti dominos accusare possint	24	Modern ed. reads possunt for possint
+111	186	CJ.11.51	De colonis palaestinis		
+111	187	CJ.11.52	De colonis thracensibus		
+111	187	CJ.11.53	De colonis Illyricianis		
+111	188	CJ.11.54	Ut nemo ad suum patrocinium suscipiat rusticanos vel vicos eorum	25	Modern ed.: Ut nemo ad suum patrocinium suscipiat vicos vel rusticanos eorum
+113	189	CJ.11.55	Ne rusticani ad ullum obsequium devocentur	26	Modern ed. reads Ut for Ne and nullum and ullum
+113	189	CJ.11.56	Non licere habitatoribus metrocomiae loca sua ad extraneum transferre	27	Modern ed. reverses habitatoribus and metrocomiae
+113	190	CJ.11.57	Ut nullus ex vicanis pro alienis vicanorum debitis teneatur	28	Modern ed. reverses vicanorum and debitis
+113	190	CJ.11.58	De censibus et censitoribus et peraequatoribus et inspectoribus		
+115	193	CJ.11.59	De omni agro deserto et quando steriles fertilibus imponuntur		
+117	198	CJ.11.60	De fundis limitotrophis et terris et paludibus et pascuis limitaneis vel castellorum		
+118	200	CJ.11.61	De pascuis publicis vel privatis		
+119	201	CJ.11.62	De fundis patrimonialibus et saltuensibus et emphyteuticis et eorum conductoribus		
+121	206	CJ.11.63	De mancipiis et colonis patrimonialium saltuensium et emphyteuticariorum fundorum	29	Modern ed. adds et between patrimonialium and saltuensium
+122	208	CJ.11.64	De fugitivis colonis patrimonialibus saltuensibus et emphyteuticis	30	Modern ed.: De fugitivis colonis patrimonialibus et emphyteuticis et saltuensibus
+122	208	CJ.11.65	De collatione fundorum patrimonialium et emphyteuticorum		
+123	209	CJ.11.66	De fundis rei privatae et saltibus divinae domus.		
+124	211	CJ.11.67	De fundis et saltibus rei dominicae		
+124	212	CJ.11.68	De agricolis et mancipiis dominicis vel fiscalibus rei publicae vel privatae	31	Modern ed.: De agricolis et mancipiis dominicis vel fiscalibus sive rei privatae
+125	213	CJ.11.69	De praediis tamiacis et de his qui ex colonis dominicis aliisque liberare condicionis procreantur		
+125	214	CJ.11.70	De diversis praediis urbanis et rusticis templorum et civitatum et omni reditu civili		
+126	216	CJ.11.71	De locatione praediorum civilium vel fiscalium sive templorum sive rei privatae vel dominicae		
+127	218	CJ.11.72	De conductoribus et procuratoribus sive actoribus praediorum fiscalium et domus Augustae		
+128	219	CJ.11.73	Quibus ad conductionem praediorum fiscalium accedere non licet		
+128	219	CJ.11.74	De collatione fundorum fiscalium vel rei privatae vel dominicae vel civitatis vel templi	32	Modern ed. reads civitatum for civitatis and templorum for templi
+128	220	CJ.11.75	De privilegiis domus Augustae vel rei privatae et quarum collationum excusationem habent		
+129	221	CJ.11.76	De grege dominico		
+129	221	CJ.11.77	De palatiis et domibus dominicis		
+129	221	CJ.11.78	De cupressis ex luco daphnensi vel perseis per Aegyptum non excidendis vel vendendis		
+129	222	CJ.12.1	De dignitatibus		
+132	227	CJ.12.2	De praetoribus et honore praeturae et collatione et gleba et folli et septem solidorum functione sublata	33	Modern ed. omits et collatione
+132	227	CJ.12.3	De consulibus et non spargendis ab his pecuniis et de praefectis et magistris militum et patriciis		
+133	230	CJ.12.4	De praefectis praetorio sive urbis et magistris militum in dignitatibus exaequandis		
+133	230	CJ.12.5	De praepositis sacri cubiculi et de omnibus cubiculariis et privilegiis eorum		
+135	233	CJ.12.6	De quaestoribus magistris officiorum et comitibus sacrarum largitionum et rei privatae	34	Modern ed. omits the first et
+135	233	CJ.12.7	De primicerio et secundocerio et notariis		
+136	235	CJ.12.8	Ut dignitatum ordo servetur		
+136	236	CJ.12.9	De magistris sacrorum scriniorum	35	Modern ed. omits sacrorum
+136	236	CJ.12.10	De comitibus consistorianis		
+137	237	CJ.12.11	De comitibus et tribunis scholarum		
+137	237	CJ.12.12	De comitibus rei militaris		
+137	238	CJ.12.13	De comitibus et archiatris sacri palatii		
+137	238	CJ.12.14	De comitibus qui provincias regunt		
+137	238	CJ.12.15	De professoribus qui in urbe Constantinopolitana docentes ex lege meruerint comitivam		
+138	239	CJ.12.16	De silentiariis et decurionibus eorum	36	Modern ed. reverses silentiariis and decurionibus and omits eorum
+139	241	CJ.12.17	De domesticis et protectoribus	37	Modern ed. omits et
+140	243	CJ.12.18	De praepositis labarum		
+140	243	CJ.12.19	De proximis sacrorum scriniorum ceterisque qui in sacris scriniis militant		
+145	254	CJ.12.20	De agentibus in rebus		
+146	255		De praepositis agentium in rebus	38	The vulgate edition inserts this title between CJ.12.20.4 and CJ.12.20.5. As a result all the remaining titles in the vulgate edition of book 12 are numbered one higher than they are in the modern edition.
+147	257	CJ.12.21	De principibus agentum in rebus		
+149	261	CJ.12.22	De curiosis et stationariis	39	Modern ed. omits et stationariis
+149	262	CJ.12.23	De palatinis sacrarum largitionum et rerum privatarum		
+151	266	CJ.12.24	De stratoribus		
+152	267	CJ.12.25	De castrensianis et ministerianis		
+152	268	CJ.12.26	De decanis		
+153	269	CJ.12.27	De mensoribus		
+153	269	CJ.12.28	De privilegiis eorum qui in sacro palatio militarunt	40	Modern ed. reads militant for militarunt
+153	270	CJ.12.29	De privilegiis scholarum		
+155	273	CJ.12.30	De castrensi omnium palatinorum peculio		
+155	273	CJ.12.31	De equestri dignitate		
+155	273	CJ.12.32	De perfectissimatus dignitate		
+155	274	CJ.12.33	Qui militare possunt vel non possunt et de servis ad militiam vel dignitatem adspirantibus et ut nemo duplici militia vel dignitate et militia simul utatur	41	Modern ed. omits possunt
+156	276	CJ.12.34	Negotiatores ne militent		
+157	277	CJ.12.35	De re militari		
+160	284	CJ.12.36	De castrensi peculio militum et praefectianorum		
+161	285	CJ.12.37	De erogatione militaris annonae		
+164	291	CJ.12.38	De excoctione et translatione militarium annonarum		
+164	292	CJ.12.39	De militari veste		
+164	292	CJ.12.40	De metatis et epidemeticis		
+166	296	CJ.12.41	De salgamo hospitibus non praebendo		
+166	296	CJ.12.42	De commeatu		
+167	297	CJ.12.43	De tironibus		
+167	298	CJ.12.44	De litorum et itinerum custodia		
+167	298	CJ.12.45	De desertoribus et occultatoribus eorum.		
+168	299	CJ.12.46	De veteranis		
+168	300	CJ.12.47	De filiis officialium militarium qui in bello moriuntur		
+169	301	CJ.12.48	De oblatione votorum		
+169	301	CJ.12.49	De numerariis actuariis et chartulariis et adiutoribus scriniariis et exceptoribus sedis excelsae ceterorumque iudicum tam militarium quam civilium	42	Modern ed. reverses militarium and civilium
+170	304	CJ.12.50	De cursu publico et angariis et perangariis		
+173	309	CJ.12.51	De tractoriis et statiuis		
+173	309	CJ.12.52	De apparitoribus praefectorum praetorio et privilegiis eorum		
+173	310	CJ.12.53	De apparitoribus praefecti urbis		
+173	310	CJ.12.54	De apparitoribus magistrorum militum et privilegiis eorum		
+174	311	CJ.12.55	De apparitoribus proconsulis et legati		
+174	312	CJ.12.56	De apparitoribus comitis Orientis		
+174	312	CJ.12.57	De cohortalibus principibus corniculariis ac primipilariis		
+176	316	CJ.12.58	De apparitoribus praefecti annonae		
+176	316	CJ.12.59	De diversis officiis et apparitoribus iudicum et probatoriis eorum		
+178	320	CJ.12.60	De executoribus et exactoribus		
+179	321	CJ.12.61	De lucris advocatorum et concussionibus officiorum seu apparitorum		
+179	322	CJ.12.62	De primipilo		
+180	323	CJ.12.63	Publicae laetitiae vel consulum nunciatores vel insinuatores constitutionum et aliarum sacrarum vel iudicialium literarum ex descriptione vel ab invitis ne quid accipiant immodicum		

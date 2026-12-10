@@ -5,10 +5,30 @@ var GBASE="https://droitromain.univ-grenoble-alpes.fr/Corpus/";
 var INS=@@INS@@;
 var CIV=@@CIV@@;
 var MGHBASE="https://geschichte.digitale-sammlungen.de/decretum-gratiani/kapitel/";var ITBASE="https://www.intratext.com/ixt/lat0833/";var MG=@@MG@@;var IT=@@IT@@;var RX=@@RX@@;function mghURL(l){return MG[l]?MGHBASE+MG[l]:"";}function itURL(l){return IT[l]?ITBASE+IT[l]:"";}
-function fold(s){s=String(s).toLowerCase().replace(/æ|ǽ/g,"ae").replace(/œ/g,"oe");s=s.normalize("NFD").replace(/[\u0300-\u036f]/g,"");s=s.replace(/v/g,"u").replace(/j/g,"i");return s.replace(/[^a-z0-9]+/g," ").replace(/^ +| +$/g,"");}
-var H=D.map(function(g){var t=[g[0]],a=[],o=[],l=[];g[1].forEach(function(p){a=a.concat(p[2]);o=o.concat(p[3]).concat(p[6]);if(p[7])t.push(p[7]);if(p[8]&&p[8].q)t.push(p[8].q);if(p[8]&&p[8].items)p[8].items.forEach(function(it){t.push(it.rubric||"");});if(p[9]&&p[9].vulg)t.push(p[9].vulg);l.push(p[1]);});
- var ft=fold(t.join(" | ")),fa=fold(a.join(" | ")),fo=fold(o.join(" | ")),fl=fold(l.join(" | "));
- return {title:fold(g[0]),t:" "+ft+" ",a:" "+fa+" ",o:" "+fo+" ",l:" "+fl+" ",all:" "+[ft,fa,fo,fl].join(" | ")+" "};});
+/* Search spelling: case, accents, ae/oe/e (also æ, œ), i/j, u/v, and h (intervocalic ch counts as h: michi = mihi, nichil = nihil) are ignored. */
+function fold(s){s=String(s).toLowerCase().replace(/æ|ǽ/g,"ae").replace(/œ/g,"oe");s=s.normalize("NFD").replace(/[\u0300-\u036f]/g,"");s=s.replace(/ae|oe/g,"e").replace(/v/g,"u").replace(/j/g,"i").replace(/([aeiou])ch(?=[aeiou])/g,"$1h").replace(/h/g,"");return s.replace(/[^a-z0-9]+/g," ").replace(/^ +| +$/g,"");}
+var AU=@@AU@@;
+/* Codex Authenticae (Krueger's table). Search: incipit words, "Auth. ad C. 1, 2, 14" / "auth 1.2.14" / "C. 1.2.14", "Nov. 7 c. 1". */
+function auLoc(l){return l.split(",").join(", ");}
+var AUH=AU.map(function(r){return " "+fold(r[3]+" "+r[4])+" ";});
+function auFilter(f){return !f||f==="civil"||f==="Auth.";}
+function findAuth(raw,f){var q=fold(raw);if(q.length<2||!auFilter(f)||/^coll(atio)? /.test(q)||(parseLoc(raw)||{}).kind==="coll")return [];var out=[],i,m,nums,toks;
+ m=q.match(/^(?:aut(?:entica|entice)? )?(?:ad )?(?:c|cod|codex) (\d+(?: \d+)*)$/)||q.match(/^aut(?:entica|entice)? (?:ad )?(\d+(?: \d+)*)$/);
+ if(m){nums=m[1].split(" ");if(nums.length<2&&!/^aut/.test(q))return [];
+  for(i=0;i<AU.length;i++){var a=AU[i][1].split(","),b=AU[i][2].split(","),ok=function(x){for(var k=0;k<nums.length;k++)if(x[k]!==nums[k])return false;return true;};if(ok(a)||ok(b))out.push(i);}return out;}
+ m=q.match(/^nou(?:ella|elle)? (\d+)(?: c)?(?: (\d+))?(?: (\d+))?$/);
+ if(m){var key=m[1]+(m[2]?"."+m[2]:"")+(m[3]?"."+m[3]:"");for(i=0;i<AU.length;i++){if(AU[i][8].indexOf(key)>=0)out.push(i);}return out;}
+ toks=q.split(" ");
+ for(i=0;i<AU.length;i++){var h=AUH[i];if(h.indexOf(" "+q)>=0){out.push(i);continue;}if(toks.length>1&&toks.every(function(t){return h.indexOf(" "+t)>=0;}))out.push(i);}
+ return out;}
+function auHTML(i){var r=AU[i],s='<div class="inc au"'+(r[7]?' title="'+esc(r[7])+'"':'')+'><span class="loc">Auth. ad C. '+esc(auLoc(r[1]))+(r[2]!==r[1]?' (Krueger '+esc(r[2].split(",").slice(0,2).join(",")===r[1].split(",").slice(0,2).join(",")?r[2].split(",").pop():auLoc(r[2]))+')':'')+'</span> <i class="ab">'+esc(r[3])+'</i>';
+ if(r[4])s+=' <span class="var">('+esc(r[4])+')</span>';
+ if(r[6].length){s+=' \u2192 ';r[6].forEach(function(pcs,k){if(k)s+='; ';pcs.forEach(function(p){s+=p[1]?'<a class="l" href="'+esc(GBASE+p[1])+'" target="_blank" rel="noopener">'+esc(p[0])+'</a>':esc(p[0]);});});}
+ if(r[5])s+=' <a class="l" href="'+esc(GBASE+r[5])+'" target="_blank" rel="noopener">Cod. '+esc(r[2].split(",").join("."))+' Grenoble \u2197</a>';
+ return s+'</div>';}
+var H=D.map(function(g){var t=[g[0]],a=[],o=[],l=[],v=[];g[1].forEach(function(p){a=a.concat(p[2]);o=o.concat(p[3]).concat(p[6]);if(p[7])t.push(p[7]);if(p[8]&&p[8].q)t.push(p[8].q);if(p[8]&&p[8].items)p[8].items.forEach(function(it){t.push(it.rubric||"");});if(p[9]&&p[9].vulg)t.push(p[9].vulg);if(p[9]&&p[9].v)p[9].v.forEach(function(x){(x[0]==="t"?t:v).push(x[1]);});l.push(p[1]);});
+ var ft=fold(t.join(" | ")),fa=fold(a.join(" | ")),fo=fold(o.join(" | ")),fl=fold(l.join(" | ")),fv=fold(v.join(" | "));
+ return {title:fold(g[0]),t:" "+ft+" ",a:" "+fa+" ",o:" "+fo+" ",l:" "+fl+" ",all:" "+[ft,fa,fo,fl,fv].join(" | ")+" "};});
 var GK={};D.forEach(function(g,i){g[1].forEach(function(p){GK[p[1]]=i;});});
 
 var CIVIL={"Inst.":1,"Dig.":1,"Cod.":1,"Nov.":1,"Edicta":1,"App.":1};
@@ -27,7 +47,7 @@ function indexTok(hay,id){var seen={},w=hay.split(" "),i,t;for(i=0;i<w.length;i+
 IH.forEach(indexTok);
 function tokList(t){var acc=[],seen={},k,list,j,id;for(k in TOK){if(k.indexOf(t)===0){list=TOK[k];for(j=0;j<list.length;j++){id=list[j];if(!seen[id]){seen[id]=1;acc.push(id);}}}}return acc;}
 function rarest(toks){var best=null,bn=1e9,i,t,p;for(i=0;i<toks.length;i++){t=toks[i];if(t.length<3&&!/^\d+$/.test(t))continue;p=tokList(t);if(!p.length)return [];if(p.length<bn){bn=p.length;best=p;}}return best;}
-function findInc(raw,f){var q=fold(raw);if(q.length<2||/^coll(atio)? /.test(q))return [];var toks=q.split(" "),cand=rarest(toks),out=[],i,id,ih,r,ls,rec,all,k;
+function findInc(raw,f){var q=fold(raw),L=parseLoc(raw);if(L)return findIncLoc(L,f);if(q.length<2||/^coll(atio)? /.test(q))return [];var toks=q.split(" "),cand=rarest(toks),out=[],i,id,ih,r,ls,rec,all,k;
   var scan=cand||null;
   var N=scan?scan.length:IREC.length;
   for(i=0;i<N;i++){id=scan?scan[i]:i;ih=IH[id];r=-1;
@@ -41,6 +61,37 @@ function findInc(raw,f){var q=fold(raw);if(q.length<2||/^coll(atio)? /.test(q))r
     out.push([r,id,ls]);}
   out.sort(function(a,b){return a[0]-b[0]||(IH[a[1]]<IH[b[1]]?-1:IH[a[1]]>IH[b[1]]?1:0);});
   return out;}
+/* Locus search. A query that is exactly a locus is matched on its numbers, not as text:
+   collatio ("coll. 9 tit. 1", "coll. ix tit. 1", "Auth. coll. 4.1", "coll. 4,1", "coll. 9") and the civil collections
+   ("Nov. 22", "Nov. 22 c. 3", "Nov. 22.2 pr.", "Dig. 48.4", "Cod. 1.2", "Inst. 1.1", "Edicta 2", "App. 1"). */
+function romNum(w){var V={i:1,v:5,x:10},n=0,i;for(i=0;i<w.length;i++){var a=V[w[i]],b=V[w[i+1]]||0;n+=a<b?-a:a;}return n;}
+function collNum(w){return /^\d+$/.test(w)?+w:romNum(w);}
+var LOCW={principium:"pr",praefatio:"praef",epilogus:"epil"};
+var LOCLAB=/\b(?:c|cap|caput|capitulum|tit|titulus|lex|l|par|para)\.? ?(?=\d)/g;
+function locCode(w){return w==="edicta"?w:w.slice(0,3);}
+function locToks(rest){return (rest.match(/\d+|[a-z]+/g)||[]).map(function(w){return LOCW[w]||w;});}
+function parseLoc(raw){var s=String(raw).toLowerCase().replace(/\s+/g," ").replace(/^ | $/g,""),m;
+ m=s.match(/^(?:auth(?:entica|enticae)?\.? ?)?coll(?:atio|\.)? ?(\d+|[ivx]+)(?: ?[.,]? ?(?:tit(?:ulus|\.)? ?)?(\d+|[ivx]+))?\.?$/);
+ if(m)return {kind:"coll",c:collNum(m[1]),t:m[2]?collNum(m[2]):0};
+ m=s.match(/^(inst(?:itutiones)?|dig(?:esta)?|cod(?:ex)?|nov(?:ell(?:a|ae))?|edicta|app(?:endix)?)\.? ?(\d.*)$/);
+ if(m){var toks=locToks(m[2].replace(LOCLAB," "));if(toks.every(function(w){return /^\d+$/.test(w)||/^(?:pr|praef|epil|[a-g])$/.test(w);}))return {kind:"civ",code:locCode(m[1]),toks:toks};}
+ return null;}
+function locKey(l){var m=String(l).toLowerCase().match(/^([a-z]+)\.? ?(.*)$/);return m?{code:locCode(m[1]),toks:locToks(m[2])}:null;}
+function toksPrefix(a,b){if(a.length>b.length)return false;for(var i=0;i<a.length;i++)if(a[i]!==b[i])return false;return true;}
+function locFits(L,k){return !!k&&k.code===L.code&&(toksPrefix(L.toks,k.toks)||toksPrefix(k.toks,L.toks));}
+/* Sort key and match test of a title group for a locus query; null = no match. */
+function groupLocus(g,L){var best=null,k;
+ g[1].forEach(function(p){var key=null,i;
+  if(L.kind==="coll"){var A=p[8];if(A&&A.items)A.items.forEach(function(it){var c=it.coll.split(".");if(+c[0]===L.c&&(!L.t||+c[1]===L.t)){if(!key||+c[1]<key[1])key=[+c[0],+c[1]];}});}
+  else{k=locKey(p[1]);if(locFits(L,k))key=k.toks.map(Number);
+   if(!key&&p[9]&&p[9].v)p[9].v.forEach(function(x){if(x[0]==="s"&&locFits(L,locKey(x[1])))key=locKey(x[1]).toks.map(Number);});}
+  if(key&&(!best||cmpKey(key,best)<0))best=key;});
+ return best;}
+function cmpKey(a,b){for(var i=0;i<Math.max(a.length,b.length);i++){var x=a[i]===undefined?-1:a[i],y=b[i]===undefined?-1:b[i];if(x!==y)return (x<y||isNaN(y)&&!isNaN(x))?-1:1;}return 0;}
+function findIncLoc(L,f){var out=[],i,rec,ls;if(L.kind!=="civ")return out;
+ for(i=0;i<IREC.length;i++){rec=IREC[i];if(rec.k!=="v"||!locFits(L,locKey(rec.loc[0])))continue;
+  ls=rec.loc.filter(function(l){return incFilter(incCode(l),f);});if(!ls.length)continue;out.push([0,i,ls]);}
+ return out;}
 function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
 function inFilter(c,f){if(!f)return true;if(f==="canon")return !!CANON[c];if(f==="civil")return !CANON[c];return c===f;}
 function score(h,q,toks){var s=0;if(h.title.indexOf(q)>=0)s+=4;if(h.a.indexOf(q)>=0)s+=3;if(h.l.indexOf(q)>=0)s+=2;
@@ -58,6 +109,7 @@ function placeHTML(p){var s='';var ab=p[2].filter(Boolean).map(esc).join("; "),v
     if(A.flag==="not-in-auth")s+=' <span class="auth">not in the Authenticum</span>';
     if(A.note)s+=' <span class="var">'+esc(A.note)+'</span>';}
    if(p[9]&&p[9].vulg)s+=' <span class="var">vulg. <i>'+esc(p[9].vulg)+'</i> ('+esc(p[9].cite)+')</span>';
+   if(p[9]&&p[9].v)p[9].v.forEach(function(x){s+=' <span class="var vg" title="'+esc((x[3]?x[3]+'. ':'')+x[2])+'">vulg. '+(x[0]==="t"?'<i>'+esc(x[1])+'</i>':x[0]==="s"?'no. '+esc(x[1]):esc(x[1]))+'</span>';});
    if(p[4])s+=' <a class="l" href="'+esc(p[4])+'" target="_blank" rel="noopener">Grenoble ↗</a>';
    s+='</div>'; return s;}
 function grpHTML(gi,f){var g=D[gi],s='<div class="g"><h3>'+esc(g[0])+'</h3>';
@@ -85,13 +137,14 @@ var grpOnly=-1, titShown=80, incShown=80;
 function render(){var raw=document.getElementById("q").value,f=document.getElementById("coll").value,q=fold(raw),res=document.getElementById("res"),info=document.getElementById("info");
  if(grpOnly>=0){res.innerHTML='<p><a href="#" id="back">\u2190 back to results</a></p>'+grpHTML(grpOnly,"");info.textContent="title group";return;}
  if(!q&&!showAll){res.innerHTML="";info.textContent="";return;}
- var toks=q?q.split(" "):[],hits=[],collQ=/^coll(atio)? /.test(q);
- for(var i=0;i<D.length;i++){var h=H[i];var ok=true;
-  if(q){if(collQ){ok=h.all.indexOf(q)>=0;}else if(h.all.indexOf(q)<0){toks.forEach(function(k){if(h.all.indexOf(k)<0)ok=false;});}}
+ var toks=q?q.split(" "):[],hits=[],collQ=/^coll(atio)? /.test(q),L=q?parseLoc(raw):null,lk;
+ for(var i=0;i<D.length;i++){var h=H[i];var ok=true;lk=null;
+  if(L){lk=groupLocus(D[i],L);ok=!!lk;}
+  else if(q){if(collQ){ok=h.all.indexOf(q)>=0;}else if(h.all.indexOf(q)<0){toks.forEach(function(k){if(h.all.indexOf(k)<0)ok=false;});}}
   if(!ok)continue;
   var pl=D[i][1].filter(function(p){return inFilter(p[0],f);});if(!pl.length)continue;
-  hits.push([q?score(h,q,toks):0,i,pl]);}
- hits.sort(function(a,b){return b[0]-a[0]||(H[a[1]].title<H[b[1]].title?-1:1);});
+  hits.push([L?0:q?score(h,q,toks):0,i,pl,lk]);}
+ hits.sort(function(a,b){return L?(cmpKey(a[3],b[3])||(H[a[1]].title<H[b[1]].title?-1:1)):b[0]-a[0]||(H[a[1]].title<H[b[1]].title?-1:1);});
  var tLim=showAll?5000:titShown,out=[],n=0;
  hits.slice(0,tLim).forEach(function(x){var g=D[x[1]],s='<div class="g"><h3>'+esc(g[0])+'</h3>';
   x[2].forEach(function(p){n++;s+=placeHTML(p);});
@@ -104,6 +157,8 @@ function render(){var raw=document.getElementById("q").value,f=document.getEleme
  if(!showAll&&hits.length>tLim)html+='<p><button type="button" id="moreTit">Show more titles ('+(hits.length-tLim)+' remaining)</button></p>';
  if(q&&!showAll){html+='<h2 class="sec">Incipits ('+ih.length+')</h2>'+(io.join("")||'<p class="var">No incipit found.</p>');
   if(ih.length>incShown)html+='<p><button type="button" id="moreInc">Show more incipits ('+(ih.length-incShown)+' remaining)</button></p>';}
+ var ah=showAll?(f==="Auth."?AU.map(function(r,i){return i;}):[]):findAuth(raw,f);
+ if(ah.length)html+='<h2 class="sec">Authenticae ('+ah.length+')</h2>'+ah.map(auHTML).join("");
  res.innerHTML=html;
  info.textContent=hits.length+" title"+(hits.length==1?"":"s")+(hits.length>tLim?" (first "+tLim+" shown)":"")+(showAll?"":"; "+ih.length+" incipit"+(ih.length==1?"":"s")+(ih.length>incShown?" (first "+incShown+" shown)":""));}
 var showAll=false;

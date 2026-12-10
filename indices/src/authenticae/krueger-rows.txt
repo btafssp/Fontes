@@ -1,0 +1,224 @@
+# pdf_page|col|locus_printed|incipit|nov_refs|fn|flag|note
+1|L|1,2,12|Cassa et irrita esse nuntiari|c. Frider. II § 1||fred2_para1_abridged|Abridged text of Frederick II § 1 printed inline after the incipit, in square bracket "[c. Frider. II § 1". Krueger's preface says the full constitution is printed after the table.
+1|L|1,2,13|Ingressi monasteria|Nov. 5 c. 5|||
+1|L||Si qua mulier|Nov. 123 c. 38|||
+1|L|1,2,14|Hoc ius porrectum|Nov. 7 c. 1; Nov. 120 c. 6 § 3|||
+1|L||Sicut alienatio|Nov. 7 c. 12|||
+1|L||Multo magis|Nov. 7 c. 11; Nov. 120 c. 7|||
+1|L||Quibuscumque modis|Nov. 120 c. 5|||
+1|L||Qui res iam dictas|Nov. 7 c. 5; Nov. 120 c. 11|||
+1|L||Si quas ruinas|Nov. 120 c. 1 § 2|||
+1|L||Perpetua quoque|Nov. 7 c. 3; Nov. 120 c. 6|||
+1|L||Sed et permutare|Nov. 7 c. 2|||
+1|L||Item sibi invicem|Nov. 54 c. 2|||
+1|L||Item praedium|Nov. 120 c. 7|||
+1|L||Qui rem eiusmodi|Nov. 120 c. 8; Nov. 7 c. 3|||
+1|L||Haec usus praestatio|Nov. 120 c. 2|||
+1|L|1,2,21|Praeterea si habeat|Nov. 120 c. 10|||
+1|L|1,2,23|Quas actiones alias decennalis|Nov. 131 c. 6||integral|Authentica printed in full in the table ("Quas actiones alias decennalis alias vicennalis alias tricennalis praescriptio secludit ... gaudente"). Footnote (1) marker after "gaudente": "comma sola ... gaudente additum ex Nov. 9 male intellecta om. libri veteres". The locus numeral is smudged in the image; 1,2,23 is confirmed by Krueger's preface ("ad Cod. 1, 2, 23").
+1|L|1,3,2|Item nulla communitas|c. Friderici II § 2||fred2_ref|Printed "c. Friderici II § 2" (here spelled out, elsewhere "c. Frider. II").
+1|L||Sed neque curialem|Nov. 123 c. 15|||
+1|L|1,3,7|Sed iudex mittat|Nov. 123 c. 7|||
+1|L|1,3,8|Presbyteri diaconi|Nov. 123 c. 20|||
+1|L|1,3,9|Presbyterum minorem|Nov. 123 c. 13|||
+1|L||Diaconissam|Nov. 123 c. 13|||
+1|L|1,3,10|Sed novo iure|Nov. 123 c. 31|||
+1|L|1,3,13|Item quacumque|c. Frider. II § 3||fred2_ref|
+1|L|1,3,14|Si quis episcopus|Nov. 123 c. 11|||
+1|L|1,3,17|Interdicimus|Nov. 123 c. 10|||
+1|L|1,3,19|Multo magis|Nov. 22 c. 42|||
+1|L||Episcopo secum nullam|Nov. 6 c. 6|||
+1|R|1,3,20|Nunc autem|Nov. 5 c. 5|||
+1|R|1,3,22|Nullus episcopus|Nov. 123 c. 8|||
+1|R|1,3,25|Sed hodie nulla|Nov. 123 c. 28|||
+1|R||Generaliter autem|Nov. 112 c. 2|||
+1|R|1,3,28|Licet testator|Nov. 131 c. 11|||
+1|R|1,3,30|Quod pro hac causa|Nov. 123 c. 2|||
+1|R|1,3,32|Causa quae fit|Nov. 79 c. 1. 3|||
+1|R||Clericus quoque|Nov. 83 pr. c. 1|||
+1|R||Statuimus ut nullus|c. Frider. II § 4||fred2_ref|
+1|R|1,3,33|Licentiam habeat|Nov. 131 c. 13|||
+1|R||Sed dignitas|Nov. 81|||No chapter given.
+1|R||Presbyteros aut|Nov. 123 c. 19|||
+1|R|1,3,36|Adscripticios|Nov. 123 c. 17|||
+1|R||Si servus|Nov. 123 c. 17|||
+1|R|1,3,37|Episcopalis dignitas|Nov 123 c. 2|||Printed "Nov" without the full stop.
+1|R||Verum et si legitimo|Nov. 5 c. 4|||
+1|R|1,3,48|Si captivi|Nov. 115 c. 3|||
+1|R|1,3,51|Presbyteros diacones|Nov. 123 c. 5|||"diacones" as printed (cf. "diaconi" at 1,3,8).
+1|R|1,4,8|Si quis litigantium|Nov. 123 c. 21|||
+1|R|1,4,19|Praesides gentium|Nov. 15 c. 1|||
+1|R||Statuimus hoc edicto|c. Frider. II § 6||fred2_ref|
+1|R|1,4,28|Liberi furiosi|Nov. 115 c. 3|||
+1|R|1,5,1|Item privilegium dotis|Nov. 109 c. 1|||
+1|R|1,5,4|Si vero dominus|c. Frider. II § 7||fred2_ref|
+1|R||Credentes praeterea|c. Frider. II § 8||fred2_ref|
+1|R|1,5,19|Idem est de Nestorianis|Nov. 115 c. 3 § 14|||
+1|R||Gazaros|c. Frider. II § 5||fred2_ref|Printed after § 8 (order of the table, not of the constitution).
+1|R|1,19,5|Quae supplicatio|Nov. 119 c. 5|||
+1|R|1,48,1|Sed hodie|Nov. 134 c. 9|||
+1|R|1,49,1|Si vero antequam|Nov. 8 c. 9|||
+1|R|2,1,7|Si quis in aliquo|Nov. 119 c. 3|||
+1|R|2,12,25|Quod ius stabit|Nov. 71 c. 1|||
+1|R|2,26,1|Sacramenta puberum sponte facta|c. Frider. I|2|fred1_full|Constitution of Frederick I printed in full inline ("super contractibus rerum suarum non retractandis inviolabiliter custodiantur: per vim autem vel metum iustum sacramenta etiam a maioribus extorta ... nullius esse momenti iubemus"). Footnote (2): "cf. Monumenta Germaniae historica. Leges 2 p. 112".
+1|R|2,38,1|Si omnes creditores|Nov. 119 c. 6|||
+1|R|2,52,5|Si minor de dote|Nov. 100 c. 2|||
+1|R|2,55,4|Decet nullum arbitrum|Nov. 82 c. 11|3||Footnote marker (3) after "Decet": "decernit ius novum edd." (as printed at foot of p. 1).
+1|R|2,58,1|Hodie hoc sacramentum|Nov. 49 c. 3|||
+1|R|2,58,2|In isto sacramento|Nov. 49 c. 3|||
+1|R||Principales personae|Nov. 124 c. 1|||
+1|R|3,1,5|Ad haec si|Nov. 60 c. 2|||
+2|L|3,1,9|Iubemus ut si|Nov. 115 c. 2|||
+2|L|3,1,14|Hodie iuratur|Nov. 8 c. 3|||
+2|L|3,1,15|Hodie post iusiurandum|Nov. 82 c. 10|||
+2|L||Sed hodie si iudex|Nov. 82 c. 10|||
+2|L|3,1,16|Si contigerit|Nov. 86 c. 2|||
+2|L|3,9,1|Offeratur|Nov. 53 c. 3|||
+2|L||Libellum vero|Nov. 96 c. 1|||
+2|L|3,11,2|Quod fieri|Nov. 53 c. 1|||
+2|L|3,15,2|Qua in provincia|Nov. 69 c. 1|||
+2|L|3,28,6|Novissima lege|Nov. 18 c. 1|||
+2|L||Unde et si parens|Nov. 92 c. 1|||
+2|L|3,28,19|Sed si post XXV annos|Nov. 115 c. 3|||
+2|L|3,36,26|Si modo subiciatur|Nov. 18 c. 7|||
+2|L|4,10,12|Immo a debito|Nov. 134 c. 7|||
+2|L|4,10,14|Sed hodie prius|Nov. 4 c. 2|||
+2|L|4,12,4|Et omnino|Nov. 52 c. 1|||
+2|L|4,13,5|Habita super hoc diligenti epis-|c. Frider. I|1|fred1_full|Constitution of Frederick I ("Habita") printed in full inline; the incipit breaks at the line end ("epis-" / "coporum abbatum ducum comitum ..."). Text in paragraphs 1-7 (margin numerals 2-7 printed; footnote markers 1-11); ends "Datum apud Roncalias anno domini MCLVIII mense Novembri". Footnote (1): "cf. Monumenta l. c. p. 114".
+2|L|4,18,1|Si quando quis|Nov. 115 c. 6|||
+2|L|4,19,6|Quod obtinet|Nov. 48 c. 1|||
+2|L|4,19,19|Qui semel aut bis|Nov. 90 c. 4|||
+2|L|4,20,11|Si testis dicatur|Nov. 90 c. 6|||
+2|L|4,20,18|Rogati ut in testamentis|Nov. 90 c. 2|||
+2|L|4,20,19|Si quis ab aliquo|Nov. 90 c. 9|||
+2|L|4,21,18|Apud eloquentissimum|Nov. 90 c. 5|||
+2|L|4,21,20|Ad haec et ex his|Nov. 49 c. 2|||
+2|L||At si contractus|Nov. 73 c. 8|||
+2|L|4,29,21|Sive a me sive|Nov. 61 c. 1|||
+2|L|4,29,22|Si qua mulier crediti instrumento|Nov. 134 c. 8||integral|Authentica printed in full; the text runs on into the top of the right column ("consentiat proprio viro aut scribat et propriam substantiam ... expensae sint").
+2|R|4,30,4|Contra qui propriam|Nov. 18 c. 8|||
+2|R|4,30,14|Hanc autem querelam|Nov. 100 c. 1|||
+2|R|4,32,16|Ad haec qui fructus|Nov. 34 c. 1|||
+2|R|4,34,11|Sed iam cautum est|Nov. 88|||No chapter given.
+2|R|4,47,2|Sed periculum|Nov. 17 c. 8|||
+2|R|5,3,18|Pater donationem|Nov. 22|12||No chapter given. Footnote (12): "in edd. continuatur Authenticae Eo decursum est (ad 5, 3, 20)".
+2|R|5,3,19|Sed iam necesse est|Nov. 97 c. 2|||
+2|R|5,3,20|Permissa est|Nov. 61 c. 1|||
+2|R||Dos data|Nov. 91 c. 2|||
+2|R||Eo decursum est|Nov. 119 c. 1; Nov. 127 c. 2|||
+2|R||Nunc deminutio inhibetur|Nov. 97 c. 2|||
+2|R|5,4,15|Sed novo iure|Nov. 78 c. 3|||
+2|R|5,4,23|Quod eis permittitur|Nov. 51|||No chapter given.
+2|R||Maximis decorati|Nov. 117 c. 4|||
+2|R|5,5,6|Incestas nuptias|Nov. 12 c. 1|||
+2|R||Ex complexu nefario|Nov. 89 c. 15|||
+2|R|5,9,1|Eisdem poenis|Nov. 22 c. 40; Nov. 30 c. 2|||
+2|R|5,9,3|In propter nuptias donatione|Nov. 22. c. 23|||Printed "Nov. 22. c. 23" (full stop after 22).
+2|R||Lucrum hoc|Nov. 22 c. 25|||
+2|R||Ex testamento|Nov. 2 c. 3; Nov. 22 c. 46|||
+2|R|5,9,5|Hae res lucro|Nov. 22 c. 23. 26. 20|||Chapters printed in this order: 23, 26, 20.
+2|R||Uxore mortua|Nov. 98 c. 1|||
+2|R||Si tamen mater|Nov. 127 c. 3|||
+2|R|5,9,6|Sed si aurum|Nov. 2 c. 4; Nov. 22 c. 45|||
+2|R|5,9,8|Nunc autem|Nov. 22 c. 10|||
+2|R|5,9,9|Ad eos solos|Nov. 22 c. 27|||
+2|R|5,10,1|Hoc locum habeat|Nov. 22 c. 32|||
+2|R|5,12,29|Donationem quoque|Nov. 97 c. 6|||
+2|R|5,13,1,14|Sed quamvis dos|Nov. 97 c. 5|||Locus printed with four numerals (5,13,1,14).
+2|R|5,14,8|Aequalitas|Nov. 97 c. 1|||
+2|R||Sed quae nihil|Nov. 2 c. 5|||
+2|R|5,15,3|Quod locum habet|Nov. 100 c. 2|||
+2|R|5,16,24|Sed hodie nemo|Nov. 22 c. 8|||
+2|R|5,17,5|E contra si|Nov. 22 c. 19|||
+2|R|5,17,7|Hodie quantiscumque|Nov. 117 c. 11|||
+2|R|5,17,8|Sed novo iure|Nov. 117 c. 9|||
+2|R|5,17,9|Quod hodie non|Nov. 117 c. 10|||
+2|R|5,17,10|Sed hodie non|Nov. 22 c. 6|||
+2|R|5,24,1|Si pater causam|Nov. 117 c. 7|||
+2|R|5,27,1|Novo huiusmodi|Nov. 117 c. 4|||
+2|R|5,27,2|Nunc liberi soli|Nov. 89 c. 12|||
+2|R|5,27,8|Licet patri|Nov. 89 c. 12. 15|||
+2|R|5,27,11|Quod ius locum|Nov. 12 c. 4|||
+2|R||Constitutio nova|Nov. 18 c. 11|||
+2|R||Et hoc generaliter|Nov. 78 c. 3|13||Footnote marker (13) after "Et": "nova alia constitutio vulgo".
+2|R||Praeterea qui|Nov. 74 pr. c. 2|||
+2|R||Item sine legitimis|Nov. 74 c. 2|||
+2|R||Item si quis liberos|Nov. 117 c. 2|||
+2|R|5,30,1|Sicut hereditas|Nov. 118 c. 5|||
+2|R|5,34,8|Minoris debitor|Nov. 72 c. 2—5|||Chapter range printed with a long dash.
+2|R|5,35,2|Matri et aviae|Nov. 118 c. 5|||
+2|R||Sacramentum quidem|Nov. 94 c. 2|||
+2|R||Ad haec etsi|Nov. 94 c. 1|||
+2|R|5,37|Novissime cautum est|Nov. 72 c. 6—8|||Locus printed with title only (5,37), no lex numeral; chapter range printed with a long dash.
+2|R|5,70,7,5|Quod nunc generale|Nov. 72 c. 8|||Locus printed with four numerals (5,70,7,5).
+2|R|6,1,3|Sed novo iure|Nov. 134 c. 13|||
+2|R|6,2,18|Navigia|c. Frider. II § 9||fred2_ref|
+2|R|6,8,2|Sed hodie quia|Nov. 78 c. 1. 2|||
+2|R|6,18,1|Praeterea si|Nov. 53 c. 6; Nov. 117 c. 5|||
+2|R|6,20,1|Ex testamento|Nov. 18 c. 6|||
+2|R|6,20,5|Quod locum habet|Nov. 97 c. 6|||
+2|R|6,20,19|Quae tertiae portionis|Nov. 18 c. 4|||
+3|L|6,23,21,3|Quod sine subscriptione|Nov. 107 c. 1|||Locus printed with four numerals (6,23,21,3).
+3|L||Hoc inter liberos|Nov. 107 c. 2|||
+3|L|6,23,29|Et non observato eo|Nov. 119 c. 9|||
+3|L|6,28,4|Non licet parenti|Nov. 115 c. 3|||
+3|L|6,28,4|Ex causa exheredationis|Nov. 115 c. 4 § 9|||Locus printed again (not a continuation). In the second printing the comma is displaced to before the final numeral ("6, 28 ,4"); zoom confirms it is a displaced comma, not a different numeral.
+3|L|6,40,2|Cui relictum quid|Nov. 22 c. 43. 44|||
+3|L|6,42,31|Amplius hoc qui|Nov. 1 c. 1|||
+3|L|6,43,3|Res quae subiacent|Nov. 39 c. 1|||
+3|L|6,49,5|Nisi rogati restituere|Nov. 123 c. 7. 8|||
+3|L||Contra cum rogatus|Nov. 108 c. 1|||
+3|L|6,50,7|Sed cum testator|Nov. 1 c. 2. 3|||
+3|L||Sed in ea re|Nov. 119 c. 11|||
+3|L||Similiter Falcidia|Nov. 131 c. 12|||
+3|L|6,55,12|In successione mortui|Nov. 118 c. 1|||
+3|L|6,56,7|Et cum solis sororibus|Nov. 22 c. 47|||
+3|L||In testamento quoque|Nov. 115 c. 4|||
+3|L||Defuncto sine liberis|Nov. 118 c. 2|||
+3|L|6,58,3|Cessante successione|Nov. 118 c. 2. 3; Nov. 127 c. 1|1||Footnote (1): "edd. extremam huius Authenticae partem inde a verbis post fratres ex utroque (= Nov. 118 c. 3) separatim exhibent".
+3|L||Post fratres fratrumque|Nov. 118 c. 3|||
+3|L|6,59,10|Omnes peregrini|c. Frider. II § 10||fred2_ref|
+3|L|6,59,11|Itaque mortuo patre|Nov. 84 c. 1|||
+3|L|6,60,1|Nisi tempus tricennale|Nov. 22 c. 24|||
+3|L|6,61,6|Excipitur quod|Nov. 117 c. 1|||
+3|L||Item hereditas|Nov. 118 c. 2|||
+3|L||Idem est et in his|Nov. 134 c. 11|||
+3|L|7,6,1|Ad haec qui suam|Nov. 22 c. 10. 17|||
+3|L|7,11,4|Sed ex quo|Nov. 119 c. 2|||
+3|L|7,33,1|Malae fidei possessore|Nov. 119 c. 7|||
+3|L|7,33,12,1|Quod si quisbusdam|Nov. 119 c. 8|||"quisbusdam" as printed. Locus printed with four numerals (7,33,12,1).
+3|L|7,43,8|Qui semel actionem|Nov. 112 c. 3|||
+3|L|7,44,3|Brevissimas lites|Nov. 17 c. 3; Nov. 83 pr.|||Printed numeral after "Nov. 17 c." is a blotted 3/8 glyph. The text layer reads 8; the glyph matches the printed 3s (not the 8s), and Nov. 17 c. 3 is the chapter on hearing short lawsuits (Brevissimas lites), whereas c. 8 concerns public tax executors. Read as c. 3.
+3|L|7,45,14|Et consequenter|Nov. 96 c. 2|||
+3|R|7,49,1|Novo iure qui dicit|Nov. 124 c. 2|||
+3|R|7,61,1|Novo iure causa|Nov. 125 c. 1|||
+3|R|7,62,6,5|Hodie cuilibet|Nov. 23 c. 1|||Locus printed with four numerals (7,62,6,5).
+3|R|7,63,2|Ei qui appellat|Nov. 49 pr. c. 1|||
+3|R||Si tamen in medio|Nov. 93 c. 1|||
+3|R||Sed lis quae|Nov. 23 c. 2|||
+3|R||Item si appellatione|Nov. 119 c. 4|||
+3|R|7,72,9|Et qui iurat|Nov. 53 c. 4|||
+3|R|8,13,14|Hoc si debitor|Nov. 4 c. 2|||
+3|R|8,13,27|Quod obtinet si|Nov. 53 c. 5; Nov. 97 c. 4|||
+3|R|8,16,8|Agricultores|c. Frider. II § 11||fred2_ref|
+3|R|8,17,7|Item possessor|Nov. 18 c. 10|||
+3|R|8,17,11|Si quis vult|Nov. 73 c. 1. 2|||
+3|R|8,17,12|Quo iure utitur|Nov. 97 c. 3. 4|||
+3|R||Si quid ex rebus|Nov. 91 c. 1|||
+3|R|8,36,1|Litigiosa res est|Nov. 112 c. 1|||
+3|R|8,36,3|Nunc si heres|Nov. 112 c. 1|||
+3|R|8,36,4|Talis alienatio|Nov. 112 c. 1|||
+3|R|8,39,2|Haec ita si pactum|Nov. 99 c. 1|||
+3|R|8,40,3|Praesente tamen|Nov. 4 c. 1. 2|||
+3|R|8,42,16|Nisi debitor|Nov. 4 c. 3|||
+3|R|8,51,3|Antiqua lex erat|Nov. 54 pr. c. 1|||
+3|R|8,53,34|Item et a privatis|Nov. 52 c. 2|||
+3|R|8,55,7|Haec quoque revocantur|Nov. 22 c. 35|2||Footnote (2): "vulgo incipit Quod mater filio donat".
+3|R|9,4,3|Novo iure nullam|Nov. 134 c. 9|||
+3|R|9,9,11|Sed novo iure potest|Nov. 117 c. 8|||
+3|R|9,9,15|Si vero criminis|Nov. 134 c. 5|||
+3|R|9,9,29|Sed hodie adultera|Nov. 134 c. 10|||
+3|R||Si quis ei|Nov. 117 c. 15|||
+3|R|9,19,6|Item qui domum|Nov. 60 c. 1|||
+3|R||Sed nec ante|Nov. 115 c. 5|||
+3|R|9,49,10|Bona damnatorum|Nov. 134 c. 13|||

@@ -11,7 +11,8 @@ Python 3 standard library only. Paths are resolved from this file's location.
 Layout (see README.md):
     template/  page.html (skeleton), style.css, app.js (script, with @@D@@ etc. data slots)
     text/      about.html, sources.html, stats.html, corrigenda.html, contact.html (the five panels)
-    data/      JSON, one record per line: titles, incipits, inscriptions, link maps
+    data/      JSON, one record per line: titles, incipits, inscriptions, link maps, vulgate variants
+    vulgate/   Donahue and Kuttner source tables, build_vulgate.py (writes data/vulgate.json)
 """
 import argparse
 import hashlib
@@ -40,18 +41,35 @@ def dumps(obj):
     return json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
 
 
+def merge_vulgate(groups):
+    """Attach the vulgate variants (data/vulgate.json, built by vulgate/build_vulgate.py) to place[9]["v"]."""
+    vp = load("vulgate.json")["p"]
+    seen = set()
+    for g in groups:
+        for p in g[1]:
+            if p[1] in vp:
+                seen.add(p[1])
+                if len(p) < 10 or not p[9]:
+                    p[9:] = [{}]
+                p[9]["v"] = vp[p[1]]
+    if seen != set(vp):
+        raise SystemExit("vulgate.json has places not in the index: %s" % ", ".join(sorted(set(vp) - seen)))
+    return groups
+
+
 def slots():
     civ = []
     for part in CIVIL_PARTS:
         civ.extend(load("civil-incipits-%s.json" % part))
     return {
-        "D": load("canon-titles.json") + load("civil-titles.json"),
+        "D": merge_vulgate(load("canon-titles.json") + load("civil-titles.json")),
         "INC": load("canon-incipits.json"),
         "INS": load("civil-inscriptions.json"),
         "CIV": civ,
         "MG": load("mgh-links.json"),
         "IT": load("intratext-links.json"),
         "RX": load("reno-incipits.json"),
+        "AU": load("authenticae.json"),
     }
 
 
