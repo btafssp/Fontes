@@ -1,0 +1,80 @@
+# Readings checked on the page image and left out, with the reason (division, no variant, locus or reading not legible).
+# Sources: Nicolini 1970 (Indices paragraphorum; Digest paragraphs, Codex, Institutes) and Ochoa 1965 (Indices CIC, readings marked (v)).
+# kind: i = vulgate incipit at this locus; d = vulgate division inside the lex (crit: in principio / in medio / in fine; Ochoa in c.).
+# page: printed page (Nicolini pdf-11; Ochoa pdf-12). readings: independent OCR readings that agree.
+src	loc	kind	vul	crit	vulgloc	pdf	page	readings	status	note
+Nicolini	Dig. 2.15.8.2	i	Plane de testamentis	Plane de alimentis Piane de militum	D.,2,15,8 ]	327	316	1	left out	row merged with the next entry; locus wrong
+Nicolini	Dig. 39.1.20.8	i	Nonnulli putant tam	Nonnulli putant in factum		305	294	1	left out	printed (i.f.): a vulgate division
+Nicolini	Inst. 1.25.13	i	Cum sit incivile	Cum erat incivile	Inst.,1,25 | i	66	55	1	left out	printed (i.f.): a vulgate division
+Nicolini	Inst. 2.4.2	i	Nam hae res	Nam eae neque nalurali	Inst.,2,4 : E | É	282	271	1	left out	printed (i.p.): a vulgate division
+Nicolini	Inst. 2.7.2	i	Sciendum est tamen	Sciendum tamen est	Inst.,2,7 E ;	434	423	1	left out	printed (i.f.): a vulgate division, not an incipit variant
+Nicolini	Cod. 8.47.10.4	i	Haec autem omnis	Haec enim omnis	C.,8,48,10 i WW	150	139	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Dig. 13.6.5.8	i	Idemque ait si tibi	Denique ait si tibi) ' Idemque custoditur in iis	D.,13,6,5 ' D.,27,1,44	185	174	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Dig. 18.1.15.2	i	Si vem locatam	Si rem catam		574	563	1	left out	printed once, plain: the same as the critical text (no vulgate variant)
+Nicolini	Dig. 18.6.11	i	Ut libro sexto	Im libro septimo	D.,18,6,10	637	626	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Dig. 19.2.15.2	i	Si vis tempestatis Si vivariis inclusae	Si in vi-	D.,19,2,16	593	582	1	left out	printed once, plain: the same as the critical text (no vulgate variant)
+Nicolini	Dig. 27.1.13.12	i	Similiter autem et si eum	Idem est si iurisdictioni	D.,27,1,15 |	176	165	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Dig. 34.3.21.1	i	Inde Iulianus libro	Unde Iulianus libro	m D.,34,3,22	632	621	1	left out	printed once, plain: the same as the critical text (no vulgate variant)
+Nicolini	Dig. 4.4.13.1	i	Causa autem cognita	Causa enim cognita	D.,4,4,14	42	31	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Dig. 40.4.12.2	i	Sed et pupilius	Sed si pupillus	z NT	486	475	1	left out	printed once, plain: the same as the critical text (no vulgate variant)
+Nicolini	Dig. 45.1.83.5	i	Savel cram veligiosam	Sacram rem velreligiosam	t	428	417	1	left out	the printed vulgate reading has the same wording as the Grenoble incipit
+Nicolini	Dig. 9.2.5.2	i	d A	Et ideo quaerimus	À 1$ÓÀ NN	107	96	1	left out	printed once, plain: the same as the critical text (no vulgate variant)
+Nicolini	Inst. 1.10.5	i	Item nec materteram	Item materieram quia	Inst. 1,10	238	227	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Inst. 1.10.6	i	Quod ita scilicet accipi	Quod scilicet iia accipi	Inst.,r,10	404	393	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Inst. 1.12.1	i	Et quidem quemadmodum	Ei quidem servi	Inst.,1,12	114	103	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Inst. 1.12.6	i	Sed emancipatio antea	Sed ea emancipatio	Inst.,1,12	441	430	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Inst. 1.23.5	i	Item loco tutorum	Item iu locum	Inst.,1,23	236	225	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Inst. 2.1.1	i	Dum tamen a villis	Dum tamen villis	Ynst.,2,1	87	76	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Inst. 2.1.12	i	Plane qui alienum fundum	Plane qui in alienum fundum	Inst.,2,1	328	317	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Inst. 2.1.14	i	Examen quoque quod	Examen quod ex alveo	Inst.,2,1 1 |	130	119	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Inst. 2.1.15	i	Gervos quoque quidam	Cevvos quoque ita	Inst.,2,1	44	33	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Inst. 2.1.48	i	Nec longe videntur	Nec longe discedere	Inst.,2,1	289	278	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Inst. 2.12.1	i	Quod quidem ius	Quod quidem initio	Inst.,2,12	404	393	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Inst. 2.14.2	i	Quin etiam eius	Cum et De eius	Inst.,2,14	393	382	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Inst. 2.19.1	i	Ideoque sic appellatur	Ideo sic appellatus	Inst.,2,19 i à	186	175	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Inst. 2.20.13	i	Potest etiam quis	Potest autem — quis	Inst.,2,20	338	327	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Inst. 2.20.20	i	Iidem rescripserunt peculio	Idem vescripserunt peculio	Inst.,2,20	182	171	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Inst. 2.23.9	i	Sed si certa	Sed et si certa	Inst.,2,23	449	438	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Inst. 2.6.4	i	Quippe cum ea	Quippe ea ves	Inst.,2,6	394	383	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Inst. 3.11.7	i	Sed cwm oportet	Sed cum minime	Inst.,5,12	440	429	1	left out	printed once, plain: the same as the critical text (no vulgate variant)
+Nicolini	Inst. 4.15.6	i	Sed ex constitutionibus	Sed ex sacris constitutionibus	Inst.,4.15 ! :	464	453	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Nicolini	Inst. 4.3.14	i	Ex hoc tamen capite	Hoc tamen capite	Inst.,4,3	167	156	1	left out	printed with (i.p.)/(i.m.)/(i.f.) or “in c.”: a vulgate division, not an incipit variant
+Ochoa	Cod. 1.2.1	i	Ex praecepto			72	60	1	left out	printed at C. [prooemium 2.1] (vulgate C. 1.2.1): the Codex prooemium, not a Grenoble incipit locus
+Ochoa	Cod. 1.3.13	i	i venerabilis			171	159	1	left out	not found as a (v) entry on the page image
+Ochoa	Cod. 12.14.1	i	Eos qui			66	54	1	left out	not found as a (v) entry on the page image
+Ochoa	Cod. 12.52.2 pr.	i	Praefectiarios			118	106	1	left out	vulgate form not distinguishable from the critical one on the page image
+Ochoa	Cod. 4.20.4	i	Sola testatione			175	163	1	left out	not found as a (v) entry on the page image
+Ochoa	Cod. 6.6.6	i	Quisquis conductor			271	259	1	left out	Part III heading not confirmed (locus uncertain)
+Ochoa	Cod. 8.19.1 pr.	i	i vendidisset			171	159	1	left out	not found as a (v) entry on the page image
+Ochoa	Dig. 12.3.8	i	i tutor			170	158	1	left out	not found as a (v) entry on the page image
+Ochoa	Dig. 13.6.12 pr.	i	i mea causa			158	146	1	left out	incipit cut off at the column edge; first word not legible
+Ochoa	Dig. 14.6.12	i	i tamen			170	158	1	left out	not found as a (v) entry on the page image
+Ochoa	Dig. 19.2.5	i	i tibi pure			170	158	1	left out	not found as a (v) entry on the page image
+Ochoa	Dig. 2.14.32	i	Quod edictum			132	120	1	left out	not found as a (v) entry on the page image
+Ochoa	Dig. 2.15.3 pr.	i	Sed et si servus			242	230	1	left out	Part III heading not confirmed on the page image (locus uncertain)
+Ochoa	Dig. 2.8.4	i	Si quis hac lege			233	221	1	left out	Part III heading not confirmed on the page image (locus uncertain)
+Ochoa	Dig. 27.1.16	i	Caius			49	37	1	left out	not found as a (v) entry on the page image
+Ochoa	Dig. 3.5.19	i	Si autem apud			226	214	1	left out	Part III heading not confirmed on the page image (locus uncertain)
+Ochoa	Dig. 33.6.1	i	De omnibus quae			242	230	1	left out	Part III heading not confirmed on the page image (locus uncertain)
+Ochoa	Dig. 34.5.10 pr.	i	ita			156	144	1	left out	not found as a (v) entry on the page image
+Ochoa	Dig. 35.2.81 pr.	i	i usus fructus			171	159	1	left out	not found as a (v) entry on the page image
+Ochoa	Dig. 4.4.15	i	Marcellus notat			225	213	1	left out	printed (v) form has the same wording as Grenoble (Marcellus notat)
+Ochoa	Dig. 4.4.9 pr.	i	i liberta ex			152	140	1	left out	not found as a (v) entry on the page image
+Ochoa	Dig. 40.1.20 pr.	i	Causam XX annis			224	212	1	left out	Part III heading not confirmed on the page image (locus uncertain)
+Ochoa	Dig. 40.2.5	i	An manumittere			46	34	1	left out	not found as a (v) entry on the page image
+Ochoa	Dig. 44.7.5 pr.	i	Consiliariis			227	215	1	left out	not found as a (v) entry on the page image
+Ochoa	Dig. 45.1.19	i	ita			156	144	1	left out	not found as a (v) entry on the page image
+Ochoa	Dig. 50.5.3	i	Medicus cui			245	233	1	left out	Part III heading not confirmed on the page image (locus uncertain)
+Ochoa	Dig. 7.9.8	i	tibi			170	158	1	left out	not found as a (v) entry on the page image
+Ochoa	Dig. 8.6.13	i	Quod si ultra diem			233	221	1	left out	Part III heading not confirmed on the page image (locus uncertain)
+Ochoa	Dig. 8.6.19 pr.	i	Competit libertas			233	221	1	left out	Part III heading not confirmed on the page image (locus uncertain)
+Ochoa	Inst. 2.7.2	i	Sed et quasdam			140	128	1	left out	Ochoa prints “Sed et quasdam (v)—de donationibus, I. 2. 7, 2 in c.” (p. 128): a vulgate division in corpore, not an incipit variant
+Ochoa	Inst. 3.2.1	i	Ii etiam			83	71	1	left out	printed “Ii etiam (v)—de legitima adgnat. succ., I. 3. 2, 1 in c.”: a vulgate division in corpore
+Ochoa	Inst. 3.8.1	i	Nec tamen			103	91	1	left out	extraction error: Ochoa prints “Nec tantum—de adsignatione lib., I. 3. 8, 1.” without (v); its “Nec tamen (v)” is I. 2. 4, 1 in c.
+Ochoa	Inst. 4.11.4	i	i vero			173	161	1	left out	incipit cut off at the column edge; first word not legible
+Ochoa	Nov. 29.4	i	c Paphlagoniae, Atque haec			48	36	1	left out	not found as a (v) entry on the page image
+Ochoa	Nov. 40.1 pr.	i	pr Ista nos			91	79	1	left out	locus cut off on the page image
+Ochoa	Nov. 42.1 pr.	i	Nec utique			104	92	1	left out	locus cut off on the page image
+Ochoa	Nov. 99.1 pr.	i	Sin um			175	163	1	left out	not found as a (v) entry on the page image
+Nicolini	Inst. 4.18.10	i	Est inter publica	Est et inter publica		100	89	1	left out	orientation error of the first reading: Nicolini pp. 89-90 print the vulgate as “Est et inter publica” (roman) and the critical as “Est inter publica” (italics); the vulgate wording equals the Grenoble incipit
+Nicolini	Inst. 4.18.10	i	Est intev publica	Est et inter publica		101	90	1	left out	orientation error of the first reading: Nicolini pp. 89-90 print the vulgate as “Est et inter publica” (roman) and the critical as “Est inter publica” (italics); the vulgate wording equals the Grenoble incipit

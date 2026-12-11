@@ -4,6 +4,8 @@ var INC=@@INC@@;
 var GBASE="https://droitromain.univ-grenoble-alpes.fr/Corpus/";
 var INS=@@INS@@;
 var CIV=@@CIV@@;
+/* Vulgate incipits by Grenoble locus (Nicolini 1970, Ochoa 1965): [kind, text, cite, tip]; kind i = incipit (searchable), d = vulgate division inside the lex (note). */
+var VI=@@VI@@;
 var MGHBASE="https://geschichte.digitale-sammlungen.de/decretum-gratiani/kapitel/";var ITBASE="https://www.intratext.com/ixt/lat0833/";var MG=@@MG@@;var IT=@@IT@@;var RX=@@RX@@;function mghURL(l){return MG[l]?MGHBASE+MG[l]:"";}function itURL(l){return IT[l]?ITBASE+IT[l]:"";}
 /* Search spelling: case, accents, ae/oe/e (also æ, œ), i/j, u/v, and h (intervocalic ch counts as h: michi = mihi, nichil = nihil) are ignored. */
 function fold(s){s=String(s).toLowerCase().replace(/æ|ǽ/g,"ae").replace(/œ/g,"oe");s=s.normalize("NFD").replace(/[\u0300-\u036f]/g,"");s=s.replace(/ae|oe/g,"e").replace(/v/g,"u").replace(/j/g,"i").replace(/([aeiou])ch(?=[aeiou])/g,"$1h").replace(/h/g,"");return s.replace(/[^a-z0-9]+/g," ").replace(/^ +| +$/g,"");}
@@ -40,7 +42,7 @@ function incFilter(c,f){if(!f)return true;if(f==="canon")return !!CANON[c]||c===
 var IREC=[], IH=[];
 function addRec(kind,i,inc,ins,locs){var hay=" "+fold(inc)+(ins?" "+fold(ins):"")+" ";if(kind==="c"&&locs){for(var r=0;r<locs.length;r++){if(RX[locs[r]])hay+=" "+fold(RX[locs[r]])+" ";}}IREC.push({k:kind,i:i,inc:inc,ins:ins||"",loc:locs});IH.push(hay);}
 INC.forEach(function(e,i){addRec("c",i,e[0],"",e[4]);});
-CIV.forEach(function(e,j){addRec("v",j,e[0],e[1]?INS[e[1]]:"",[e[2]]);});
+CIV.forEach(function(e,j){addRec("v",j,e[0],e[1]?INS[e[1]]:"",[e[2]]);if(VI[e[2]])IH[IH.length-1]+=VI[e[2]].map(function(x){return fold(x[1]);}).join(" ")+" ";});
 /* Token index: words of length >=3 (and 2-digit numbers). */
 var TOK={};
 function indexTok(hay,id){var seen={},w=hay.split(" "),i,t;for(i=0;i<w.length;i++){t=w[i];if(!t)continue;if(t.length<3&&!/^\d+$/.test(t))continue;if(seen[t])continue;seen[t]=1;if(TOK[t])TOK[t].push(id);else TOK[t]=[id];}}
@@ -129,6 +131,7 @@ function incHTML(hit){var rec=IREC[hit[1]],s='<div class="inc">';
     s+='<i class="ab">'+esc(v[0])+'</i> ';
     hit[2].forEach(function(l,k){var gi=incGroup(l);if(k)s+=' · ';s+='<span class="loc">'+esc(l)+'</span>';
      if(gi>=0)s+=' <a href="#" class="gl" data-g="'+gi+'">'+esc(D[gi][0])+'</a>';});
+    if(VI[v[2]])VI[v[2]].forEach(function(x){s+=' <span class="var vg" title="'+esc(x[3])+'">'+(x[0]==="d"?'vulg. division: <i>'+esc(x[1])+'</i>':'vulg. <i>'+esc(x[1])+'</i>')+'</span>';});
     if(rec.ins)s+=' <span class="ins">'+esc(rec.ins)+'</span>';
     if(v[3])s+=' <a class="l" href="'+esc(GBASE+v[3])+'" target="_blank" rel="noopener">Grenoble ↗</a>';
   }

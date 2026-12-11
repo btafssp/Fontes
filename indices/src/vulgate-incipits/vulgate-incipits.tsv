@@ -1,0 +1,2018 @@
+# Vulgate incipits of the Corpus iuris civilis, by Grenoble locus (critical numbering).
+# Sources: Nicolini 1970 (Indices paragraphorum; Digest paragraphs, Codex, Institutes) and Ochoa 1965 (Indices CIC, readings marked (v)).
+# kind: i = vulgate incipit at this locus; d = vulgate division inside the lex (crit: in principio / in medio / in fine; Ochoa in c.).
+# page: printed page (Nicolini pdf-11; Ochoa pdf-12). readings: independent OCR readings that agree.
+# status: eye-checked = checked by eye on the page image (locus and reading corrected to what is printed); re-read = two OCR readings of the page image agree (Nicolini: italic/roman orientation read from the image); sample-checked = rests on the stage-1 sample check.
+# note: what the other book prints where the two disagree, or other remarks. Edit by hand only to correct a reading against the page image.
+src	loc	kind	vul	crit	vulgloc	pdf	page	readings	status	note
+Nicolini	Cod. 1.1.2.2	i	Qui vero non iisdem	Qwi vero isdem	C.,1,4,2	384	373	3	re-read	
+Nicolini	Cod. 1.1.5.1	i	Credentes enim in patrem	Credentes igitur in patrem	C.,1,4,7 |	52	41	1	eye-checked	
+Nicolini	Cod. 1.1.8.10	i	In praesenti ergo	Et in braesenti	C.,1,4,6	210	199	1	eye-checked	
+Nicolini	Cod. 1.1.8.24	i	Deitas te conservet	Divinitas te servet	C.,1,4,6 ' i	78	67	2	re-read	
+Nicolini	Cod. 1.1.8.25	i	Liquet igitur imperator	Liquet igitur gloriosissime	C.,1,4,6	266	255	4	re-read	
+Nicolini	Cod. 1.1.8.29	i	Soli etenim professionibus	Soli etenim vestris	C. 14.6	612	601	3	re-read	
+Nicolini	Cod. 1.1.8.31	i	Nos enim Cyrum	Nos enim in Romana	C. 14,6	306	295	3	re-read	
+Nicolini	Cod. 1.1.8.32	i	Ad non credentes	Non credentibus autem	C.,1,4,6	298	287	3	re-read	
+Nicolini	Cod. 1.1.8.8	i	Nos reddentes honorem	Reddentes honorem apostolicae	C.,1,4,6 |	306	295	3	re-read	
+Nicolini	Cod. 1.11.7.2	i	Conscii etiam criminis	Conscii etiam ac ministri	C.,1,14,7	49	38	1	sample-checked	
+Nicolini	Cod. 1.14.5.2	i	Secundum itaque praedictam	Secundum praedictam itaque	C.,1,17,5 i :	437	426	1	eye-checked	
+Nicolini	Cod. 1.17.1.7	i	Sed in hoc studium	Sed et hoc studioswn	C.,1,20,1	445	434	1	eye-checked	
+Nicolini	Cod. 1.17.2.24	i	Omnes itaque iudices	Iiaque omnes iudices	C.,1,20,2	313	302	2	re-read	
+Nicolini	Cod. 1.17.2.8a	i	Et post haec	E! pos?! hoc	C.,1,20,2 | E IB	112	101	3	re-read	
+Nicolini	Cod. 1.27.1.18	i	Hoc etiam in praesenti	Hoc eliam praesenti	C.,1,30,1	162	151	3	re-read	
+Nicolini	Cod. 1.27.2.18	i	Ad hoc iubemus	Ad haec iubemus	C.,1,30,2	16	5	2	re-read	
+Nicolini	Cod. 1.27.2.19	i	Et haec notitia	Et es! notilia	C.,1,30,2 : : CÓ	106	95	2	re-read	
+Nicolini	Cod. 1.27.2.2	i	Iubemus ut in traiecto	Iubemus etiam wt 4n traiectu	C.,1,30,2	253	242	1	eye-checked	
+Nicolini	Cod. 1.27.2.20	i	Ita vero duci	Viro clarissi9no duci	C.,1,30,2 / N	230	219	2	re-read	
+Nicolini	Cod. 1.3.30.4	i	Nec pretio sed precibus	Non Prelio sed precibus	C.,1,6,30	289	278	2	re-read	
+Nicolini	Cod. 1.3.41.1	i	Nam si sancti	Si enim sancti	C.,1,6,43	284	273	1	eye-checked	
+Nicolini	Cod. 1.3.48.3	i	Ubi autem indistincte	Ubi autem indiscrete	C.,1,6,38	630	619	1	sample-checked	
+Nicolini	Cod. 1.3.48.4	i	Licentia omnino danda	Licentia omnimodo danda	C.,1,6,38	265	254	3	re-read	
+Nicolini	Cod. 1.3.54.7	i	Huius autem perpetuae	Huius perpetuae nostrae	C.,1,6,44	169	158	2	re-read	
+Nicolini	Cod. 1.3.8.1	i	Ut salva tamen	Salva tamen sit	C.,1,6,8	429	418	3	re-read	
+Nicolini	Cod. 1.31.1.1	i	Praeterea in quo	Adiutor Praeterea in quo	C. 1,34,.I	341	330	1	eye-checked	
+Nicolini	Cod. 1.36.1.1	i	Lyciarchiae quidem ludi	4lylavchiae quidem ludi	C.,1,40,1	269	258	2	re-read	
+Nicolini	Cod. 1.4.10.1	i	Quod si hoc	Qui si hoc	C.,1,7,11	382	371	1	eye-checked	
+Nicolini	Cod. 1.4.3.3	i	Nullam accipiat vinculorum	Nullam accipiat requiem	C.,1,73 |	308	297	1	eye-checked	
+Nicolini	Cod. 1.46.4.2	i	Quibus cum principibus	Quibus cum principe	C,LA474	385	374	1	sample-checked	
+Nicolini	Cod. 1.5.21.2	i	Sed iis quidem	Sed et his quidem	C., 1,8,11	445	434	2	re-read	
+Nicolini	Cod. 1.5.5.3	i	Illis etiam omnibus	Is etiam in sua	C.,1,8,5	192	181	4	eye-checked	
+Nicolini	Cod. 1.5.8.1	i	Ideoque hi homines	Ideoque hi omnes	C.,1,8,8	187	176	3	re-read	
+Nicolini	Cod. 1.51.14.4	i	Eidem poenae quidem	Eadem poena subiciendo	C.,1,52,13	90	79	2	re-read	
+Nicolini	Cod. 1.9.14.1	i	Sed ut in hoc	Sed wi hoc	C.,LI2,I3	492	481	2	re-read	
+Nicolini	Cod. 10.10.5.1	i	Ut quum data	Ei cum data		102	91	2	re-read	
+Nicolini	Cod. 10.16.12.1	i	Nullus vero de caetero	Ut nullus vero	C.,10,16,1I	309	298	3	re-read	
+Nicolini	Cod. 10.16.12.2	i	Sed et ii	Sed Achivi qui	C.,10,16, 11	438	427	3	re-read	
+Nicolini	Cod. 10.19.2.2	i	Si quis inobdurata	Si in obdurata		530	519	3	re-read	
+Nicolini	Cod. 10.32.35.1	i	Eosque qui advocationis	Eos quoque qui	C.,10,31,35	97	86	3	re-read	
+Nicolini	Cod. 10.32.67.5	i	Ex quo autem	Ex aevo autem	C.,10,31,66 |	126	115	2	re-read	
+Nicolini	Cod. 10.34.2.1	i	Ita enim et id	Ita enim id	C.,10,33,2	229	218	1	eye-checked	
+Nicolini	Cod. 10.35.2.7	i	Quia Si post parentum	Quod si post parentum	C.,10,34,2 N ? 1 ]	412	401	2	re-read	
+Nicolini	Cod. 10.35.3.1	i	Adhuc sancimus si quis	Ad hoc sancimus	C.,10,34,3	17	6	1	sample-checked	
+Nicolini	Cod. 10.35.3.2	i	Sed et si quid	Sed sí qwid minus) !	C.,10,34.3 | |	457	446	1	eye-checked	
+Nicolini	Cod. 10.48.12.5	i	Eos etiam qui	Etiam eos qui	C.,10,47,13	96	85	4	re-read	
+Nicolini	Cod. 10.52.3.1	i	Ideoque si quinque	E? ideo si quinque	C.,10,51,3	188	177	1	eye-checked	
+Nicolini	Cod. 10.53.11.1	i	Quae omnia in filiis	Quae omnia filiis	C.,10,52,1I	358	347	3	re-read	
+Nicolini	Cod. 10.53.6.1	i	Mercedes etiam eis	Mercedes etiam eorum	C.,10,52,6	274	263	4	re-read	
+Nicolini	Cod. 10.72.14.1	i	Susceptorem itaque vestium	Susceplionem ilaque vestium	C.,10,70,14	619	608	3	re-read	
+Nicolini	Cod. 10.72.9.1	i	Et submodis quae	Et submolis quae	C.,10,70,9 :	120	109	2	re-read	
+Nicolini	Cod. 11.3.2.3	i	Ubi vero spatium	Ubi vero spatia	C.,11,2,2 j i	630	619	1	eye-checked	
+Nicolini	Cod. 11.43.10.1	i	Sed si quis clam	Sed et si quis	C.,11,42,10	460	449	2	re-read	
+Nicolini	Cod. 11.48.22.2	i	Sin autem est scriptura	Sin aulem el	C.,11,47,21	600	589	1	eye-checked	
+Nicolini	Cod. 11.59.11.1	i	Sin vero se	Sin vero impares	C.,11,58,1t	606	595	3	eye-checked	
+Nicolini	Cod. 11.70.5.1	i	Nam si privati iuris	Nam si privatis viris	C.,.11,69,5	284	273	4	re-read	
+Nicolini	Cod. 11.75.2.2	i	Proinde spectabilis synceritas	Proinde spectata sinceritas	C.,11,74,2 ;	351	340	2	re-read	
+Nicolini	Cod. 11.78.2.1	i	Sed nec a luco	Sed nec alytarcha	C.,11,77,2	470	459	3	re-read	
+Nicolini	Cod. 12.11.1.1	i	Alios qui honore	Sn absque honore		26	15	3	re-read	
+Nicolini	Cod. 12.16.3.2	i	Domos quoque eorum	Domus quoque eorum		85	74	1	eye-checked	
+Nicolini	Cod. 12.16.5.2	i	Ad hoc de tutelis	Ad haec de tutelis		16	5	2	re-read	
+Nicolini	Cod. 12.16.5.3	i	Insuper eorum liberos	Libevos insuper eorum		218	207	2	re-read	
+Nicolini	Cod. 12.19.10.1	i	Supradicti autem memoriales	Supra scripti autem		619	608	4	re-read	
+Nicolini	Cod. 12.19.12.3	i	Hoc si prolata	Haec si prolata		167	156	1	eye-checked	
+Nicolini	Cod. 12.19.14.2	i	Ad hoc illud observari	Ad haec illud observandum		16	5	2	re-read	
+Nicolini	Cod. 12.19.8.1	i	Quibus enim pietatis	Quibus enim arcana		385	374	1	sample-checked	
+Nicolini	Cod. 12.22.2.3	i	Ergo numum iam	Ergo nummum velamus	C.,12,23,2	98	87	3	re-read	
+Nicolini	Cod. 12.23.7.1	i	Quas dignitates per singula	Bvevis quas dignitates	C.,12,24,7	38	27	3	re-read	
+Nicolini	Cod. 12.23.7.11	i	Scrinii ad responsum	Scvinii auri ad	C.,12,24,7	436	425	1	sample-checked	
+Nicolini	Cod. 12.23.7.12	i	Scriniarii ad limitem	Scrinii a miliarensibus	C.,12,24,7	435	424	2	eye-checked	
+Nicolini	Cod. 12.23.7.13	i	Scrinii nostri per formam	Scvinii vestis berjectissinus	C.,12,24,7	436	425	1	eye-checked	
+Nicolini	Cod. 12.23.7.16	i	Scrinii ab argentariis	Scrinii ab argento	C.,12,24,7	436	425	2	re-read	
+Nicolini	Cod. 12.23.7.17	i	Ad pecunias per formam	Ad pecunias pevfectissimus	C.,12,24,7	17	6	1	sample-checked	
+Nicolini	Cod. 12.23.7.18	i	Argentarii comitatensis ducenarii	Argentavii comitatenses ducenariws	C.,12,24,7	34	23	1	eye-checked	
+Nicolini	Cod. 12.23.7.19	i	Barbaricarii centenarii numero	Barbaricarii centenarii numero	C.,12,24,7	37	26	1	eye-checked	
+Nicolini	Cod. 12.23.7.3	i	Scrinii numerorum praefectus	Scrinii numerorum tus	C.,12,24,7	436	425	1	eye-checked	
+Nicolini	Cod. 12.23.7.7	i	Perfectissimi ordinis numero	Scrinii aurae massae	C.,12,24,7	325	314	2	re-read	
+Nicolini	Cod. 12.23.7.8	i	Aurifices specierum perfectum	Aurifices specierum perfectissimus	C.,12,24,7	36	25	4	re-read	
+Nicolini	Cod. 12.23.7.9	i	Aurifices solidorum ducenarii	Auvifices solidorum ducenarius	C.,12,24,7	36	25	2	re-read	
+Nicolini	Cod. 12.3.2.3	i	Ad restaurationem itaque	Ad instaurationem itaque		18	7	2	re-read	
+Nicolini	Cod. 12.34.1.2	i	Si quis vero negotiatores	Si qui vero negotiatores	C.,12,35,1	554	543	2	re-read	
+Nicolini	Cod. 12.35.14.1	i	Quod si quis	Quod si qui	C.,12,36,14	413	402	2	re-read	
+Nicolini	Cod. 12.35.15.1	i	Nulum praeterea ex militibus	Nullam praeterea ex militibus	C.,12,36,15	308	297	3	re-read	
+Nicolini	Cod. 12.36.4.1	i	Etenim peregrinationis laborem	Etenim peregrinationis labor	C.,12,37,4	122	111	2	re-read	
+Nicolini	Cod. 12.37.16.2	d	Non danda pro tempore	in fine	C.,12,38,16	298	287	1	sample-checked	
+Nicolini	Cod. 12.40.9.3	i	Hoc iuris etiam	Hoc iwris in his	C.,12,41,9	165	154	4	eye-checked	
+Nicolini	Cod. 12.49.6.1	i	Quod si hoc moniti	Quod si haec moniti	C.,12,50,6	408	397	4	re-read	
+Nicolini	Cod. 12.5.4.1	i	Hoc quod non solum	Hoc De non solum		166	155	3	re-read	
+Nicolini	Cod. 12.5.4.2	i	Sed et testamenta	Sed teSstamenta quidem		462	451	4	re-read	
+Nicolini	Cod. 12.5.4.3	i	Et haec omnia	Haec omnia tunc	|	106	95	2	re-read	
+Nicolini	Cod. 12.5.4.5	i	Sed et sicut laesis	Sed sicut laesis		462	451	3	re-read	
+Nicolini	Cod. 12.50.2.1	i	Sed nec per aliam	Sed nec alia	C.,12,51,2	470	459	2	re-read	
+Nicolini	Cod. 12.50.22.1	i	Tractatorias videlicet animalium	Tractorias videlicet animalium	C.,12,51,22	625	614	1	eye-checked	
+Nicolini	Cod. 12.50.22.1	i	Tvactorias videlicet animalium	Tractatorias videlicet animalium	C.,12,51,22	625	614	1	eye-checked	
+Nicolini	Cod. 12.52.3.2	i	Scriniariis autem et exceptoribus	Scriniariis autem exceptovibus	C.,12,53.,3 i	435	424	3	re-read	
+Nicolini	Cod. 12.54.3	i	Et haec omnia	Haec ommia tunc	: 1	152	141	1	eye-checked	
+Nicolini	Cod. 12.59.3.1	i	Etenim officii tuae	Etenim officii celsitudinis	C.,12,60,3	122	111	4	re-read	
+Nicolini	Cod. 12.60.6.3	i	Eandem hanc poenam	Éandemque hanc poenam	C.,12,61,6	90	79	2	re-read	
+Nicolini	Cod. 12.63.1.1	i	Actum esse iubemus	Gerulum iubemus esse	C.,12,64,1	144	133	1	eye-checked	
+Nicolini	Cod. 12.8.2.3	i	Et inter administratores	Inter administratores illos		218	207	2	re-read	
+Nicolini	Cod. 2.3.29.1	i	Si enim ex ipso	Sienimipso		518	507	2	re-read	
+Nicolini	Cod. 2.4.33.2	i	Si tamen res	Si tamen ipsas		584	573	4	re-read	
+Nicolini	Cod. 2.55.5.1	i	Sinautem post sententiam	Sin autem minime	C.,2,56,5	602	591	3	re-read	
+Nicolini	Cod. 2.58.2.2a	i	Et licet verae	Et licet vera	C.,2,59,2 d [|	110	99	1	eye-checked	
+Nicolini	Cod. 2.7.23.2	i	Postquam tale deposuerunt	Et postquam tale	C.,2,8,4 1 :	112	101	4	re-read	
+Nicolini	Cod. 2.7.26.4	i	Sexcenti autem aurei	Sescenti autem aurei	C.,2,8,7	500	489	2	eye-checked	
+Nicolini	Cod. 3.1.14.5	i	Sin autem pluribus	Sin autem plurimis	C.,3,1,12	603	592	4	re-read	
+Nicolini	Cod. 3.12.9.2	i	Nec huius tamen	Nec íawen haec	C.,3,12,10 :	288	277	3	re-read	
+Nicolini	Cod. 3.13.7.2	i	Iis videlicet qui	His videlicet quicumque		159	148	2	re-read	
+Nicolini	Cod. 3.26.4.1	i	Cum iis vero	Cum his quibus		60	49	3	re-read	
+Nicolini	Cod. 3.28.35.1a	i	Sed haec ita admittimus	Sed hoc sta admittimus		465	454	3	re-read	
+Nicolini	Cod. 3.28.37.2	i	Sed hoc obtinere	Sed haec obtinere		465	454	4	eye-checked	
+Nicolini	Cod. 3.32.11.1	i	Sane quibona	Sane eum qui		431	420	2	re-read	
+Nicolini	Cod. 3.33.14.1	i	Et quidem inutile	Et cum quidam inutile		102	91	4	re-read	
+Nicolini	Cod. 3.43.1.4	i	Deinde ordinent quinque	Deinde vero ordinent	C.,3.43.15 :	78	67	3	re-read	
+Nicolini	Cod. 4.1.12.4b	i	Licentia danda etiam	Licentia concedenda etiam	'	265	254	2	re-read	
+Nicolini	Cod. 4.13.1.1	i	Quapropter pater tuus	Quapropter pater quoque		367	356	2	re-read	
+Nicolini	Cod. 4.18.2.1a	i	Ut igitur non erubescat	U? 0 €Yubescat		637	626	3	re-read	
+Nicolini	Cod. 4.18.2.1d	i	Sed ut subtilitati	UU UUTT————————————————————— Sed ut et sublilitati		492	481	3	eye-checked	
+Nicolini	Cod. 4.26.13.1	i	Igitur hac in perpetuum	Igilur in perpetuum		189	178	4	eye-checked	
+Nicolini	Cod. 4.26.13.4	i	Sane creditori damus	Sane creditori licentiam) i	| i i	430	419	3	re-read	
+Nicolini	Cod. 4.3.1.1	i	Si quid eo nomine	Sed si quid eo nomine	i |	554	543	2	re-read	
+Nicolini	Cod. 4.30.14.3	i	Iiio videlicet semper	1//o videlicet observando	:	192	181	1	eye-checked	
+Nicolini	Cod. 4.30.14.4	i	In omni enim tempore	In om«i vero lempore	Ó :	208	197	3	re-read	
+Nicolini	Cod. 4.31.14.2	i	Possessionem etiam alienam	Possessionem autem alienam		334	323	1	sample-checked	
+Nicolini	Cod. 4.38.15.1	i	Quam decidentes sancimus	Qua decidentes censemus	.	363	352	2	re-read	
+Nicolini	Cod. 4.38.15.2	i	Sin autem vel ipse	Sin awtem ille		605	594	2	re-read	
+Nicolini	Cod. 4.38.15.3	i	Quod etiam in huiusmodi	Quod et in huiusmodi	|	400	389	4	re-read	
+Nicolini	Cod. 4.50.6.2	i	Quod si tu	Quod si emisti		407	396	4	re-read	
+Nicolini	Cod. 4.55.1.2	i	Ante manumissionem vero	Anie manumissionem iniciendae		30	19	2	re-read	
+Nicolini	Cod. 4.64.4.1	i	Sed si secundum fidem	Secundum fidem autem		437	426	4	re-read	
+Nicolini	Cod. 4.65.4.2	i	Sed quia domini	Sed qui domini		473	462	1	eye-checked	
+Nicolini	Cod. 5.1.5.3	i	His illud quoque	Hoc quoque his		166	155	1	eye-checked	
+Nicolini	Cod. 5.11.3	i	Liberalitas itaque talis	E? liberalitas itaque		262	251	1	eye-checked	
+Nicolini	Cod. 5.11.7.3	i	Liberalitas itaque talis	Et liberalitas itaque	Dl EE	110	99	1	eye-checked	
+Nicolini	Cod. 5.12.31.1	i	Sancimus itaque in omnibus	Sancimus ilaque in huiusmodi		429	418	4	eye-checked	
+Nicolini	Cod. 5.13.1.15b	i	Sed ne et consensu	Sed ne ex consensu		469	458	2	re-read	
+Nicolini	Cod. 5.14.11.3	i	Ante etenim habet	Antea etenim habeat		31	20	1	eye-checked	
+Nicolini	Cod. 5.16.14.1	i	Cum igitur testamento	E Cum igitur lecto		61	50	1	eye-checked	
+Nicolini	Cod. 5.17.8.6	i	Servis etiam seu ancillis	Sevvis scilicel seu ancillis		496	485	3	re-read	
+Nicolini	Cod. 5.2.1.1	i	Quod et ita late	Quod iia late) l -—RA Lo		400	389	1	eye-checked	
+Nicolini	Cod. 5.27.1.3	i	Quod si existant	Quod sí existentes		407	396	1	sample-checked	
+Nicolini	Cod. 5.27.12.4	i	Sed hoc in iis	Sed haec in iis		465	454	4	re-read	
+Nicolini	Cod. 5.27.3.3	i	Et hoc sive postrema	Haec sive postrema		107	96	4	re-read	
+Nicolini	Cod. 5.27.3.4	i	Sed et si filiam	Et si filiam		117	106	3	re-read	
+Nicolini	Cod. 5.4.18.1	i	Quod si in conventionis	Quod si in condicionis		409	398	3	re-read	
+Nicolini	Cod. 5.4.23.7	i	Imo etiam illud	Immo et illud	|	198	187	2	re-read	
+Nicolini	Cod. 5.4.25.1	i	Et quidem filiam	Et filiam quidem		114	103	3	re-read	
+Nicolini	Cod. 5.4.28.4	i	Melius enim est	Melius est enim		273	262	3	re-read	
+Nicolini	Cod. 5.5.6.5	i	Sane ea quae	Ea sane quae		88	77	4	re-read	
+Nicolini	Cod. 5.57.2.1	i	Ideo et si simpliciter	Et ideo si simpliciter	:	108	97	1	eye-checked	
+Nicolini	Cod. 5.7.1.4	i	Sin àutem erunt utrique	Sin erunt uterque	!	605	594	3	re-read	
+Nicolini	Cod. 5.70.6.1	i	Nos itaque eiusmodi	Nos itaque eius	|	306	295	3	eye-checked	
+Nicolini	Cod. 5.70.7.2	i	Sin vero perpetuo	Sin autem perpetuus		603	592	3	re-read	
+Nicolini	Cod. 5.70.7.6b	i	Creatione omnimodo sacris	Creatione quidem omnimodo	; ] : B	52	41	2	re-read	
+Nicolini	Cod. 5.9.5.1	i	Hoc observari praecipimus De	Haec observavi praecipimaus		166	155	2	re-read	
+Nicolini	Cod. 5.9.6.2	i	Sin autem non aequis	Sin vero on aequis	|	603	592	3	re-read	
+Nicolini	Cod. 6.2.21.4	i	Sic iterum regulae	Ei sic iterum vegulae	:	120	109	2	re-read	
+Nicolini	Cod. 6.20.12.2	i	Cum autem fratres	Qwin autem fratres	] [d	56	45	3	re-read	
+Nicolini	Cod. 6.22.3.1	i	Filium autem qui	Filiam awiem quae		136	125	4	re-read	
+Nicolini	Cod. 6.23.19.1	i	Sicut ergo securus	Sicut igítuy securus		595	584	3	re-read	
+Nicolini	Cod. 6.23.20.1	i	Omnibus etenim privatis	Omnibus enim privatis		314	303	4	re-read	
+Nicolini	Cod. 6.25.7.2	i	Utetsiquis naturales	E? s quis naturales	C.,6,25,6	637	626	1	eye-checked	
+Nicolini	Cod. 6.29.3.1	i	Et veterum animi	Veteres animi turbati		122	111	3	re-read	
+Nicolini	Cod. 6.30.22.14d	i	Quod si post deliberationem	Quod si post deliberandum	:	412	401	3	re-read	
+Nicolini	Cod. 6.35.11.2	i	Sed ne medium tempus	Ne medium tempus		286	275	4	re-read	
+Nicolini	Cod. 6.35.6.1	i	Cum vos autem	Cum autem vos		57	46	4	re-read	
+Nicolini	Cod. 6.37.23.1	i	Cum enim manifestum	Cum enim manifestissimum ——		58	47	4	re-read	
+Nicolini	Cod. 6.37.23.1b	i	Et si tota	Et si primo	|	120	109	1	eye-checked	
+Nicolini	Cod. 6.43.1.2	i	Cum enim iam hoc	Cum enim hoc iam		58	47	4	re-read	
+Nicolini	Cod. 6.43.2.1	i	Si igitur secundum quod	Si? igilur secundum quod	. E	528	517	2	re-read	
+Nicolini	Cod. 6.43.3.3b	i	Quod similiter obtinere	Quod similiter censemus		417	406	2	re-read	
+Nicolini	Cod. 6.45.2.1	i	Sed et in pecuniariis	Sed in pecuniariis		446	435	4	re-read	
+Nicolini	Cod. 6.49.5.1	i	Igitur si uxor	Igitur si te	C,6,48,5 .	189	178	4	re-read	
+Nicolini	Cod. 6.51.1.10b	i	Et hoc nolentibus	Et hoc et moleniibus	C.,6,50,1	106	95	2	re-read	
+Nicolini	Cod. 6.51.1.11g	i	Sed et varietatis	Ei varieiatis mon in occulto	C.,6,50,1	121	110	1	eye-checked	
+Nicolini	Cod. 6.51.1.6b	i	Sed haec omnia	Sed haec quidem	C.,6,50,X	465	454	2	re-read	
+Nicolini	Cod. 6.51.1.9d	i	Hoc videlicet in omnibus	I» omnibus videlicet	C.,6,50,1	167	156	1	eye-checked	
+Nicolini	Cod. 6.58.14.2	i	Cui enim ferendum	Qui enim fevendum	C.,6,57,14	53	42	2	re-read	
+Nicolini	Cod. 6.61.6.2a	i	Et gubernatio rerum	Et gubernatio earum	C.,6,60,6	105	94	1	eye-checked	
+Nicolini	Cod. 6.61.8.1a	i	Sed habeat pater	Sed habeat et pater	C.,6,60,8	465	454	3	re-read	
+Nicolini	Cod. 6.61.8.5a	i	Filis autem familiarum	F?lis autem familias	C.,6,60,8	137	126	3	re-read	
+Nicolini	Cod. 7.15.3.2	i	Hominibus etenim uxores	Omnibus etenim wxores		168	157	1	eye-checked	
+Nicolini	Cod. 7.16.5.1	i	Sed nec hodie	Sed nec hoc		471	460	3	re-read	
+Nicolini	Cod. 7.17.1.2	d	Scientes quod si Scientia autem vel opinio	in medio	C. 717i . '	434	423	1	sample-checked	
+Nicolini	Cod. 7.17.2.1	i	Cum etenim per adsertores	Cum enim per adsertores	|	58	47	2	re-read	
+Nicolini	Cod. 7.26.5.1	i	Violenter enim fpossessione	Violenier autem possessione		646	635	2	re-read	
+Nicolini	Cod. 7.26.5.1	i	Violenter enim possessione	Violentev autem possesl sione		646	635	1	eye-checked	
+Nicolini	Cod. 7.31.1.3	i	Hoc tantum observando	Hoc tantummodo observando		167	156	2	re-read	
+Nicolini	Cod. 7.32.12.2	i	Hoc etenim tantum sancimus	Hoc etenim iantummodo sancimus		161	150	4	re-read	
+Nicolini	Cod. 7.37.3.5	i	Quae ergo pro augusto	Quae igitur pro Augusto		357	346	3	re-read	
+Nicolini	Cod. 7.4.1.1.51.1.14.1	d	Plane si pecunia Plane si per errorem	in medio	Inst.r,r4	330	319	1	sample-checked	
+Nicolini	Cod. 7.41.3.1	i	Similiter nec ea	Similiter ne ea	| | p	598	587	1	eye-checked	
+Nicolini	Cod. 7.54.3.2	i	Et ideo pro remedio	Et ideo pio vemedio		107	96	4	re-read	
+Nicolini	Cod. 7.6.1.3	i	Sed scimus hoc	Sed scimus etiam		476	465	4	re-read	
+Nicolini	Cod. 7.62.39.2	i	Sed enim scimus	Sed cum scimus	C.,7,62,37	441	430	4	re-read	
+Nicolini	Cod. 7.62.6.6	i	Apostolos autem post interpositam	Apostolos post interpositam		31	20	1	sample-checked	
+Nicolini	Cod. 7.63.2.4	i	Quod si ab arbitro	Quod sí arbitro		404	393	2	re-read	
+Nicolini	Cod. 7.7.1.7	i	Ius autem adcrescendi	Ius enim adcrescendi		257	246	1	sample-checked	
+Nicolini	Cod. 7.7.2.2	i	Nos igitur sensum	Cwm igitur nos		306	295	1	eye-checked	
+Nicolini	Cod. 8.10.12.6c	i	Quae autem sunt	Quae autem sunt	D.,26,6,7	356	345	1	eye-checked	
+Nicolini	Cod. 8.17.12.2	i	Et hoc cum in personalibus	Et haec cum im personalibus	C.,8,18,12	106	95	2	re-read	
+Nicolini	Cod. 8.17.12.6	i	Et ideo quod antiquitas	Ideo quod antiquitas	C.,8,18,12	186	175	1	sample-checked	
+Nicolini	Cod. 8.18.1.1	i	Quod cum in persona	Quod cum in iua persona	C.,8,19,1	399	388	4	re-read	
+Nicolini	Cod. 8.33.3.2	i	Sin autem nemo	Sin autem nemo		602	591	1	eye-checked	
+Nicolini	Cod. 8.33.3.3a	i	Sin autem tempore	Sin autem in tempore	C.,8,34,3	601	590	1	sample-checked	
+Nicolini	Cod. 8.39.4.2	i	Sancimusque in omnibus	Sancimus in omnibus	C.,8,40,5	430	419	2	re-read	
+Nicolini	Cod. 8.40.27.2	i	Sin autem in publica	Sií» autem publica	C.,8,41,27 '	601	590	4	re-read	
+Nicolini	Cod. 8.40.3.1	i	Sed cum duos	Sed cum tu	C.,8,41,3	440	429	3	re-read	
+Nicolini	Cod. 8.47.10.1	i	Sed haec omnia	Sed haec manere	C.,8,48, 10	465	454	2	re-read	
+Nicolini	Cod. 8.50.17.2	i	Proprietatis itaque ratione	Pro pietatis itaque	C.,8,51,17	347	336	4	re-read	
+Nicolini	Cod. 8.50.20.3	i	Reddantur igitur aedibus	Reddantur igitur sedibus	C.,8,51,20 i	423	412	4	re-read	
+Nicolini	Cod. 8.51.3.3	i	Haec observantibus tam	Haec conservantibus tam	C.,8,52,3	150	139	2	re-read	
+Nicolini	Cod. 8.53.26.1	i	Quod ius per eum	Quod per eum	C.,8,54,26 |	402	391	3	re-read	
+Nicolini	Cod. 8.53.27.1	i	Cum igitur me liberos	Cum igitur nec liberos	C.,8,54,27	61	50	1	sample-checked	
+Nicolini	Cod. 8.53.31.1	i	Verum et illas	Verum et illas	C.,8,54,31	643	632	1	eye-checked	
+Nicolini	Cod. 8.53.34.2b	i	Sin autem in huiusmodi	Sin autem huiusmodi	C.,8,54,34	601	590	1	eye-checked	
+Nicolini	Cod. 8.54.1.1	i	Nam non solum condictio	Nam condictio quidem	C.,8,55,1 ; ;	282	271	1	eye-checked	
+Nicolini	Cod. 8.55.10.1	i	Ex his etenim	Ex his enim	C.,8,56,10 É	128	117	2	eye-checked	
+Nicolini	Cod. 9.13.1.6	i	Ut haec tantummodo	Quae de sanctimonialibus		357	346	4	re-read	
+Nicolini	Cod. 9.15.1.1	i	Neque tamen nos	Neque nos $n puniendis		294	283	2	re-read	
+Nicolini	Cod. 9.18.7.1	i	Si vero convictus	Si convicius ad proprium		508	497	3	re-read	
+Nicolini	Cod. 9.19.5.1	i	Quibus primo consulentes	Quibus primis consulentes		386	375	2	re-read	
+Nicolini	Cod. 9.2.16.1	i	Quod si statutum	Quod statutum si fuerit		417	406	3	re-read	
+Nicolini	Cod. 9.3.2.2	i	Ei vero De qui	Eigue qui deducendus	| Í ! .	92	81	3	re-read	
+Nicolini	Cod. 9.39.2.1a	i	Tribuni etiam sive	Tribuni etiam seu		626	615	2	re-read	
+Nicolini	Cod. 9.4.1.2	i	Interea vero exhibitum	Intevea vero exhibito		223	212	1	eye-checked	
+Nicolini	Cod. 9.41.17.1	i	Idemque si munia	Idem est et si munia		175	164	3	re-read	
+Nicolini	Cod. 9.42.2.2	i	Hic autem qui	Hi autem qui		157	146	4	re-read	
+Nicolini	Cod. 9.44.2.1	i	Iudicum autem debet	In iudicum autem		254	243	1	eye-checked	
+Nicolini	Cod. 9.47.20.1	i	Reos sane excipiat	Reos sane accipiat	|	425	414	3	re-read	
+Nicolini	Cod. 9.49.10.4	i	Sin autem mares	Sin maves : curiales		602	591	4	re-read	
+Nicolini	Cod. 9.49.7.2	i	Tunc demum omnia	Tum demum omnia		627	616	1	sample-checked	
+Nicolini	Cod. 9.51.13.2b	i	Quin ab administratione	Ab administratione fugiat		12	1	2	re-read	
+Nicolini	Cod. 9.8.5.4	i	Emancipationes quoque quae	Emancipatio quae a praedictis	i a- d	94	83	4	re-read	
+Nicolini	Cod. 9.8.6.3	i	Sic et divi	Sic et divus	C.,9,8,7	594	583	2	re-read	
+Nicolini	Cod. 9.9.18.2	i	Caeterum res tuas	Certe ves tuas		40	29	1	eye-checked	
+Nicolini	Dig. 1.10.1.2	i	Consules Servos suos	Consules apud se		50	39	4	re-read	
+Nicolini	Dig. 1.16.9.4	i	Observare itemque eum	Observare itaque eum	|	312	301	4	re-read	
+Nicolini	Dig. 1.18.6.4	i	Nec licita negotiatione	Neque licita negotiatione		289	278	4	re-read	
+Nicolini	Dig. 1.19.1.2	i	Est et hoc praecipuum	Est hoc praecipuum		100	89	4	re-read	
+Nicolini	Dig. 1.19.3.2	i	Sed deinde neque redire	Deinde neque vedive	] |	78	67	1	eye-checked	
+Nicolini	Dig. 1.2.2.38	i	Post hoc fuit	T Post hos fuit		335	324	2	re-read	
+Nicolini	Dig. 1.2.2.43	i	Servius cum in causis	Servius autem Sulpicius		496	485	1	sample-checked	
+Nicolini	Dig. 1.7.22.2	i	IER Haec autem omnia	Haec B omnia dicenda		149	138	1	eye-checked	
+Nicolini	Dig. 1.7.32.1	i	Nam Imperator Titius Antoninus	Imperator Titus Antoninus	; b : Z	282	271	1	eye-checked	
+Nicolini	Dig. 10.1.4.11	i	Si vero flumen	Sive f'umen sive via	n e P	590	579	3	re-read	
+Nicolini	Dig. 10.2.18.2	i	Idemque ait etsi quis	Idem quaerit si quis		185	174	3	re-read	
+Nicolini	Dig. 10.2.2.1	i	Si quarta ex constitutione	Si quarta ad aliquem		553	542	1	sample-checked	
+Nicolini	Dig. 10.2.20.6	i	Idem scribit si filius	Idem scribit et si filius	D.,10,2,21	184	173	3	re-read	
+Nicolini	Dig. 10.2.39.2	i	Sticho libertatem dedit	Servo libertatem dedit	D.,10,2,40	497	486	2	re-read	
+Nicolini	Dig. 10.3.3.1	i	Si quod ipsi inter se	Si quid ipsi sine dolo	i i	554	543	3	re-read	
+Nicolini	Dig. 10.3.6.9	i	Idem Scribit si is	Idem Iulianus scribit		177	166	2	re-read	
+Nicolini	Dig. 10.3.7.1	i	Neratius scribit arbitrium	Neratius scribit arbitrum		295	284	4	re-read	
+Nicolini	Dig. 10.3.7.10	i	Dum de usufructu	Cum de usufructu		87	76	2	re-read	
+Nicolini	Dig. 10.4.7.1	i	Sed et si rotam	Sed si votam		460	449	3	re-read	
+Nicolini	Dig. 11.1.9.8	i	Et si de peculio	Si de peculio	D.,1r, 1,10	116	105	2	re-read	
+Nicolini	Dig. 11.3.11.1	i	Si servo persuasi	Servo persuasi ut chivografa		497	486	1	eye-checked	
+Nicolini	Dig. 11.3.9.2	i	Datur autem haec actio	Datur autem actio		71	60	4	re-read	
+Nicolini	Dig. 11.4.4	i	Merito monentur magistratus	Et merito monentur		110	99	2	re-read	
+Nicolini	Dig. 11.6.7.4	i	Ego et adversus rium	Ego etiam adversus		91	80	1	sample-checked	
+Nicolini	Dig. 11.7.14.9	i	Fortassis posset quis	Fortassis quis possit	i	140	129	1	sample-checked	
+Nicolini	Dig. 12.2.13.1	i	Idem ait eum	Iulianus ai eum	j] L	172	161	2	re-read	
+Nicolini	Dig. 12.5.4.3	i	Sed et quod meretrici	Sed quod mevetrici		448	437	4	re-read	
+Nicolini	Dig. 12.5.9.1	i	Si ob rem locatam	Si rem locatam	!	541	530	1	eye-checked	
+Nicolini	Dig. 12.6.26.6	i	Idem Mazrcellus dicit	Idem Mavcellus adicit		179	168	1	eye-checked	
+Nicolini	Dig. 12.6.26.9	i	Si filiusfamilias contra Macedonianum	Filiusfamilias contra Macedo-ianwm		138	127	2	re-read	
+Nicolini	Dig. 12.6.32.2	i	Siin ea opinione	Mulier si in ea opinione	] . | B	278	267	2	re-read	
+Nicolini	Dig. 12.7.1.2	i	Sive autem ab initio	Sive ab initio		608	597	2	re-read	
+Nicolini	Dig. 122.1	d	Item si legatam	in medio	JD.,12,1,8	247	236	1	sample-checked	
+Nicolini	Dig. 13.6.7.1	i	Sed et si legis	Sed si legis		454	443	4	re-read	
+Nicolini	Dig. 13.7.16.1	i	Contrariam creditori pignoratitiam	Contrariam pignevaticiam creditori		51	40	1	sample-checked	
+Nicolini	Dig. 13.7.18.3	i	Si quis sic caverit	Si quis caverit	] |	558	547	2	re-read	
+Nicolini	Dig. 13.7.24.3	i	An pignoratitio iudicio	In Pigneraticio iudicio		29	18	2	re-read	
+Nicolini	Dig. 13.7.43.1	i	Titius pecuniam mutuam	Titius cum pecuniam		625	614	1	sample-checked	
+Nicolini	Dig. 14.1.1.20	i	Licet autem actio	Licet autem datur		265	254	4	re-read	
+Nicolini	Dig. 14.2.10.1	d	Idem iuris erit	in medio	D.,14.2,10	178	167	1	sample-checked	
+Nicolini	Dig. 14.3.17.3	i	Certe eius contractus	Eius contractus cevte		43	32	1	sample-checked	
+Nicolini	Dig. 14.3.5.3	i	Sed et si mensae	Sed et si in mensa		453	442	3	re-read	
+Nicolini	Dig. 14.3.5.5	i	Sed etiam muliones	Sed et muliones		447	436	2	re-read	
+Nicolini	Dig. 14.3.7.2	i	Pupillus etiam institor	Pupillus autem institor		354	343	1	eye-checked	
+Nicolini	Dig. 14.4.3	d	Et si alter	in principio	D.,14,1,3 D.,7,1,10	116	105	1	sample-checked	
+Nicolini	Dig. 14.4.5.10	i	Sed et si duo	Sed si duo		451	440	4	re-read	
+Nicolini	Dig. 14.4.5.13	i	Si propter mercem	Si praeter mercem		549	538	3	re-read	
+Nicolini	Dig. 14.4.9.2	i	Si servo in testamento	Si servo lesiamenio		577	566	3	re-read	
+Nicolini	Dig. 14.6.1.2	i	Certe et si adrogatus	Certe si advogatus		44	33	2	re-read	
+Nicolini	Dig. 14.6.7.14	i	Si filiusfamilias acceperit	Si filius accepit	D.,14,6,9	522	511	2	re-read	
+Nicolini	Dig. 14.6.7.2	i	Sed si fiiusfamilias	Sed el si filius familias	D.14.6,9	452	441	2	re-read	
+Nicolini	Dig. 14.6.7.4	i	Si fliusfamilias in alterius	S? fllius in alterius	D.,14,6,9	523	512	2	re-read	
+Nicolini	Dig. 14.6.9.2	i	Hoc senatusconsultum ad filias	Hoc senatusconsultum el ad filias	D.,14,6,11	166	155	3	re-read	
+Nicolini	Dig. 14.6.9.4	i	Et tamen hi	Et hi tamen	D.,14,6,11 5	106	95	4	re-read	
+Nicolini	Dig. 15.1.37.2	i	Servum quem communem	Servum communem quem	D.,15,1,38	498	487	1	eye-checked	
+Nicolini	Dig. 15.1.49.2	i	An debitor vel servus	Uf debitor vel servus	D.,15,1,50	28	17	3	re-read	
+Nicolini	Dig. 15.1.7.3	i	Tam autem pupillum	Pupilum autem tam		354	343	2	re-read	
+Nicolini	Dig. 15.3.10.3	i	Quare dici potest	Quare potest dici		368	357	3	re-read	
+Nicolini	Dig. 15.3.3.8	i	Sed si servum	Sed et si sexvum		489	478	2	re-read	
+Nicolini	Dig. 16.2.12	d	Sed et si invicem	in medio	D.,16,2,12	453	442	1	sample-checked	
+Nicolini	Dig. 16.3.1.23	i	Hanc autem actionem	Hanc actionem bonae		156	145	4	re-read	
+Nicolini	Dig. 16.3.1.24	i	Et ideo fructus	Et ideo et fruclus		107	96	4	re-read	
+Nicolini	Dig. 16.3.1.47	i	Quoniam autem dolus	Quia autesm dolus		384	373	4	re-read	
+Nicolini	Dig. 16.3.1.7	i	Illud non est probandum	1/Iud non frobabis	of sf	194	183	1	eye-checked	
+Nicolini	Dig. 17.1.10.10	i	Idemque ait si quid	Idem ait si quid		185	174	2	re-read	
+Nicolini	Dig. 17.1.27.2	i	Qui suscepit mandatum	Qui mandatum suscepit		378	367	3	re-read	
+Nicolini	Dig. 17.1.27.4	i	Impendia exequendi mandati	Impendia mandati exsequendi		198	187	2	re-read	
+Nicolini	Dig. 17.1.5.4	i	Servo quoque si dominus	Servo quoque dominus		497	486	3	re-read	
+Nicolini	Dig. 17.1.6.3	i	Rei turpis mandatum	Rei turpis nullum		424	413	4	re-read	
+Nicolini	Dig. 17.1.60.1	i	Titius ad eum	Ad eum qui wxorem		16	5	3	eye-checked	
+Nicolini	Dig. 17.1.8.8	i	Quod ad actionem	Quod et ad actionem		396	385	4	re-read	
+Nicolini	Dig. 17.2.38.1	i	Si tecum mihi societas	Si tecum societas tecum	A VC	584	573	1	eye-checked	
+Nicolini	Dig. 17.2.52.8	i	Idem Papinianus libro	Idem Papinianus eodem	D.,17,2,53 | |	180	169	4	re-read	
+Nicolini	Dig. 17.53	d	Nec me movet	in fine	D.r7rss3	289	278	1	sample-checked	
+Nicolini	Dig. 18.1.2.1	i	Sine pretio venditio	Sine pretio nulla venditio		608	597	3	re-read	
+Nicolini	Dig. 18.1.34.5	i	Alia est causa	Alia causa est		24	13	1	sample-checked	
+Nicolini	Dig. 18.1.6.2	i	Conditio quae in initio	Condicio quae initio		48	37	2	re-read	
+Nicolini	Dig. 18.1.72.1	i	Papinianus illa lege	Papinianus lege venditionis		317	306	2	re-read	
+Nicolini	Dig. 18.2.14.4	i	Emptori similis qui	Emptorem qui meliorem	D.,18,2,17	95	84	3	re-read	
+Nicolini	Dig. 18.4.2.17	i	Quid si funere	Quod si funere		390	379	4	re-read	
+Nicolini	Dig. 18.6.7.1	d	Cum vero neutrum	in fine	D.,18,6,7	68	57	1	sample-checked	
+Nicolini	Dig. 18.6.8.1	i	Si ita res	Si ita venievit		534	523	1	sample-checked	
+Nicolini	Dig. 19.1.11.10	i	Idem Neratius scribit	Idem Nevatius ait		179	168	3	re-read	
+Nicolini	Dig. 19.1.11.15	d	Denique ad Minutium	in principio	D.,19,1,12 I E	78	67	1	sample-checked	
+Nicolini	Dig. 19.1.11.8	i	Idem Neratius si alienum	Idem Nevatius etiamsi		179	168	1	eye-checked	
+Nicolini	Dig. 19.1.17.3	i	Quae pictae tabulae	Quae tabulae piciae	D.,19,1,18	359	348	1	sample-checked	
+Nicolini	Dig. 19.1.17.8	i	Castella plumbea putealia	Castella plumbea butea	D.,19,1,18	41	30	1	sample-checked	
+Nicolini	Dig. 19.1.17.8	i	Castella plumbea putealiaf	Casella plumbea putea	D.,19,1,18	41	30	1	sample-checked	
+Nicolini	Dig. 19.1.6.9	i	Si cum venditor	Si venditor sciens		511	500	1	sample-checked	
+Nicolini	Dig. 19.2.25.3	i	Conductor autem omnia	Conductor omnia secundum legem	D.,19,2,28	48	37	1	sample-checked	
+Nicolini	Dig. 19.2.30.4	i	Colonus hac lege	Colonws villam hac lege	D.,19,2,33	46	35	4	re-read	
+Nicolini	Dig. 19.2.60.2	i	Vestimenta tua si fullo	Vestimenta tua fullo	D.,19,2,62	643	632	1	sample-checked	
+Nicolini	Dig. 19.5.13.1	i	E Iulianus scribitlibro	Iuliamus libro undecimo	D.,19,5,14	256	245	3	re-read	
+Nicolini	Dig. 19.5.17.4	i	Si cum decem	Si cum mihi	D.,19,5,19	510	499	1	sample-checked	
+Nicolini	Dig. 19.5.5.1	d	Aut enim do	in fine	D.,19,5,5	37	26	1	sample-checked	
+Nicolini	Dig. 19.5.5.2	d	Quod si tale est	in medio	D.,19,5,5	416	405	1	sample-checked	
+Nicolini	Dig. 2.1.11.1	i	Quod si mutuae	Sed et si mutuae		454	443	1	eye-checked	
+Nicolini	Dig. 2.10.3.2	i	Et si stipulator	Si et stipulator	|	120	109	4	re-read	
+Nicolini	Dig. 2.10.3.3	i	Sed si stipulator	Sí el stipulator		519	508	1	eye-checked	
+Nicolini	Dig. 2.11.2.3	i	Si quis in iudicio	Si quis iwdicio	]	564	553	3	re-read	
+Nicolini	Dig. 2.11.4.2	i	Praeterea si quis	Praeterea si funere		343	332	4	re-read	
+Nicolini	Dig. 2.13.4.2	i	Sed et si servus	Sed si sevvus		461	450	1	eye-checked	
+Nicolini	Dig. 2.13.4.3	i	Sed et si servus	Sed si servus		461	450	1	sample-checked	
+Nicolini	Dig. 2.13.4.4	i	Is etiam qui	Etiam is qui	|	122	111	4	re-read	
+Nicolini	Dig. 2.13.6.7	i	Edere est	Edi autem est		91	80	1	sample-checked	
+Nicolini	Dig. 2.14.16.1	i	Sed Si inter dominum	Sed et si inter dominum	D.,2,14,17	453	442	3	re-read	
+Nicolini	Dig. 2.14.17.7	i	Si filius servusve	Filius sevvusve si paciscantur	D.,2,14,.18	138	127	3	re-read	
+Nicolini	Dig. 2.14.27	d	Idemque in duobus reis	in fine	|D.,2,14,28	185	174	1	sample-checked	
+Nicolini	Dig. 2.14.27.10	i	Servus haeredi post adituro	Servus haeveditarius — hevedi	D.,2,14,28	499	488	4	re-read	
+Nicolini	Dig. 2.14.27.2	d	Idem dicimus et in bonae	in medio	D.,2,14,28	174	163	1	sample-checked	
+Nicolini	Dig. 2.14.27.5	i	Si cum mihi	Si cum decem	D.,2,14,28	509	498	2	re-read	
+Nicolini	Dig. 2.14.4.1	i	Secundum hoc et mutus	Secundum haec et mutus		437	426	3	re-read	
+Nicolini	Dig. 2.14.52.2	i	Pactum vel si quas	Pactum wt si quas	D.,2,14,53	316	305	2	re-read	
+Nicolini	Dig. 2.14.7.11	i	Sive igitur ab initio	Sive autem ab initio		608	597	3	re-read	
+Nicolini	Dig. 2.14.7.3	i	Si ut maleficium	Si ob maleficium		541	530	2	re-read	
+Nicolini	Dig. 2.14.7.6	i	Adeo autem in bonae	Adeo autem bonae fidei		18	7	3	re-read	
+Nicolini	Dig. 2.14.7.7	i	Praetor ait pacta	Ait praetor pacta		23	12	4	re-read	
+Nicolini	Dig. 2.15.8.23	i	Si in singulos annos	Sí in annos singulos		530	519	2	re-read	
+Nicolini	Dig. 2.4.10.3	i	Sed et si ius	Sed si $us		454	443	3	re-read	
+Nicolini	Dig. 2.4.10.6	i	Si per poenam	Sed si per poenam		545	534	2	re-read	
+Nicolini	Dig. 2.4.10.7	i	Parentes etiam patroni	Parentes patroni etiam		318	307	3	re-read	
+Nicolini	Dig. 2.8.8.6	i	Hoc autem impetrabitur	Hoc aulem tunc impeirabitur		160	149	3	re-read	
+Nicolini	Dig. 20.1.14.1	i	Ex quibus causis	Ex quibus casibus	i	130	119	1	eye-checked	
+Nicolini	Dig. 20.1.21.2	i	Quicquid commodi sive incommodi	Quidquid pignori commodi De		393	382	3	re-read	
+Nicolini	Dig. 20.6.4.2	i	Quaeritur si forte	Belle quaeritur si forte		361	350	3	re-read	
+Nicolini	Dig. 21.1.23.2	i	Excipitur et ille	Excipitur etiam ille	j	132	121	2	re-read	
+Nicolini	Dig. 21.2.63.1	i	Caia Seia fundum	Gaia Sei fundum		40	29	2	re-read	
+Nicolini	Dig. 21.2.64	d	Si totius fundus ; Si totus ager	in medio	D.,21,2,64	586	575	1	sample-checked	
+Nicolini	Dig. 22.1.17.3	i	Si pupilo tutorem	Si pupillo non habenti		551	540	4	re-read	
+Nicolini	Dig. 22.2.4.1	d	In stipulatione foenoris	in medio	D.,22,2,4	212	201	1	sample-checked	
+Nicolini	Dig. 22.3.25.2	i	Sed hoc ita si totam	Sed haec iia si tolam		465	454	3	re-read	
+Nicolini	Dig. 22.6.9.4	i	Qui ignoravit venditorem	Qui ignoravit dominum		376	365	4	re-read	
+Nicolini	Dig. 23.2.16.2	i	Furor matrimonium contrahi	Furor contrahi matrimonium	.	143	132	3	re-read	
+Nicolini	Dig. 23.2.16.2.48.19.11.1.13.1.7.1.1.51.4.1.19.1.51.4.1.13.47.7.8.1.41.4.7.7.1.51.2.6.2.1.5.4.1.3.1.51.4.1.3.1.51.4.1.6.47.2.19.6.1.51.4.1.2.1.51.2.6.5	d	Furor matrimonium contrahi	in fine	D.,41,5.7 Inst.,4,x  Inst.,2,6 D.,8,2,22	143	132	1	sample-checked	
+Nicolini	Dig. 23.2.43.3	i	Rectissime tamen Octavenus	Oclavenus iamen rectissime	i ;	312	301	4	re-read	
+Nicolini	Dig. 23.2.44.2	i	Non autem obest	Non obest avum		297	286	3	re-read	
+Nicolini	Dig. 23.2.44.5	i	Et is noceat	An et is noceat		29	18	3	re-read	
+Nicolini	Dig. 23.2.65.1	i	Idem respondi mihi	Respondit mihi placere	|	182	171	1	eye-checked	
+Nicolini	Dig. 23.2.66.1	i	Libertum eam pupillam	Cuvatovis libertum eam	|	264	253	1	eye-checked	
+Nicolini	Dig. 23.3.39.1	i	Si spadoni nupserit	Si spbadoni mulier	D.,23,3.40	581	570	4	re-read	
+Nicolini	Dig. 23.3.41.2	i	Acceptilatione quoque dos	Accepli quoque latione	D.,23.3,.42	14	3	3	re-read	
+Nicolini	Dig. 23.3.5.2	i	Quid si quis	Quod si quis		391	380	4	re-read	
+Nicolini	Dig. 23.3.78.2	i	Quod si uxor	Quod si alienaverit	D.,23,3,8t1	405	394	2	re-read	
+Nicolini	Dig. 23.4.5.1	i	Nec ia quidem pacta	A ve da quidem fecta		13	2	2	re-read	
+Nicolini	Dig. 24.1.31.9	i	Non videtur facta	Non videtur locupletior	D.,24,1,32	305	294	2	re-read	
+Nicolini	Dig. 24.1.32.12	i	Quid si divortium	Quod si divortium	D.24,1,33	390	379	3	re-read	
+Nicolini	Dig. 24.1.32.25	i	Idem dicendum erit	Idem erit dicendum	D..24.1,33	175	164	3	re-read	
+Nicolini	Dig. 24.1.5.11	i	Sed si ipsa	Sed et si ipsa		482	471	2	re-read	
+Nicolini	Dig. 24.1.5.9	i	Hoc et illud suadet	Haec res et illud		161	150	2	re-read	
+Nicolini	Dig. 24.1.7.2	d	Idemque ait et si vir	in fine	D.,24,1,8	185	174	1	sample-checked	
+Nicolini	Dig. 24.3.22.11	i	Item dicendum est	Idem decernendum est	D.,24,3.23	234	223	2	re-read	
+Nicolini	Dig. 24.3.64.3	i	Sed et si post manumissionem	Sed sí post manumissionem	D.,24.3,05	456	445	3	re-read	
+Nicolini	Dig. 25.1.14.2	i	Voluptariae sunt balinea	Voluptuosae sunt balinea		647	636	1	sample-checked	
+Nicolini	Dig. 25.2.17.1	i	Res amotas dicimus	Divoriii causa ves		426	415	1	eye-checked	
+Nicolini	Dig. 25.3.1.14	i	Idem Iulianus ait	Idem 1ulanus scribit		177	166	2	re-read	
+Nicolini	Dig. 25.3.1.7	i	Si mulier se	Si mulier esse		539	528	2	re-read	
+Nicolini	Dig. 25.3.3.1	i	Qwia Plancianum senatus	Quia Plautianum senatusconsultum		385	374	1	sample-checked	
+Nicolini	Dig. 25.3.3.4	i	Et quid si an uxor	Et quid sit		114	103	3	re-read	
+Nicolini	Dig. 25.3.5.26	i	Patrem quoque et matrem	Paivem et smatrem		320	309	2	re-read	
+Nicolini	Dig. 25.3.5.7	i	Sed et si filius	Sed si fiiws	| |	451	440	3	re-read	
+Nicolini	Dig. 25.7.1.2	i	Qui autem adulterii	Qui awtem damnatam		371	360	3	re-read	
+Nicolini	Dig. 25.7.1.3	i	Si quae in patroni	Si qua in patroni	h	552	541	2	re-read	
+Nicolini	Dig. 26.1.13.1	i	Adiutor est etiam	Est etiam adiutor		20	9	2	re-read	
+Nicolini	Dig. 26.1.13.1.51.4.1.4	d	Est etiam adiutor	in medio	Inst,4,1	100	89	1	sample-checked	
+Nicolini	Dig. 26.10.1.5	i	Ostendimus qui possint	Ostendimus qui possunt		316	305	3	re-read	
+Nicolini	Dig. 26.10.3.16	i	Tutores qui repertorium	Qui pecuniam ad praediorum	]	379	368	2	re-read	
+Nicolini	Dig. 26.10.7.1	i	Si non fraus	Si fraus non sit		541	530	1	eye-checked	
+Nicolini	Dig. 26.2.16.4	i	Proinde et si credat	Proinde et si cerius		349	338	3	re-read	
+Nicolini	Dig. 26.2.20.1	i	Quemlibet possumus tutorem	Testamento quemlibet possumus		370	359	2	re-read	
+Nicolini	Dig. 26.2.8.2	i	Tutorem to	Tutorem		629	618	1	sample-checked	
+Nicolini	Dig. 26.3.1.3	i	Hoc amplius scire	Praeterea sciendum est		159	148	1	eye-checked	
+Nicolini	Dig. 26.4.1.1	i	Interdum alibi haereditas	Interdum alibi est		221	210	3	re-read	
+Nicolini	Dig. 26.4.3.5	i	Sed et si aliquis	Sed si aliquis		449	438	4	re-read	
+Nicolini	Dig. 26.5.21.3	i	Eos qui in legatione	Qwi $» legatione		96	85	2	re-read	
+Nicolini	Dig. 26.5.21.4	i	Si praefectorium hominem	Si ex provincia		520	509	2	re-read	
+Nicolini	Dig. 26.5.21.5	i	Cum reliquis oportet	Praetev veliqua iura	:	66	55	2	re-read	
+Nicolini	Dig. 26.5.21.6	i	Semper autem maxime	Onmino autem hoc		314	303	1	eye-checked	
+Nicolini	Dig. 26.5.27.1	i	Libertino tutores libertini	Libertino tutores liberti	l :	264	253	3	re-read	
+Nicolini	Dig. 26.6.2.1	i	Et hi quidem	Et veliqui ex voluntate	i i	106	95	2	re-read	
+Nicolini	Dig. 26.6.2.2	i	Quae autem de matre	De maire vero		74	63	2	re-read	
+Nicolini	Dig. 26.6.2.3	i	Si quidem aliquis	Si vero quis vel credito	D.,26,6,3 i :	555	544	2	re-read	
+Nicolini	Dig. 26.6.2.4	i	Haec quidem de tutoribus	Haec de tutoribus	D.,26,6,3 :	150	139	2	re-read	
+Nicolini	Dig. 26.6.2.5	i	An autem alius	45 alius curatorem	D.,26,6,3	28	17	1	eye-checked	
+Nicolini	Dig. 26.6.4.1	i	Sin autem pluribus	Sin autem idoneis dalis	D.,26,6,7	601	590	3	re-read	
+Nicolini	Dig. 26.7.12.2	i	Nimium est tutori	Nimium est licere	D.,26,7,13 i	296	285	3	re-read	
+Nicolini	Dig. 26.7.3.2	i	Caeteri ergo tutores	Cetevi igitur tuloves		44	33	2	re-read	
+Nicolini	Dig. 26.7.33.3	i	Quemadmodum principalibus constitutionibus	Swmptuum qui bona	D.,26,7,34	370	359	2	re-read	
+Nicolini	Dig. 26.7.44.1	i	Sed et si pupillus	Sed si fupilus	D.,26,7,45	457	446	1	eye-checked	
+Nicolini	Dig. 26.7.46.6	i	Cum in testamento	Cum testamento duo	D.,26,75,47 :	62	51	2	re-read	
+Nicolini	Dig. 26.7.7.10	i	Quae sint autem	Quae aulem sunt	D.,26,7,8	356	345	3	re-read	
+Nicolini	Dig. 26.7.9.1	i	Nequaquam ambigendum est	Si paterfamilias eum	D.,26,7,10	293	282	4	re-read	
+Nicolini	Dig. 26.8.5.5	i	Sed si creditor	Sed et si creditor		450	439	2	re-read	
+Nicolini	Dig. 26.8.9.3	i	Haereditatem adire sine tutoris	Hereditatem adire fupillus		154	143	3	re-read	
+Nicolini	Dig. 27.1.1.1	i	Faciam autem quoad possibile	Docebo autem ut potero	' m - : i	84	73	1	eye-checked	
+Nicolini	Dig. 27.1.1.2	i	Apponam dicendorum narrationi	Adiciam autem ad ea		32	21	1	eye-checked	
+Nicolini	Dig. 27.1.1.4	i	Libertinis pupillis ingenuos	Et pupillis lbevtinis	:	264	253	1	eye-checked	
+Nicolini	Dig. 27.1.1.5	i	Non potest curator	Non licet curatorem		299	288	1	eye-checked	
+Nicolini	Dig. 27.1.10.1	i	Annus denique hic	Annus autem hic	D.,27,1,12	30	19	2	re-read	
+Nicolini	Dig. 27.1.10.2	i	Quas denique prius habebant	Sed quas anlea habebant	D.,27,1,12	369	358	2	re-read	
+Nicolini	Dig. 27.1.10.3	i	Annus autem continuorum	Annus aulem compulabitur	D.,27,1,12	30	19	2	re-read	
+Nicolini	Dig. 27.1.10.5	i	Qui primipilum explevit	Primifilo perfunctus si recepta	D.,27,1,12	380	369	1	eye-checked	
+Nicolini	Dig. 27.1.10.6	i	Similiter et in locum	Similiter etiam in locum	D.,27,1,12 i €"	598	587	2	re-read	
+Nicolini	Dig. 27.1.10.7	i	Silibertus impubes	Si libertus dabitur	D.,27,1,12	536	525	1	eye-checked	
+Nicolini	Dig. 27.1.10.8	i	Siquis non ita aegrotus	Si quis ita aegrotet	D.,27,1,12	565	554	2	re-read	
+Nicolini	Dig. 27.1.13.1	d	Qui autem plus centum	in medio	D.27,115	372	361	1	sample-checked	
+Nicolini	Dig. 27.1.13.1.1.27.1.1.51.1.5.3.1.51.3.7.3.1.51.1.5.1.1.51.1.5.3	d	EN	in fine	D.,27,1,15 C.,1,30,I Inst,1,5 Inst.,3,8 Inst,1,5 Inst,3,22 D.,36,1,30 i	279	268	1	sample-checked	
+Nicolini	Dig. 27.1.13.12	i	Qui non iuste	Nam qui non ture	D.27,1,15	379	368	1	eye-checked	
+Nicolini	Dig. 27.1.13.2	i	Aliud etiam invenimus	Aliud quoque invenimus	D.,27,1,15	27	16	1	eye-checked	
+Nicolini	Dig. 27.1.13.5	i	Ita vero necesse	Et iia necessarium	D.,27,1,15 | : B	110	99	2	re-read	
+Nicolini	Dig. 27.1.13.7	i	Si enim quis	Nam si quis propler morbum	D.27,115	284	273	1	eye-checked	
+Nicolini	Dig. 27.1.13.8	i	Scire autem oportet	Sed sciendum est	D.27,1,I5	476	465	1	eye-checked	
+Nicolini	Dig. 27.1.13.9	i	Quinquaginta vero dies	Quinquaginta dies numerantur	D.,27.1,15	394	383	1	eye-checked	
+Nicolini	Dig. 27.1.14.1	i	Sed et cum de liberis	Et ubi quaerimus	D.,27,1,16	443	432	1	eye-checked	
+Nicolini	Dig. 27.1.14.3	i	Qui propria pecunia	Qui sua pecunia	D.,27,1,16	382	371	1	eye-checked	
+Nicolini	Dig. 27.1.15.10	i	Qui vectigalia conduxit	Qui vectigalia conducta	D.,27,1,17	383	372	1	eye-checked	
+Nicolini	Dig. 27.1.15.11	i	Qui iura multa	Qui multas causas	D.,27,1,17	378	367	1	eye-checked	
+Nicolini	Dig. 27.1.15.12	i	Qui accepit immunitatem	Qui accipit vel habet	D.,27,1,17	370	359	2	re-read	
+Nicolini	Dig. 27.1.15.13	i	Qui absolutus est	Excusatus a tuiela	D.,27,1,17	132	121	1	eye-checked	
+Nicolini	Dig. 27.1.15.14	i	Qui dixerit seipsum	Qui novisse se	D.,27,1,17	379	368	1	eye-checked	
+Nicolini	Dig. 27.1.15.17	i	Si quis creabitur	Si quis iutov	D.,27,1,18	559	548	1	eye-checked	
+Nicolini	Dig. 27.1.15.2	i	Scire oportet nulli	Sciendum est dignitatem	D.,27,1,17 | |  ——— Áo.	433	422	2	re-read	
+Nicolini	Dig. 27.1.15.3	i	Si quis autem tutor	Si quis eius	D.27,1,17 Bi	560	549	1	eye-checked	
+Nicolini	Dig. 27.1.15.4	i	Similiter autem et qui	Similiter qui inferioris	D.,27,1,17	598	587	2	re-read	
+Nicolini	Dig. 27.1.15.6	i	Iam autem et ludaei	lam De Iudaei quoque	D.,27,1,17	170	159	1	eye-checked	
+Nicolini	Dig. 27.1.15.6	i	Liberti uxorum senatorum	Libevii mulierum senatorii	D.,27,1,17	264	253	1	eye-checked	
+Nicolini	Dig. 27.1.15.7	i	Ratiocinatio civitatis neque	Cura vationum civitatis	D.,27,1,17	422	411	1	eye-checked	
+Nicolini	Dig. 27.1.15.9	i	Si civitatis magistratus	Quod si magistratus	D..27.1,17 | ]	410	399	2	re-read	
+Nicolini	Dig. 27.1.2.2	i	Remittitatutela	Liberat a tutela		262	251	2	re-read	
+Nicolini	Dig. 27.1.2.3	i	Legitimos autem liberos	Iusios autem liberos		258	247	2	re-read	
+Nicolini	Dig. 27.1.2.5	i	Hoc autem videtur	Videdetur autem hoc		160	149	2	re-read	
+Nicolini	Dig. 27.1.2.6	i	Qui autem in ventre	Qui in utero		372	361	1	eye-checked	
+Nicolini	Dig. 27.1.2.9	i	Amplius autem et qui	Praelevea etiam qui		28	17	2	re-read	
+Nicolini	Dig. 27.1.4.1	i	Si pater in tribus	Si pater iria		544	533	1	eye-checked	
+Nicolini	Dig. 27.1.40.1	i	Paupertas quae oneri	Paupertas quae operi	D.,27,1,43	322	311	2	re-read	
+Nicolini	Dig. 27.1.44.3	i	Ef quamvis libertinus	Et quamvis libertus	D.,27,1,47	113	102	1	sample-checked	
+Nicolini	Dig. 27.1.44.3	i	Ei quamvis libevüimnus	Et quamvis libertus	D.,27,1,47	113	102	1	sample-checked	
+Nicolini	Dig. 27.1.6.10	i	Valde tamen disciplinis	Altamen valde doctos	D.,27,1,7	36	25	2	re-read	
+Nicolini	Dig. 27.1.6.11	i	Romae philosophantem cum salario	Eum qui Romae	D.27,17	427	416	1	eye-checked	
+Nicolini	Dig. 27.1.6.12	i	Legum vero doctores	Qui ius civile	D.27,1,7	261	250	1	eye-checked	
+Nicolini	Dig. 27.1.6.14	i	Gentium praesidatus puta	Provinciae sacerdotium ut Asiarchia	D.,27,1,8 '	144	133	2	re-read	
+Nicolini	Dig. 27.1.6.16	i	Remittuntur a tutela	Excusaniur à iutela	D.,27,1,8 ? D	132	121	2	re-read	
+Nicolini	Dig. 27.1.6.17	i	Dat remissionem tutelae	Vacationem tutelae dant	D.,27,1,8	640	629	1	eye-checked	
+Nicolini	Dig. 27.1.6.18	i	Amplius autem absolvitur	Praeterea a iutela	D.,27,1,8	28	17	2	re-read	
+Nicolini	Dig. 27.1.6.19	i	De rusticis autem et humilibus	De rusticis et humili: bus	D.,27,1,8	75	64	2	re-read	
+Nicolini	Dig. 27.1.6.3	i	Excedere quidem hunc	Hunc numerum excedeve		170	159	1	eye-checked	
+Nicolini	Dig. 27.1.6.5	i	Philosophi oratores grammatici	Philosophos quoque a tutelis		326	315	2	re-read	
+Nicolini	Dig. 27.1.6.8	i	Est autem imperatoris	Sed est etiam in constituliones	D.,27,1,7	100	89	1	eye-checked	
+Nicolini	Dig. 27.1.6.8	i	Similiter et de universis	E? de his omnibus	D.,27,1,10 | . "	598	587	1	eye-checked	
+Nicolini	Dig. 27.1.6.9	i	Amplius et illud	Hoc quoque sciendum	D.,27,1,7	28	17	2	re-read	
+Nicolini	Dig. 27.1.8.1	i	Qui vero ignominiose	Ignominiose autem a militia	D.,27,1,10	190	179	2	re-read	
+Nicolini	Dig. 27.1.8.10	i	Quaesitum est autem	Quaesitum est utrum	D.,27.1,10	362	351	1	eye-checked	
+Nicolini	Dig. 27.1.8.11	i	Et nihil differt	Neque interest quam	D.,27,1,10 ! |	294	283	1	eye-checked	
+Nicolini	Dig. 27.1.8.12	i	Primipilarii ex constitutionibus	Primipilaves ex sacris	D.,27,1,10	345	334	1	eye-checked	
+Nicolini	Dig. 27.1.8.2	i	Quandoque autem non complent	Interdum autem quidam	D.,27,1,10	221	210	2	re-read	
+Nicolini	Dig. 27.1.8.3	i	Qui autem intra hos	Sed qui intra hunc	D.,27,1,10	372	361	1	eye-checked	
+Nicolini	Dig. 27.1.8.4	i	Qui autem inter nocturnos	Sed qui inter vigiles	D.,27.1,10	474	463	1	eye-checked	
+Nicolini	Dig. 27.1.8.5	i	Ita autem si honeste	Hi scilicet si honeste	D.,27,1,10	157	146	2	re-read	
+Nicolini	Dig. 27.1.8.6	i	Veteranus autem esse	Conveteranus auiem habetur	D.,27,1,10	644	633	1	eye-checked	
+Nicolini	Dig. 27.1.8.7	i	Iam vero et militi	Etiam De militi minori	D.,27,1,10	170	159	1	eye-checked	
+Nicolini	Dig. 27.1.8.9	i	Scribit autem et Ulpianus	Scribit etiam Ulpianus	D.,27,1,10 |	435	424	2	re-read	
+Nicolini	Dig. 27.113	d	Qui autem supra centum	in medio	D.,27,1,15	372	361	1	sample-checked	
+Nicolini	Dig. 27.2.3.2	i	Ante oculos in decernendum	Ante oculos habere		30	19	4	eye-checked	
+Nicolini	Dig. 27.2.3.5	i	Item ad institutionem	Idem ad insiructionem		232	221	2	re-read	
+Nicolini	Dig. 27.3.1.19	i	De rationibus distrahendis	Rationibus distrahendis acHone)	] I | | ij ü	74	63	3	re-read	
+Nicolini	Dig. 27.3.1.22	i	Hunc tutorem tamen	Hunc iamen tutorem		170	159	4	re-read	
+Nicolini	Dig. 27.3.9.3	i	Sed si quis testamento	Sed et si quis	d Z	488	477	2	re-read	
+Nicolini	Dig. 27.4.1.7	i	Ergo et si ex causa	Ego et si ex causa		98	87	1	eye-checked	
+Nicolini	Dig. 27.4.2.29.5.1.19.2.11.4.1	d	Plane si tutor	in fine	D.,2,11,4 D.,48,5,13	331	320	1	sample-checked	
+Nicolini	Dig. 27.4.3.2	i	Plane si tutor	Plane si forte		329	318	3	re-read	
+Nicolini	Dig. 27.4.3.8	i	Iudicio tutelae contrario	Iudicio conirario Luielae		254	243	1	eye-checked	
+Nicolini	Dig. 27.8.1.7	i	Sciendum est autem	Sciesdum autem est		433	422	2	re-read	
+Nicolini	Dig. 27.9.5.3	i	Si pupilo fundus	Si fundus pupillo		526	515	2	re-read	
+Nicolini	Dig. 27.9.7.5	i	Si obligaverit rem	Si obligavit vem		541	530	3	re-read	
+Nicolini	Dig. 28.1.20.10	i	Sed si testes	Sed si detenti		478	467	4	re-read	
+Nicolini	Dig. 28.1.20.3	i	Quaecunque autem in testamento	Quae autem in praetoris ) Quae autem àn testamento	Inst.,3.10	356	345	3	re-read	
+Nicolini	Dig. 28.1.21.3	i	Uno contextu actionis	Uno conlextu actus		634	623	1	sample-checked	
+Nicolini	Dig. 28.1.29.1	i	Idem respondit ex his	Ex his verbis		128	117	3	re-read	
+Nicolini	Dig. 28.1.6.1	i	Surdus et mutus	Surdus mutus lesiamentum		619	608	3	re-read	
+Nicolini	Dig. 28.2.3.4	i	Sed et inter duos	Inicv duos autem	Y	218	207	3	re-read	
+Nicolini	Dig. 28.3.6.1	i	Sed et si pater	Sed sé pater		455	444	2	re-read	
+Nicolini	Dig. 28.3.6.10	i	Quod si quis	Quid si quis		391	380	4	re-read	
+Nicolini	Dig. 28.5.13.6	i	Sed et si duos	Sed si duos		479	468	2	re-read	
+Nicolini	Dig. 28.5.17.2	i	Idem quoque putat	Idemque pulat et si expleto		182	171	3	re-read	
+Nicolini	Dig. 28.5.60.7	i	Si Attilicinus Titium	Sz 41Hus Titium	D.,28,5.59 | i	505	494	2	re-read	
+Nicolini	Dig. 28.5.9.10	i	Si quis tamen scripserit	Si quis ita scripserit		565	554	1	eye-checked	
+Nicolini	Dig. 28.6.1.1	i	Haeredis substitutio aut duplex	Hevedis — substitutio — duplex		156	145	1	eye-checked	
+Nicolini	Dig. 28.6.2.3	i	Ergo etiam si minor	Ego eliam si minor		98	87	2	re-read	
+Nicolini	Dig. 28.6.41.1	i	Ex his verbis	Ex verbis eosque		128	117	2	re-read	
+Nicolini	Dig. 29.1.13.2	i	Deportati et fere	Et deportaii el feve	D.,29,1,14 í | :	80	69	1	eye-checked	
+Nicolini	Dig. 29.1.33.3	i	Sed si vivo	Sed et sí vivo	D.,29,1,34	462	451	3	re-read	
+Nicolini	Dig. 29.1.41.4	i	Exhaeredato miles et emancipato	Miles et emancipato	D.,29,1,42 | | |	132	121	3	re-read	
+Nicolini	Dig. 29.2.25.1	i	Servus municipii vel collegii	Servus municipum vel collegii	; .	499	488	3	re-read	
+Nicolini	Dig. 29.2.25.2	i	Si servus fisci	Si fisci servus		524	513	3	re-read	
+Nicolini	Dig. 29.2.25.6	i	Sed an nominatim	4x 4ominatim de vivi		438	427	1	eye-checked	
+Nicolini	Dig. 29.2.45.3	i	Praeterea ne fructuarius	Praeterea nec fructuarius		342	331	3	re-read	
+Nicolini	Dig. 29.2.53.1	i	Qui semel ex aliqua	Qui semel aliqua		381	370	1	eye-checked	
+Nicolini	Dig. 29.3.2.4a	i	Inspici tabulas vel etiam	Inspici tabulas est		217	206	1	sample-checked	
+Nicolini	Dig. 29.4.1.6	i	Praetermittere causam testamenti	Praetermitteve est causam		344	333	3	re-read	
+Nicolini	Dig. 29.5.3.24	i	Si autem non tantum	Si aulem non totum		505	494	1	sample-checked	
+Nicolini	Dig. 29.5.3.27	i	Eadem servanda sunt	Eadem servantur et de his		90	79	4	re-read	
+Nicolini	Dig. 29.5.3.5	i	Quare et servus	Quare et si seruus		368	357	3	re-read	
+Nicolini	Dig. 29.7.6.1	i	Codicillos etiam plures	Codicilos et plures		45	34	4	re-read	
+Nicolini	Dig. 3.1.3.2	i	Item Pomponius appellatione	liem Pomponius mnuvus	!	239	228	2	re-read	
+Nicolini	Dig. 3.1.3.3	i	In curatoribus item	In curatoribus debuisse	' D, k	202	191	1	eye-checked	
+Nicolini	Dig. 3.2.11.2	i	Unde Pomponius eam	Pomponius eam quae	i |	333	322	3	re-read	
+Nicolini	Dig. 3.2.2.4	i	Ignominia missis neque	Ignominia autem missis		189	178	4	re-read	
+Nicolini	Dig. 3.2.4.3	i	Pomponius eum qui	Pomponius et eum	|	333	322	2	re-read	
+Nicolini	Dig. 3.2.4.4	d	Item praevaricator praevaricator	in medio	D.,3,2.4	240	229	1	sample-checked	
+Nicolini	Dig. 3.2.4.5	i	Iiem si qui furti	Item si quis furti		249	238	1	sample-checked	
+Nicolini	Dig. 3.2.8	d	Sed cum tempus	in medio	D.,3,2,8	441	430	1	sample-checked	
+Nicolini	Dig. 3.3.25	d	Plane si dicat	in fine	D.,3.3.25	329	318	1	sample-checked	
+Nicolini	Dig. 3.3.25	d	Sed si adversarius	in principio	D.,3.3.25	476	465	1	sample-checked	
+Nicolini	Dig. 3.3.35.1	i	Et patronus libertum	Paironus libertum et		321	310	2	re-read	
+Nicolini	Dig. 3.3.37.1	i	Unde quaesitum est	Unde est quaesitum		631	620	3	re-read	
+Nicolini	Dig. 3.3.39.1	d	Sed interdum licet	in principio	D.,3.3,39 E |	468	457	1	sample-checked	
+Nicolini	Dig. 3.3.39.7	i	Item ait et si suspectus	Ilem ait si suspectus	E	232	221	2	re-read	
+Nicolini	Dig. 3.3.8	d	Ad defendendum quoque	in medio	D.,3,3,8	16	5	1	sample-checked	
+Nicolini	Dig. 3.3.8.1	d	Sed et filiafamilias	in medio	D.,3,3.8	444	433	1	sample-checked	
+Nicolini	Dig. 3.4.6.2	i	Quod si actor	Quid si actor	| :	404	393	3	re-read	
+Nicolini	Dig. 3.5.11.1	i	Sed et si filiifamilias	Sed si fi	D.3,5.13 :	451	440	1	eye-checked	
+Nicolini	Dig. 3.5.11.1	i	Sed etsifiliifamilas	Sed si filii	D.,3,5.13	480	469	1	eye-checked	
+Nicolini	Dig. 30.41.11	i	Sed automataria aut siquis	Sed et automata		442	431	1	eye-checked	
+Nicolini	Dig. 30.45.1	i	Haeres servum generaliter	Heres generaliter dare	D.,36,1,47	156	145	1	eye-checked	
+Nicolini	Dig. 33.1.3.4	i	Quod Si ita pensionibus	Quid si ila pensionibus	!	390	379	2	re-read	
+Nicolini	Dig. 33.10.7.2	i	Servius fatetur eius	Servius fatetur sententiam		497	486	4	re-read	
+Nicolini	Dig. 33.4.1.14	i	Mela scribit si fundus	Mela scripsit si fundus	D.,33.4.:2	273	262	4	re-read	
+Nicolini	Dig. 33.4.1.2	i	Verum est in dote	Et veram est		643	632	1	eye-checked	
+Nicolini	Dig. 33.7.12.19	i	Tegulam etiam et tignum	Tegulam autem et tignum	;	621	610	3	eye-checked	
+Nicolini	Dig. 33.7.12.34	i	Instructo item fundo	Insiructo autem fundo		217	206	3	re-read	
+Nicolini	Dig. 33.7.12.36	i	Imagines autem eae	Imagines quoque hae	|	198	187	4	eye-checked	
+Nicolini	Dig. 33.7.12.7	i	Uxores quoque eorum	Uxoves quoque et infantes		639	628	2	re-read	
+Nicolini	Dig. 33.7.12.9	i	Cellarium quoque id est	Cellararium quoque id est		42	31	3	re-read	
+Nicolini	Dig. 33.7.13.1	i	Instrumento balneatorio legato	Instrumento balneario legato		217	206	2	re-read	
+Nicolini	Dig. 33.7.16.2	i	Quidam uxori suae	Quidam wxori fundum		393	382	3	re-read	
+Nicolini	Dig. 33.7.17.2	i	Instrumento balneario legato	Instrumento balneatovio legato		217	206	3	re-read	
+Nicolini	Dig. 33.7.18.2	i	Asinam molendinariam et molam	Asinam molendariam et molam		34	23	1	eye-checked	
+Nicolini	Dig. 34.2.19.10	i	Sed cum vasa	Sed cui vasa	D.,34,2,21 |	439	428	2	re-read	
+Nicolini	Dig. 34.2.19.15	i	Et in margaritis	Et in margaritis	C.,2,56,4	108	97	1	eye-checked	
+Nicolini	Dig. 34.2.25.4	i	Fasciae crinales pedulesque	Fasciae crurvales pedulesque	D.,34,2,27	135	124	4	re-read	
+Nicolini	Dig. 34.3.1.1	i	Iulianus scripsit si ves	Iulianus scribit si res		256	245	1	sample-checked	
+Nicolini	Dig. 34.3.1.1	i	Iwliamus scripsit si ves	Iulianus scribit si res		256	245	1	sample-checked	
+Nicolini	Dig. 34.3.28.14	i	Idem quaesiit si pecuniam	Idem quaesiit an si hanc	D.,34,3,29	181	170	1	sample-checked	
+Nicolini	Dig. 34.3.3.1	i	Sed si chirographum	Sed et si chirographum		449	438	3	re-read	
+Nicolini	Dig. 34.3.7.2	i	Sed et si debitorem	Sed si debitorem	D.34.3.8 :	450	439	3	re-read	
+Nicolini	Dig. 34.3.7.3	i	Sed et si duobus	Sed si duobus	D.,34,5,8	451	440	4	re-read	
+Nicolini	Dig. 34.3.8.4	i	Si liberationis verba	Si verba liberationis	D.,34,3,9	590	579	1	sample-checked	
+Nicolini	Dig. 34.4.10.1	i	Quod si ita legatum	Quod dta legatum	| l	402	391	1	eye-checked	
+Nicolini	Dig. 34.4.30.2	i	Seia liberta ab haeredibus	Ab heredibus petierat		13	2	2	re-read	
+Nicolini	Dig. 34.4.31.1	i	Matri suae ex parte	Maítri suae heredi		272	261	3	re-read	
+Nicolini	Dig. 34.5.13.1	i	Si quis ita leget	Si quis leget		566	555	1	eye-checked	
+Nicolini	Dig. 34.5.9.1	i	Cum in bello	Cum bello pater	D.,34,5,10	57	46	3	re-read	
+Nicolini	Dig. 35.1.40.5	i	Termilius minor quorum	Thevmus minor quorum		623	612	2	re-read	
+Nicolini	Dig. 35.2.30.2	i	Diligenter animadvertendum est	Provsus diligenter animadvertendum	U | | i	352	341	2	re-read	
+Nicolini	Dig. 35.2.30.7	i	Tametsi ante legis	Tametsi autem legis		620	609	1	sample-checked	
+Nicolini	Dig. 35.2.36.1	i	Quod si alienus	Quid si alienus		390	379	3	re-read	
+Nicolini	Dig. 35.2.59.1	i	Praeterea et qui	Praeterea qWi mon capienti		341	330	3	re-read	
+Nicolini	Dig. 35.2.81.1	i	Dos legata extra rationem	Dos velegata extra vationem	D.,35,2,80 E. :	86	75	2	re-read	
+Nicolini	Dig. 35.2.87.1	i	Item siisqui	Iiem is qui duos	D.,35,2,86	236	225	2	re-read	
+Nicolini	Dig. 35.2.87.6	i	Pene eadem dicenda	Eadem dicenda sunt	D.,35,2,86	89	78	4	re-read	
+Nicolini	Dig. 35.2.87.7	i	Qui filios duos	Qui filios im puberes	D.,35,2,86	375	364	3	re-read	
+Nicolini	Dig. 35.3.1.10	i	In mortis quoque	In mortis causa	| E :	208	197	3	re-read	
+Nicolini	Dig. 35.3.1.11	i	Haec verba stipulationum	Haec verba stipulationis	;	153	142	2	re-read	
+Nicolini	Dig. 35.3.1.2	i	Et si non fuisset	Si non fuisset		541	530	1	sample-checked	
+Nicolini	Dig. 36.1.1.11	i	Idem etsi ipsi	Idem est et si ipsi		175	164	1	eye-checked	
+Nicolini	Dig. 36.1.15.4	i	Qui compulsus haereditatem	Qui vompulsus adit	D.,36,1,14	373	362	4	re-read	
+Nicolini	Dig. 36.1.23.1	i	TNon est dubitandum	Non» est dubitatum	D.,36,1,22	299	288	2	re-read	
+Nicolini	Dig. 36.1.28.14	i	Si perceptis quibusdam	Si praeceptis quibusdam	D.,36,1,27	546	535	2	re-read	
+Nicolini	Dig. 36.1.28.17	i	Qui servos suos	Qui suos servos	D.,36,1,27	382	371	3	eye-checked	
+Nicolini	Dig. 36.1.31.4	i	Si princeps haeres	Et heves institutus	D.,36,1,30 i |	106	95	1	eye-checked	
+Nicolini	Dig. 36.1.46.1	i	Sed et in buiusmodi	Sed i» huiusmodi	D.,36,1,.44	445	434	2	re-read	
+Nicolini	Dig. 36.1.57.2	i	Qui fideicommissariam haereditatem	Qui fideicommissam haereditaies	D.,36,1,55	374	363	3	eye-checked	
+Nicolini	Dig. 36.1.59.2	i	Peto a te	Peto de te	D.,36,1,57	326	315	2	re-read	
+Nicolini	Dig. 36.1.60.3	i	Numis centum acceptis	Acceplis centum haeveditatem	D.,36,1,58 '	14	3	3	re-read	
+Nicolini	Dig. 36.1.65.14	i	Si qui bonorum	Si quis bonorum	D.,36,1,63	558	547	2	re-read	
+Nicolini	Dig. 36.1.67.2	i	Cum praetor causa	Cum fraetov cognita	D.,36,1,65 1 od	64	53	3	re-read	
+Nicolini	Dig. 36.1.69.1	i	Etiam si eam	Etiam eo tempore	D.,36,1,67	122	111	2	re-read	
+Nicolini	Dig. 36.1.69.2	i	Sed et si filius	Sed eti filius	D.,36,1,67	452	441	2	re-read	
+Nicolini	Dig. 36.1.76.1	i	Sabinus Antoninus impuberem	Fabius Antoninus impiubevem	D.,36,1,74 ;	428	417	3	re-read	
+Nicolini	Dig. 36.1.80.14	i	Maritus uxore haerede	Mavitus uxore instituta	D.,36,1,75	272	261	3	re-read	
+Nicolini	Dig. 36.2.19.2	i	Cum ab eo	Sialim dies mihi		613	602	2	re-read	
+Nicolini	Dig. 36.2.7.4	i	'Tantundem est si ab impuberis	Tantundem et si ab impuberis		621	610	1	eye-checked	
+Nicolini	Dig. 36.3.1.11	i	Si cui sit	Si cui ita sit		509	498	2	re-read	
+Nicolini	Dig. 36.4.1.3	i	Ei cui legatum	Cum constet legatum		57	46	2	re-read	
+Nicolini	Dig. 37.1.3.9	i	In bonorum possessionem	In bonorum possessionem	EN	202	191	1	eye-checked	
+Nicolini	Dig. 37.10.6.1	i	Plane si de paternis	Plane si simul	Y	328	317	2	re-read	
+Nicolini	Dig. 37.10.7.7	i	Si pupillus paterni	Si pupillus liberti		552	541	4	re-read	
+Nicolini	Dig. 37.14.6.1	i	Qui stipulatus est	Siipulatus est centum		382	371	2	re-read	
+Nicolini	Dig. 37.15.1.2	i	Si filius patrem	Si filius malrem		523	512	3	re-read	
+Nicolini	Dig. 37.4.1.8	i	Quidam filium habuit	Filium habuit et ex eo		137	126	3	re-read	
+Nicolini	Dig. 37.4.20.3	i	Si quis accepit	Sed qui accepit	!	473	462	4	re-read	
+Nicolini	Dig. 37.4.8.1	i	Aliqua tabularum parte	Aliqua parte tabularum		26	15	3	re-read	
+Nicolini	Dig. 37.4.8.4	i	Si et exhaeredatus	Si exhevedatus sit		519	508	2	re-read	
+Nicolini	Dig. 37.5.1.1	i	Generaliter autem parentes	Genevaliter parentes et libevos		144	133	2	re-read	
+Nicolini	Dig. 37.6.2.8	i	duo emancipati	Si duo fratres		515	504	1	eye-checked	
+Nicolini	Dig. 37.9.7.2	i	Quamvis autem ventrem	Quamvis autem praetor	D.,37,8,7	365	354	4	re-read	
+Nicolini	Dig. 38.1.13.1	i	Sed nec is	Sed nec cui	!	470	459	3	re-read	
+Nicolini	Dig. 38.1.2.1	i	Invitoigitur praetor	Iniiio igituy praetor		216	205	3	re-read	
+Nicolini	Dig. 38.10.10.7	i	Parentes apud Romanos	Paventes usque ad tritavum	D.,38,11,10	318	307	2	re-read	
+Nicolini	Dig. 38.10.3.1	i	In septimo autem gradu	In tmo gradu	D.,38,11,3	212	201	3	re-read	
+Nicolini	Dig. 38.16.2.2	i	Haereditas proximo adgnato	Haec hereditas proximo	D.,38,17,2 d E E	150	139	4	re-read	
+Nicolini	Dig. 38.16.3.12	i	De eo vero	De eo autem qui	D.,38,17,3	72	61	2	re-read	
+Nicolini	Dig. 38.16.3.2	i	Et si dotalem	Si doialem quis	D.,38,17,3	116	105	3	re-read	
+Nicolini	Dig. 38.17.2.44	i	Tractari libere potest	Traclavi belle potest	D.,38,18,2	625	614	2	re-read	
+Nicolini	Dig. 38.4.1.6	i	Sed et si post adsignationem	Sed st post adsignationem		456	445	4	re-read	
+Nicolini	Dig. 38.4.13.1	i	De libertis qui	De liberis qui		74	63	2	re-read	
+Nicolini	Dig. 38.5.1.7	i	Quod si in lite	Quid si in lite		390	379	3	re-read	
+Nicolini	Dig. 38.8.1.1	i	Cognati aut appellati	Cognati autem appellati	D.,38,9,1	46	35	2	re-read	
+Nicolini	Dig. 38.8.1.2	i	Pertinet autem lex	Pestinet autem haec	D.,38,9,1	326	315	4	re-read	
+Nicolini	Dig. 38.9.1.1	i	Unusquisque enim suam	Unus enim quisque	D.,38,10,1	635	624	1	eye-checked	
+Nicolini	Dig. 39.1.1.20	i	Usufructuarius autem novum	Usufrucluarvius autem opus	:	635	624	2	re-read	
+Nicolini	Dig. 39.1.20.16	i	Hoc interdictum cessat	Hoc interdictum etiam		163	152	4	re-read	
+Nicolini	Dig. 39.1.20.2	i	Sive autem locus	Sive autem vacuts		609	598	4	re-read	
+Nicolini	Dig. 39.1.21.2	i	Habet autem stipulatio ista	Habet autem ista stipulatio		146	135	3	re-read	
+Nicolini	Dig. 39.1.5.1	i	Servo autem nuntiari	Servo autem opus	|	497	486	1	eye-checked	
+Nicolini	Dig. 39.1.5.9	i	Sextus Paedius definit	Et belle Sextus Pedius		102	91	3	re-read	
+Nicolini	Dig. 39.1.7.1	i	Et tutori et curatori	Ef tutor et curator		121	110	1	eye-checked	
+Nicolini	Dig. 39.1.8.1	i	Qui novum opus	Qui opus "ovum		379	368	4	re-read	
+Nicolini	Dig. 39.2	d	De eo opere	in medio	D,39.2,7 | i	72	61	1	sample-checked	
+Nicolini	Dig. 39.2.13.10	i	Si quis novum	Si quis opus		568	557	3	re-read	
+Nicolini	Dig. 39.2.13.6	i	Et superficiarium et fructuarium	Superficiarium et jrucluarium	| Z M a	618	607	1	eye-checked	
+Nicolini	Dig. 39.2.13.8	i	Et superficiarium et fructuarium	Superficiariwm et fructuarium		121	110	3	re-read	
+Nicolini	Dig. 39.2.15.1	i	Si vero sine conditione	Si vevo sine adiectione		592	581	4	re-read	
+Nicolini	Dig. 39.2.15.2	d	Cum autem in aliena	in fine	D.,39,2,15 l | |	56	45	1	sample-checked	
+Nicolini	Dig. 39.2.15.33	i	Postea autem quam	Posteaquam autem quis		336	325	1	sample-checked	
+Nicolini	Dig. 39.2.15.35	d	Eum tamen qui	in fine	|	126	115	1	sample-checked	
+Nicolini	Dig. 39.2.17.2	i	Sed in actore	Sed et in actore		445	434	2	re-read	
+Nicolini	Dig. 39.2.18.1	i	Sed quod opere	Quod opere facto		403	392	4	re-read	
+Nicolini	Dig. 39.2.22.1	i	Si ab eo	Plautius si ab eo		331	320	2	re-read	
+Nicolini	Dig. 39.2.39.1	i	Si dominus in controversia	Si domus in controversia		514	503	1	eye-checked	
+Nicolini	Dig. 39.2.39.1	i	St domus in controversia	Si dominus in controversia		514	503	1	sample-checked	
+Nicolini	Dig. 39.2.5.2	i	Et si dominus	Si e£ dominus		116	105	2	re-read	
+Nicolini	Dig. 39.2.7.1	d	Eum cui ita non cavebitur	in medio		124	113	1	sample-checked	
+Nicolini	Dig. 39.3.1.14	i	Huic etiam illud	Hwic illuóá eliam		169	158	3	re-read	
+Nicolini	Dig. 39.3.1.8	i	Item Sabinus et Cassius	Ilem Sabinus Cassius		244	233	1	eye-checked	
+Nicolini	Dig. 39.3.11.2	d	Apud Ferocem Proculus	in principio	D.,39,3,11	32	21	1	sample-checked	
+Nicolini	Dig. 39.3.11.2	i	Non utique cum eo	E? ex sociis		305	294	1	eye-checked	
+Nicolini	Dig. 39.3.11.2.34.9.5.19.21.7.38.3.48.1.12.1.5.4.25.1.2.7.22.5.2.7.24.5.10.4.12.1.12.40.2.3.42.8.10.20.39.4.1.4.38.9.1.16.36.1.17.2.3.28.35.2.5.27.1.4.8.41.8.1.10.35.3.3.1.51.4.2.2	d	Ei ex sociis	in fine	] | E | B : i 3. ! : I C.,2,8,3 : I ! C.,2,8,5 a r E C.,12,41,2 | d D.,42,9,10 : : J : M D.,38,10,1 D.,36,1,16 i C.,8,42,8. C.,10,34.3 E í] Inst.,4,2 n . FE. uuu m	104	93	1	sample-checked	
+Nicolini	Dig. 39.3.17.1	i	Placuit non alias	Recto fíacuit non alias		327	316	1	eye-checked	
+Nicolini	Dig. 39.3.17.3	i	Licet si non proximo	Sic et si Mon		594	583	2	re-read	
+Nicolini	Dig. 39.3.2.4	i	Apud Alphenum vero	ápud Ateiwm vero		32	21	4	re-read	
+Nicolini	Dig. 39.3.24.3	i	Lacus enim cum aut cresceret	Lacus cum awt crescere		259	248	3	re-read	
+Nicolini	Dig. 39.4.1.2	i	Dixerit aliquis ad quid	Dixerit aliquis quid	|	84	73	3	re-read	
+Nicolini	Dig. 39.4.10.1	i	Nondum solutis vectigalium	Non solutis vectigalium		303	292	4	re-read	
+Nicolini	Dig. 39.4.16.11	i	Sed et Marcus	Magnus Antoninus vescripsit		270	259	2	re-read	
+Nicolini	Dig. 39.4.7.1	i	Idem quoque rescripserunt	Item vescripserunt pupillo		182	171	1	sample-checked	
+Nicolini	Dig. 39.5.19.1	i	Labeo ait extra causam	Labeo scribit extra causam		258	247	4	re-read	
+Nicolini	Dig. 39.5.31.4	i	Perfectae donationes esse	Raiae donationes esse	D.,39,5,32	325	314	2	re-read	
+Nicolini	Dig. 39.5.7.1	i	Quod ergo si iusta	Quid ergo si iusta		389	378	4	re-read	
+Nicolini	Dig. 39.6.1.1	i	Et sic apud Homerum	Sic e apud Homerum		594	583	1	eye-checked	
+Nicolini	Dig. 39.6.31.4	i	Per acceptilationem quoque	Per accepti quoque		323	312	3	re-read	
+Nicolini	Dig. 39.6.35.7	i	Si quis mortis	Sed qui mortis		474	463	3	re-read	
+Nicolini	Dig. 4.2.12.2	i	Iulianus ait et eum	Iulia"us ail ewm	. |	254	243	2	re-read	
+Nicolini	Dig. 4.2.14.11	i	Quod si homo	Quid sí homo	x Y	390	379	4	re-read	
+Nicolini	Dig. 4.2.9.1	d	Sed licet vim	in medio	D.,4,2,9 | i	469	458	1	sample-checked	
+Nicolini	Dig. 4.2.9.1	i	Animadvertendum est autem	Animadvertendum autem quod		29	18	1	sample-checked	
+Nicolini	Dig. 4.2.9.3	d	Sed ex facto	in medio	D.,4,2,9	464	453	1	sample-checked	
+Nicolini	Dig. 4.2.9.5	i	Item Iulianus libro	Iulianus libro tertio		237	226	3	re-read	
+Nicolini	Dig. 4.2.9.6	i	Licet etiam in rem	Licet íamen in vem		266	255	4	re-read	
+Nicolini	Dig. 4.3.18.4	i	Si cuius doli	Dolo cuius effectum	D.,4,3,.19 , |	84	73	3	re-read	
+Nicolini	Dig. 4.3.7.4	i	Si servum wsuarium	Si servum usurarium		577	566	1	eye-checked	
+Nicolini	Dig. 4.4.11.1	d	Sed et nomine	in medio	D.,4,4,12	447	436	1	sample-checked	
+Nicolini	Dig. 4.4.11.1	i	Quod si minor	Quid si minor	D.,4,4.12	391	380	4	re-read	
+Nicolini	Dig. 4.4.13.1	d	Causa enim cognita	in fine	D.,4,4,14	42	31	1	sample-checked	
+Nicolini	Dig. 4.4.3.3	i	Minorem quam vigintiquinque	Minorem autem viginti quinque		276	265	1	sample-checked	
+Nicolini	Dig. 4.4.45.1	i	Imperatores Titius et Antoninus	Imperator Titus Antoninus	D.,4,4,47(i.p.)	200	189	1	sample-checked	
+Nicolini	Dig. 4.4.7.1	i	Proinde et si emit	Proinde si emit	|	349	338	3	re-read	
+Nicolini	Dig. 4.4.7.9	i	Restitutus autem ut se	Restitutus autem cum se	D.,4,4,.8	427	416	3	re-read	
+Nicolini	Dig. 4.4.9.2	i	Nunc videndum utrum minoribus	Nunc videndum minoribus	D.,4,4,10	310	299	3	re-read	
+Nicolini	Dig. 4.4.9.4	i	Pornponius ait si maior	Papinianus ait si maior	D.,4,4,10	317	306	3	re-read	
+Nicolini	Dig. 4.47.5	d	Non solum autem filius	in principio	D.4,4,7	301	290	1	sample-checked	
+Nicolini	Dig. 4.5.5.2	i	Nunc respiciendum est	Nunc vespiciendum quae		310	299	4	re-read	
+Nicolini	Dig. 4.5.7.1	i	Iniuriarum et actionem	Iniuriarum et actionum		216	205	2	re-read	
+Nicolini	Dig. 4.6.26.2	d	Haec clausula ad eos	in principio	D.,4,6,26	150	139	1	sample-checked	
+Nicolini	Dig. 4.6.35.5	i	Quaesitum est et de eo	Quaesitum est de eo		362	351	1	eye-checked	
+Nicolini	Dig. 4.7.3.5	i	Quid ergo si is	Quid ergo est		389	378	3	re-read	
+Nicolini	Dig. 4.8.11.1	i	Arbitrum autem non esse	Arbitrum aulem cogendum		33	22	1	sample-checked	
+Nicolini	Dig. 4.8.11.2	i	Et quod ait praetor	Quod ait praetor	| |	396	385	2	re-read	
+Nicolini	Dig. 4.8.19.1	d	Sed si de pluribus	in fine	D.,4,8,23	478	467	1	sample-checked	
+Nicolini	Dig. 4.8.21.7	i	Compromisso autem non debent	Non debent autem	D.,4,8,26	298	287	2	re-read	
+Nicolini	Dig. 4.8.32.9	i	Iiem si qui Romae	Item siquis Romae	D.,4,8,37	249	238	1	sample-checked	
+Nicolini	Dig. 4.8.9.5	i	Idem ait et si spreta	Idem et si spreta		172	161	4	re-read	
+Nicolini	Dig. 4.9.1.2	i	Qui sint igitur qui	Qui sunt igituy qui		382	371	1	eye-checked	
+Nicolini	Dig. 4.9.1.4	i	De exercitoribus navium	De exercitoribus vatium	ii	72	61	3	re-read	
+Nicolini	Dig. 4.9.3.3	d	Item si servus	in medio	D..4,.9.3	250	239	1	sample-checked	
+Nicolini	Dig. 4.9.3.4	i	Haec autem actio	Haec aulem vei		148	137	1	eye-checked	
+Nicolini	Dig. 4.9.4.2	i	Iulianus dixit etiam	Vivianus dixit etiam	: '	255	244	2	re-read	
+Nicolini	Dig. 40.1.4.13	i	Sed si duo	Sed et si duo		451	440	3	re-read	
+Nicolini	Dig. 40.1.8.3	i	Sed nec quidem	Sed ne quidem		470	459	1	eye-checked	
+Nicolini	Dig. 40.12.21.1	i	Igitur actionem quae	A4ctionem quae ex hoc		188	177	2	re-read	
+Nicolini	Dig. 40.12.22.4	i	Et haeredi et caeteris	Hevedi et ceteris	| Í	106	95	3	re-read	
+Nicolini	Dig. 40.15.1.4	i	Si quidem deteriorem	Si quidem in deteriorem		555	544	1	sample-checked	
+Nicolini	Dig. 40.15.1.4	i	quidem in deteriorem	Si quidem deteriorem		555	544	1	eye-checked	
+Nicolini	Dig. 40.2.15.5	i	Qui in Italia	Hi qui in Italia		157	146	4	re-read	
+Nicolini	Dig. 40.2.4.1	i	Quoties manumittit servum	Quotiens — dominus servum	|	419	408	4	re-read	
+Nicolini	Dig. 40.4.13.2	i	Quaestio haec et in eo	Haec quaestio et in eo		363	352	2	re-read	
+Nicolini	Dig. 40.4.23.1	i	Testamento libertas data	Testamento data libertas		622	611	3	re-read	
+Nicolini	Dig. 40.5.24.1	i	Principis servo vel municipii	Et principis servo		346	335	2	re-read	
+Nicolini	Dig. 40.5.24.14	i	Plane si minus	Piaxe si forie		329	318	4	re-read	
+Nicolini	Dig. 40.5.24.21	d	Sed et si ex persona	in fine	D.,40,5,24 | '	451	440	1	sample-checked	
+Nicolini	Dig. 40.5.26.2	i	Cum quidam Caelius	Cum quidam Caecilius		65	54	4	re-read	
+Nicolini	Dig. 40.5.28.3	i	Et eorum qui	Quorum si quosdam		419	408	1	sample-checked	
+Nicolini	Dig. 40.5.30.11	i	Idem dicendum est	Idem dicendum et si minor		174	163	2	re-read	
+Nicolini	Dig. 40.5.30.8	i	Ad exemplum ergo	Ergo et in muto		16	5	3	re-read	
+Nicolini	Dig. 40.5.4.19	d	Qerte si fiscus	in medio	D.,40,5.4	44	33	1	sample-checked	
+Nicolini	Dig. 40.5.4.20	i	Si bona fisco	Si bona fuerint		506	495	3	re-read	
+Nicolini	Dig. 40.5.4.7	i	Hi qui fideicommissam	Si qui fideicommissam		157	146	3	re-read	
+Nicolini	Dig. 40.5.46.2	i	Sed si ita adscriptum	Sed et si ita		453	442	3	re-read	
+Nicolini	Dig. 40.5.51.7	i	Sed Artificuliano senatusconsulto	Sed Ariiculeiano senatusconsulto		439	428	4	re-read	
+Nicolini	Dig. 40.5.51.8	i	Sed et si haereditarium	Sed si mon hereditarium		452	441	3	re-read	
+Nicolini	Dig. 40.5.51.8	i	Sed et si non	Sed si mon haereditatem		455	444	1	eye-checked	
+Nicolini	Dig. 40.5.51.9	i	Sive ex iusta causa	Sive iusta ex causa		610	599	3	re-read	
+Nicolini	Dig. 40.5.53.1	i	Sed et si nondum	Sed sí nondum		455	444	2	re-read	
+Nicolini	Dig. 40.7.2.1	i	Sed si tabulis	Sed si impuberis		482	471	4	re-read	
+Nicolini	Dig. 40.7.21.1	i	Pacuvius Clemens aiebat	Paciumeius Clemens aiebat		317	306	4	re-read	
+Nicolini	Dig. 40.7.3.7	i	Si quis iussum	Si quis sevvum		566	555	3	re-read	
+Nicolini	Dig. 40.7.39.3	i	Dama servus meus	Dama servus cwm haeredi	r |	70	59	4	eye-checked	
+Nicolini	Dig. 40.7.39.4	i	Si Stichus Titiae	Si Stichus Attiae		581	570	3	re-read	
+Nicolini	Dig. 40.7.39.5	i	Si servus extraneo	Si servus operas		578	567	3	re-read	
+Nicolini	Dig. 40.7.40.2	d	Pamphilus ante quinquennium	in medio	D.,40,7,40 '	317	306	1	sample-checked	
+Nicolini	Dig. 40.9.12.7	i	Quin pater mulieris	Patev mulieris vel		320	309	4	re-read	
+Nicolini	Dig. 40.9.30.3	i	Tandiu autem quis	Tamdius ' aulem accusare	'	621	610	2	re-read	
+Nicolini	Dig. 41.1.10.5	i	Bonae fidei possessor	Sed bonae fidei		38	27	2	re-read	
+Nicolini	Dig. 41.1.23.3	i	Si quis bona	Si quis duobus bona	:	558	547	3	re-read	
+Nicolini	Dig. 41.1.31.1	i	Thesaurus est quaedam	Thensaurus est vetus		623	612	1	sample-checked	
+Nicolini	Dig. 41.1.37.4	i	Quod servus unius	Quod unius servus	)	404	393	4	re-read	
+Nicolini	Dig. 41.1.5.5	d	In iis autem animalibus	in medio	D.,41,1,5	206	195	1	sample-checked	
+Nicolini	Dig. 41.1.54.2	i	Sed et damnum	Sed dam1wm dando	.	443	432	2	re-read	
+Nicolini	Dig. 41.2.1.2	i	Adipiscimur autem possessionem	Apiscimur autem possessionem		31	20	1	eye-checked	
+Nicolini	Dig. 41.2.1.7	i	Per communem servum	Per communem sicut		323	312	3	re-read	
+Nicolini	Dig. 41.2.13.9	i	Si iussu iudicis	Praedone possidente si iussw	'	339	328	3	re-read	
+Nicolini	Dig. 41.2.3.1	i	Et adipiscimur possessionem	Et apiscimur possessionem		101	90	1	eye-checked	
+Nicolini	Dig. 41.2.3.16	i	Quidam autem rectae	Quidam vecie putant		392	381	2	eye-checked	
+Nicolini	Dig. 41.2.3.9	i	Sed si alii	Et si alii		116	105	4	re-read	
+Nicolini	Dig. 41.2.30.3	i	Item quod aut mari	liem quod mari	) Óí	242	231	2	re-read	
+Nicolini	Dig. 41.3.30.1	i	Labeo in libris	Labeo libris epistularum		259	248	4	re-read	
+Nicolini	Dig. 41.3.4.10	i	Idem Labeo ait	Si vem quam	i !	178	167	1	eye-checked	
+Nicolini	Dig. 41.3.4.22	i	Si tu vi	Si tu me	M	586	575	1	sample-checked	
+Nicolini	Dig. 41.3.4.8	i	Ideoque si servus	Ideoque et si servus		188	177	3	re-read	
+Nicolini	Dig. 41.3.43.1	i	Patrem non usucapturum	Paivem usw non capturum		320	309	1	eye-checked	
+Nicolini	Dig. 41.3.44.5	i	Non mutat superveniens	Non mutat usucapio		299	288	3	re-read	
+Nicolini	Dig. 41.4.2.13	i	Si servus meus	Si servus bona fide	D.,41,5,2	578	567	4	re-read	
+Nicolini	Dig. 41.4.2.6	i	Sed et si fundus	Sed si fundus	D.41,5,2	452	441	2	re-read	
+Nicolini	Dig. 41.4.7.5	i	Quisciensrem	Qui sciens emit	D.41,5,7	381	370	4	re-read	
+Nicolini	Dig. 42.1.15.4	i	Si super rebus	Si verum quae		575	564	3	re-read	
+Nicolini	Dig. 42.1.24.1	i	Si maritus non fuerit	Si ma: ritus solvendo		537	526	4	re-read	
+Nicolini	Dig. 42.1.38.1	i	Si in diversis summis	Si divevsis summis		513	502	1	sample-checked	
+Nicolini	Dig. 42.2.6.2	d	Et si alia quacumque	in medio	D.,42,2,6	116	105	1	sample-checked	
+Nicolini	Dig. 42.4.2.4	i	Haec verba neque defendetur	Haec verba defenderetur		153	142	3	re-read	
+Nicolini	Dig. 42.4.5.1	i	Nec defendi pupillum	Nos defendi bupillum		287	276	3	re-read	
+Nicolini	Dig. 42.4.7.17	i	Celsus autem libro sexto	Celsus autem sexto vespondii		42	31	2	re-read	
+Nicolini	Dig. 42.4.7.3	i	Si quis bona	Si quis Possedevit	:	558	547	4	eye-checked	
+Nicolini	Dig. 42.4.7.5	i	Sed et is qui	Sed is quz		446	435	1	eye-checked	
+Nicolini	Dig. 42.4.7.5.1.51.4.6.31	d	Sed is qui	in medio	i ! Inst.,4,6 | U EE	468	457	1	sample-checked	
+Nicolini	Dig. 42.5.24.3	i	Eorum ratio creditorum	Eovum valio prior	D.,42,6,8	96	85	3	re-read	
+Nicolini	Dig. 42.5.31.3	i	Quod si quasi	Quod si suspectus	D.,42,6,15	416	405	3	re-read	
+Nicolini	Dig. 42.5.9.3	i	His verbis ei	His verbis ad quem		159	148	3	re-read	
+Nicolini	Dig. 42.5.9.5	i	Est quaesitum	Et praeterea praeterea quaesitum		101	90	1	eye-checked	
+Nicolini	Dig. 42.6.1.2	i	Ex contrario aurem	Ex contrario autem	D.,42,7,1 :	126	115	4	re-read	
+Nicolini	Dig. 42.8.6.7	i	Sciendum est Iulianum	Sciendum Iulianum scvibere	D.,42,9,6	434	423	4	re-read	
+Nicolini	Dig. 43.1.2.1	i	Interdicta vero competunt	Inlerdicia autem — competunt		220	209	3	re-read	
+Nicolini	Dig. 43.10.1.1	i	Studeant autem ut proprii	Item curam agant	D.,43,10,3 E E.	234	223	1	eye-checked	
+Nicolini	Dig. 43.10.1.2	i	Curent autem ut nullus	Item curam agant	D.,43,19,3	70	59	2	re-read	
+Nicolini	Dig. 43.10.1.3	i	Construat autem vias	Vias autem publicas	D.,43,10,3	50	39	1	eye-checked	
+Nicolini	Dig. 43.10.1.4	i	Studeant autem ut ante	Item curam agant	D.,43,10,3	615	604	1	eye-checked	
+Nicolini	Dig. 43.10.1.5	i	Non permittant autem	Ne sinunto aulem	D.,43,10,3 !	286	275	2	re-read	
+Nicolini	Dig. 43.13.1.7	i	Sed etsi aliqua utilitas	Sed et si alia utilitas	D.,43,12,1	449	438	1	eye-checked	
+Nicolini	Dig. 43.14.1.3	i	Lacus est qui	Lacws est quod	D.,43.15,1	259	248	3	re-read	
+Nicolini	Dig. 43.16.1.15	i	Quod ergo adiicitur	Quod igilur additur	D.,43,15,I	400	389	4	re-read	
+Nicolini	Dig. 43.16.1.36	i	Et idcirco constare	Idcirco constare ait	D.,43,15,1	107	96	2	re-read	
+Nicolini	Dig. 43.16.1.45	i	Non alii quam	Non alii autem	D.,43,15,1	297	286	2	re-read	
+Nicolini	Dig. 43.16.3.13	i	Unde vi interdictum	Inierdictum necessarium fuisse	D.,.43,15,3	220	209	3	re-read	
+Nicolini	Dig. 43.17.1.3	i	Quoties ergo inter litigatores	Inter litigatoves evgo	D.,43,16,1	219	208	3	re-read	
+Nicolini	Dig. 43.17.1.5	i	Perpetuo autem huic	Perpetuo autem hoc	D.,43,16,.1	325	314	4	re-read	
+Nicolini	Dig. 43.17.1.6	i	Interdictum autem quod	Interdictum autem possessorem	D.,43,16,1	220	209	4	eye-checked	
+Nicolini	Dig. 43.19.1.3	i	Itaque annui temporis	Ax»mii temporis sbalio	D.,43.18,1 ; |	230	219	1	eye-checked	
+Nicolini	Dig. 43.20.1.18	i	Trebatius ait cum amplior	Trebatius cum amplior	D.,43,19,1	626	615	1	sample-checked	
+Nicolini	Dig. 43.20.1.3	i	Duo autem sunt	Dwo auiem genera	D.,43,19.1	87	76	1	eye-checked	
+Nicolini	Dig. 43.20.1.31	i	Quod autem diximus	Quia autem diximus	D.,43.19,1	384	373	3	re-read	
+Nicolini	Dig. 43.20.1.6	i	Quanquam autem ad perennes	Quamquam ad perennes	D.,43,19,1	366	355	1	eye-checked	
+Nicolini	Dig. 43.20.1.9	i	Et qualitercunque	Et qualiter sit	D.,43,19,1	113	102	1	sample-checked	
+Nicolini	Dig. 43.20.3.5	i	Is qui ius	Is qui aquae	D.,43,19,3	227	216	3	re-read	
+Nicolini	Dig. 43.21.1.10	i	Sed si quis terrenum	Si quis tervenum	D.,43,20,1 | *	572	561	1	eye-checked	
+Nicolini	Dig. 43.21.1.2	i	Ait praetor rivum	Ait ergo praetor	D.,43,20,1	23	12	3	re-read	
+Nicolini	Dig. 43.21.1.3	i	Specus autem locus	Specus autem est	D.,43,20,1	612	601	2	re-read	
+Nicolini	Dig. 43.21.1.5	i	Incile autem est	Incile est aulem	D.,43,20,I	214	203	2	re-read	
+Nicolini	Dig. 43.23.1.9	i	Idem Labeo ait	Idem Labeo etiam	D.,43,22,1	179	168	4	re-read	
+Nicolini	Dig. 43.24.1.11	i	Idem Labeo ait	Idem ait et si te	D.,43,23,1 |	172	161	4	re-read	
+Nicolini	Dig. 43.24.1.6	i	Sed si quis iactu	Sed et si quis	D.,43.23.1	459	448	3	re-read	
+Nicolini	Dig. 43.24.11.5	i	Hoc interdictum complectitur	Interdictum complecti: tur id	D.,43,23,11 :	163	152	4	re-read	
+Nicolini	Dig. 43.24.11.7	i	Et ad noxam	Et an ignoscitur	D.,43,23,11	101	90	1	eye-checked	
+Nicolini	Dig. 43.24.15.112.26.2.4.1	d	Culpam quoque in hoc Cum a patre Cum a posthumo Cum ab eo	in medio	D.,43,23,15 D.,26,2,4 D.,30,1,129	55	44	1	sample-checked	
+Nicolini	Dig. 43.24.15.7	i	In hoc interdicto	Hoc interdicto tanti	D.,43.24,15	163	152	4	re-read	
+Nicolini	Dig. 43.24.3.1	i	Ylud sciendum non omnibus	Illud sciendum est	D.43,23,5 : b	196	185	2	re-read	
+Nicolini	Dig. 43.24.5.12	i	Similiter et quod	Similiter quod iussu	D.43.23.5 [ 5	598	587	3	eye-checked	
+Nicolini	Dig. 43.24.5.6	i	Idem dicitur etsiservi	Idem dicil et si servi	D.,43,23,5	175	164	1	sample-checked	
+Nicolini	Dig. 43.24.5.7	i	Si quis cum denuntiasset	Si quis cum non denuntiasset	D.,43,23.5	559	548	3	re-read	
+Nicolini	Dig. 43.24.7.5	i	Notavimus supra quamvis	Notavimus supra quod	D.,45.23,7	307	296	4	re-read	
+Nicolini	Dig. 43.24.9.3	i	Si quis vi	Si quis clam	D.,43.23.9 N	558	547	1	eye-checked	
+Nicolini	Dig. 43.25.1.3	i	Ius habet novum opus	Iws habet opus	D.,43,24,I	257	246	2	re-read	
+Nicolini	Dig. 43.25.1.5.1.51.2.1.35	d	Ei quoque qui Ei vero qui	in fine	D.,43,24,1 2E Inst.2,t Cd jd	92	81	1	sample-checked	
+Nicolini	Dig. 43.26.12.1	i	Praecarii rogatio et	Praecavio vogatio et	D.,43,25,12	339	328	1	eye-checked	
+Nicolini	Dig. 43.26.8.7	i	Interdictum hoc post annum	Interdictum hoc et post annum	D.,43,25,8	220	209	3	re-read	
+Nicolini	Dig. 43.26.8.8	i	Hoc interdicto eius	Hoc inltevdicto heres	D.,43,25,8	163	152	4	re-read	
+Nicolini	Dig. 43.3.1.8	i	Unde quaesitum est	Unde ' est quaesitum		633	622	3	re-read	
+Nicolini	Dig. 43.30.3.2	i	Et ex cisdem	Ex isdem causis	D.,43,29,3 3 E.	104	93	2	re-read	
+Nicolini	Dig. 43.4.1.1	i	Hoc interdictum summa	Hoc edictum summa		161	150	1	eye-checked	
+Nicolini	Dig. 43.4.3.2	i	Cum praetor ventrem	Praetor ventrem in possessionem	; | d | H	64	53	3	re-read	
+Nicolini	Dig. 43.5.1.7	i	Sed si de statu	Sed el si de statu		478	467	1	eye-checked	
+Nicolini	Dig. 43.5.1.9	i	Idem est si is	Idem est et si is		175	164	4	re-read	
+Nicolini	Dig. 43.8.2.25	i	Quia scilicet Si viae	Si viae publicae		593	582	1	sample-checked	
+Nicolini	Dig. 43.8.2.26	i	Si quis cloacam quis	Si quis	Ne gd B E4	558	547	1	sample-checked	
+Nicolini	Dig. 44.3.14.2	i	Itemque si mihi	Iiaqwe si mihi		252	241	1	eye-checked	
+Nicolini	Dig. 44.4.4.24a	i	Secundum hoc magis	Secundum haec magis		437	426	4	re-read	
+Nicolini	Dig. 44.5.1.7	i	Si onerandae libertatis	Si libertatis causa		536	525	4	re-read	
+Nicolini	Dig. 44.7.1.7	i	Verbis autem obligatio	Verbis obligatio contrahitur		642	631	2	re-read	
+Nicolini	Dig. 45.1.126.2	d	Superest quaeramus an	in medio	D.,45,1,126 "	618	607	1	sample-checked	
+Nicolini	Dig. 45.1.126.2	d	Superest ut quaeramus	in medio	D.,45,1,126	618	607	1	sample-checked	
+Nicolini	Dig. 45.1.136.1	i	Si quis viam	Si qui viam		554	543	2	re-read	
+Nicolini	Dig. 45.1.141.3	i	Si ita stipulatus	Si itafuero		534	523	1	sample-checked	
+Nicolini	Dig. 45.1.2.2	d	Ex quo quidem	in medio	D.,45,1,2	130	119	1	sample-checked	
+Nicolini	Dig. 45.1.2.5	i	Item et si in facto	Item si in facto	.	247	236	2	re-read	
+Nicolini	Dig. 45.1.38.16	i	Inter certam incertamque diem	nter incertam certamque		218	207	4	re-read	
+Nicolini	Dig. 45.1.38.19	i	Eum qui ita dicat	Eum qui dicat	;	124	113	2	re-read	
+Nicolini	Dig. 45.1.38.2	d	Sed quatenus habere	in medio	D.,45,1,38	473	462	1	sample-checked	
+Nicolini	Dig. 45.1.45.2	i	Si quis ita stipulatus	Si i/a quis		566	555	1	eye-checked	
+Nicolini	Dig. 45.1.50.1	i	Item in stipulatione	Item stiPulatione emptae		236	225	2	re-read	
+Nicolini	Dig. 45.1.85.4	i	Pro parte peti	Pro parie autem		347	336	3	re-read	
+Nicolini	Dig. 45.1.91.1	d	Idem si homo	in fine	D.,45, 1.91 i	184	173	1	sample-checked	
+Nicolini	Dig. 45.3.1.3	i	Quod meus servus	Quod servus meus	s x	404	393	2	re-read	
+Nicolini	Dig. 45.3.28.3	i	Sicuti uni ex dominis	Sicuti wni nominatim		596	585	1	eye-checked	
+Nicolini	Dig. 45.3.5	d	Licet autem ei Licet autem et in locum	in medio	D.45.5,5	265	254	1	sample-checked	
+Nicolini	Dig. 45.3.9 pr.	i	Sed et si cum duos	S; cum duos		450	439	2	re-read	
+Nicolini	Dig. 45.3.9.1	i	Sed et si cum duos	Si cum duos		450	439	1	sample-checked	
+Nicolini	Dig. 45.75.12.1	d	Mulier ab eo	in principio	EM	278	267	1	sample-checked	
+Nicolini	Dig. 46.1.47.1	i	Si filiusfamilias in causa	Si flius in causa	D.,46,1,48	522	511	2	re-read	
+Nicolini	Dig. 46.1.8.12	i	Pro fideiussore accipi	Pro fideiussove fideiussorem	D.,46,1,9	346	335	2	re-read	
+Nicolini	Dig. 46.2.14.1	i	Sed si id	Sed si quod	s Hl	488	477	1	sample-checked	
+Nicolini	Dig. 46.3.14.2	i	Quod si iam remoto	Quod si remoto		408	397	4	re-read	
+Nicolini	Dig. 46.3.34.2	i	Stipulatus sum mihi	Stipulatus sum decem		614	603	1	eye-checked	
+Nicolini	Dig. 46.3.38.4	i	Si quis bro eo	Si quis pro reo		569	558	1	sample-checked	
+Nicolini	Dig. 46.3.38.4	i	Si quis pro reo	Si quis pro eo		569	558	1	eye-checked	
+Nicolini	Dig. 46.3.68	d	Et quid inquis	in medio	D.,46,3,68 | :	114	103	1	sample-checked	
+Nicolini	Dig. 46.3.68	d	Et sciendum est	in fine	D.,46,3,68	116	105	1	sample-checked	
+Nicolini	Dig. 46.3.72.1	i	Cum mihi Stichum	Cum Stichum mihi		63	52	2	re-read	
+Nicolini	Dig. 46.3.93.2	i	Sed si reus	Sed el si reus		460	449	2	re-read	
+Nicolini	Dig. 46.3.95.1	d	Tamen si et altev	in medio	D.,46,3.95 |	620	609	1	sample-checked	
+Nicolini	Dig. 46.3.95.1	i	Tametsi alter servus	Tamen sí et alter) 'Tametsi ante legis (Tametsi autem legis	D.,46,3,95 | :	620	609	1	eye-checked	
+Nicolini	Dig. 46.3.95.5	i	Qui stipulatur sibi	Qiii stipulatus sibi		382	371	1	eye-checked	
+Nicolini	Dig. 46.3.96.1	i	Si pupila cum magistratui	Cum pupilla magistratui	H ij i	64	53	4	re-read	
+Nicolini	Dig. 46.3.98.4	i	Mihi decem dari	Mihi dare decem		274	263	4	re-read	
+Nicolini	Dig. 46.3.98.5	i	Qwi stifulatus sibi	Qui stipulatur sibi		382	371	1	sample-checked	
+Nicolini	Dig. 46.4.13.10	i	Tutor et curator	Tutor cuvator furiosi		628	617	2	re-read	
+Nicolini	Dig. 46.5.1.2	i	Cautionales autem sunt	Cawtionales sunt autem		42	31	4	re-read	
+Nicolini	Dig. 46.7.3.2	i	Procuratorem autem eum	Procuratorem ewm accipere		348	337	3	re-read	
+Nicolini	Dig. 46.7.3.3	i	Sed si forte	Sed et si forte		452	441	1	sample-checked	
+Nicolini	Dig. 47.1.1.1	i	Haeredes autem furti	Haeredem autem furti		153	142	3	re-read	
+Nicolini	Dig. 47.10.1.9	i	Idem ait ex una	Idem ait Neratius	f	172	161	1	sample-checked	
+Nicolini	Dig. 47.10.1.9	i	ldem ait ex una	Idem ait Neratius	T	172	161	1	eye-checked	
+Nicolini	Dig. 47.10.13.4	i	Si quis in honoribus	Si quisde honoribus	s	564	553	2	re-read	
+Nicolini	Dig. 47.10.15.14	i	Iniuriarum actio quae	Iniuviarum quae ex convicio		216	205	2	re-read	
+Nicolini	Dig. 47.10.15.49	i	Si servum plurium	Si servum compluriwm		577	566	4	re-read	
+Nicolini	Dig. 47.10.17.14	i	Sed et si pater	Sed sí pater		455	444	2	re-read	
+Nicolini	Dig. 47.10.17.5	i	Praetor ait arbitratu	Ait praetor arbitratu		23	12	3	re-read	
+Nicolini	Dig. 47.10.30.1	i	Filio si iniuria	Si filio iniuria		137	126	3	eye-checked	
+Nicolini	Dig. 47.14.3.1	i	Eumque plenius coercendum	Eum quoque plenius		126	115	1	eye-checked	
+Nicolini	Dig. 47.2.12.2	i	Sed si res	Sed et si ves		460	449	3	re-read	
+Nicolini	Dig. 47.2.14.2	i	Praeterea habent actionem	Praeterea habent furti		341	330	3	re-read	
+Nicolini	Dig. 47.2.14.7	i	Idem dicit etiam	Idem dicunt et si duo		175	164	4	re-read	
+Nicolini	Dig. 47.2.35.1	i	Si unus e servis	Si wnus servus		588	577	1	eye-checked	
+Nicolini	Dig. 47.2.41.1	i	Arrogatorem autem posse	4drogatorem posse furti	D.,47,2,42	34	23	1	sample-checked	
+Nicolini	Dig. 47.2.43.6	i	Sed et si non fuit	Sed si non fuit	D.,47,2,44 |	455	444	2	re-read	
+Nicolini	Dig. 47.2.43.6	i	Sed etsi non	Sed si non fuit	D.,47.2,44	484	473	1	eye-checked	
+Nicolini	Dig. 47.2.48.3	i	Quid si dominus	Quod si dominus	D.,47,2,49	390	379	3	re-read	
+Nicolini	Dig. 47.2.48.5	i	Si ancilla surripiatur	4ncilla sé subripiatur	D.,47,2.49	504	493	3	re-read	
+Nicolini	Dig. 47.2.52.22	i	Si maiora quis	Maiora quis pondera	D.,47.2,53	270	259	4	re-read	
+Nicolini	Dig. 47.2.62.3	i	Nisi quid in his	si quod in his	D.,47,2,603 ln |	296	285	3	re-read	
+Nicolini	Dig. 47.2.7.1	i	Idem Pomponius eleganter	Ibidem Pomponius eleganter	b E H	180	169	2	re-read	
+Nicolini	Dig. 47.4.1.19	i	Si servi plures	Si plures servi		547	536	1	sample-checked	
+Nicolini	Dig. 47.4.1.2	i	Non autem alias	Non alias tenebitur		297	286	3	re-read	
+Nicolini	Dig. 47.5.1.2	i	Et in duplum	Et est in du- Furti P Plum	|	108	97	1	eye-checked	
+Nicolini	Dig. 47.7.3.1	i	Hederae quoque dines	Edevae quoque		91	80	1	sample-checked	
+Nicolini	Dig. 47.7.3.2	i	Idem de salicto	Idem de salicieio		174	163	4	re-read	
+Nicolini	Dig. 47.7.5.1	i	Huius actionis eadem	Eius actionis eadem		169	158	2	re-read	
+Nicolini	Dig. 47.7.7.3	i	Et si non tota	Etiamsi non tota		118	107	1	eye-checked	
+Nicolini	Dig. 47.8.2.12	i	Si quis homines	Si quis non homines		563	552	4	re-read	
+Nicolini	Dig. 47.9.3.5	i	Aliud autem esse	Aliud esse autem		27	16	4	re-read	
+Nicolini	Dig. 48.10.1.1	i	Item qui	Item ob instruendam		238	227	1	sample-checked	
+Nicolini	Dig. 48.10.1.1	i	Item qui ob instruendam	Jtem ob insitruendam	! i	238	227	1	eye-checked	
+Nicolini	Dig. 48.10.1.11	i	lidem principes rescripserunt	Idem principes vescripserunt		181	170	1	eye-checked	
+Nicolini	Dig. 48.10.1.12	i	Sed et si iure	Sed si iure		483	472	3	re-read	
+Nicolini	Dig. 48.10.1.5	i	Is qui perverterit	Is qui aperuerit		227	216	4	re-read	
+Nicolini	Dig. 48.10.22.12	i	Qui autem ex voluntate	Qui aulem voluntate		372	361	3	re-read	
+Nicolini	Dig. 48.10.6.3	i	Si patronus in testamento	Si patronus testamento		544	533	3	re-read	
+Nicolini	Dig. 48.12.3.1	i	Item rescripserunt ius	iem scripserunt ius		243	232	3	re-read	
+Nicolini	Dig. 48.13.11.6	i	Eum quoque qui	Eum qui pecuniam	D.,48,13,9 i	126	115	1	eye-checked	
+Nicolini	Dig. 48.13.4.1	i	Sed et qui donatum	Sed et si donatum		448	437	1	sample-checked	
+Nicolini	Dig. 48.15.2.2	i	Hoc amplius dicendum	Amplius dicendum est		28	17	4	re-read	
+Nicolini	Dig. 48.15.6.2	i	Lege Flaviacavetur	Lege Fabia cavetur		261	250	3	re-read	
+Nicolini	Dig. 48.16.1.5	i	Quaeri potest si ita fuerit	Quaeri possit si iia fuerit		361	350	3	re-read	
+Nicolini	Dig. 48.16.1.6	i	Praevaricatorem esse eum	Praevaricatovem ewm esse		345	334	3	re-read	
+Nicolini	Dig. 48.18.1.10	i	Nec quidem fratrem	Nec fratrem quidem	i	288	277	3	re-read	
+Nicolini	Dig. 48.18.1.16	i	Item Severus Sulpitio Antigono	Item Severus Spicio Antigono		244	233	2	re-read	
+Nicolini	Dig. 48.18.1.2	i	Idem Adrianus Claudio	Idem divus Hadrianus		175	164	3	re-read	
+Nicolini	Dig. 48.18.1.25	i	Sed causa cognita	Causaque cognita habenda		42	31	4	eye-checked	
+Nicolini	Dig. 48.18.1.4	i	lidem Cornelio Proculo	Idem Cornelio Proculo		174	163	1	eye-checked	
+Nicolini	Dig. 48.18.1.6	i	Diwi fraives Leliano Longino	Divi fratres Leniano Longino		82	71	1	sample-checked	
+Nicolini	Dig. 48.18.1.6	i	Diwi jfvaives Leliano Longino	Divi fratres Leniano Longi	j	82	71	1	sample-checked	
+Nicolini	Dig. 48.18.17.1	i	Sed in quaestione	Sed et in quaestione		446	435	4	re-read	
+Nicolini	Dig. 48.19.11.2	i	Delinquunt autem aut	Delinquitur autem aut	li	78	67	1	sample-checked	
+Nicolini	Dig. 48.19.28.9	i	Venerarii capite puniendi	Venenarii capite puniendi		641	630	1	eye-checked	
+Nicolini	Dig. 48.19.34.1	i	Eos quoque delatoris	Eos quoque poena		97	86	4	re-read	
+Nicolini	Dig. 48.19.43.1	i	Idem rescripsit eum	Idem respondit eum		182	171	3	re-read	
+Nicolini	Dig. 48.19.9.16	i	Statuliberum quasi iam liberum	Siatuliberum quasi Hberum		613	602	2	re-read	
+Nicolini	Dig. 48.2.12.1	i	Hoc etiam beneficio	Hoc beneficio etiam		160	149	4	re-read	
+Nicolini	Dig. 48.20.1.1	i	Etiam ii qui	Etiam si qui)	|	122	111	2	re-read	
+Nicolini	Dig. 48.20.7.3	i	Si plures liberos	Si pluves filios	i 5	546	535	2	re-read	
+Nicolini	Dig. 48.21.3.2	i	Idem respondit eum	Idem vescripsit eum		182	171	1	sample-checked	
+Nicolini	Dig. 48.21.3.2	i	ldem respondit eum	Idem vescripsit ewm		183	172	1	eye-checked	
+Nicolini	Dig. 48.22.7.15	i	Constitutum est eum	Constitulum eum cui		50	39	4	eye-checked	
+Nicolini	Dig. 48.22.7.7	i	Sed intra provinciam	Sed extra provinciam	; :	464	453	4	re-read	
+Nicolini	Dig. 48.3.14.3	i	Sed si custodia	Sed si se		478	467	2	eye-checked	
+Nicolini	Dig. 48.4.5.2	i	Iidem Pontio rescripserunt	Idem Pontio vescripsit		181	170	3	re-read	
+Nicolini	Dig. 48.4.7.4	i	Crimine maiestatis facto	Crimen maiestatis facto		53	42	1	sample-checked	
+Nicolini	Dig. 48.5.12.11	i	Licet mulier ei	Licet ei mulier	D.,48,5.11	265	254	3	re-read	
+Nicolini	Dig. 48.5.14.3	i	Divus Severus et Antoninus	Divi Severus et Antoninus	D.,48,5,13 ET ud	82	71	1	sample-checked	
+Nicolini	Dig. 48.5.14.7	i	Si quis plene	Si quis plane	D.,48,5,13	569	558	2	re-read	
+Nicolini	Dig. 48.5.18.7	i	Sed et si ante	Sed si antequam	D.,48,5,17	449	438	4	re-read	
+Nicolini	Dig. 48.5.30.5	i	Sex haec mensuwum	Sex mensium haec	D.,48,5,29	500	489	1	sample-checked	
+Nicolini	Dig. 48.5.30.5	i	Sex suum haec	Sex mensium haec men	D.,48,5,29	500	489	1	eye-checked	
+Nicolini	Dig. 48.5.39.5	i	Iidem imperatores rescripserunt	Idem imperatores vescripserunt	D.,48,5,38	176	165	3	re-read	
+Nicolini	Dig. 48.5.39.6	i	Iidem Pollioni in haec	Idem Pollioni in haec	D.,48,5,38	180	169	4	re-read	
+Nicolini	Dig. 48.5.40.8	i	De servis in dominos	De servis quaestionem	D.,48,5,39 |	75	64	3	re-read	
+Nicolini	Dig. 48.5.6.1	i	Lex Iulia stuprum	Lex sturum et adulterium		262	251	3	re-read	
+Nicolini	Dig. 48.5.6.2	i	Filiusfamilias igitur maritus	Filius familiae maritus		138	127	2	re-read	
+Nicolini	Dig. 48.6.11.2	i	Qui telum tuendae	Qui telum tutandae		383	372	4	re-read	
+Nicolini	Dig. 48.7.3.2	i	Sed et si nulli	Sed si nulli) !		455	444	3	re-read	
+Nicolini	Dig. 49.1.1.2	i	Hinc consequenter videtur	Hwic consequenter videtur) n		157	146	2	re-read	
+Nicolini	Dig. 49.1.21.3	i	Iidem rescripserunt quamvis	Idem vestripserunt quamvis	H	182	171	1	eye-checked	
+Nicolini	Dig. 49.14.18.9	i	Sed ne is	Sed me quidem		470	459	2	re-read	
+Nicolini	Dig. 49.14.22.3	i	Sicut renuntiare causam	Sicut nuntiare causam		596	585	4	re-read	
+Nicolini	Dig. 49.14.3.6	i	Cum quinquennium quo	Cum quinquennium in quo		65	54	1	sample-checked	
+Nicolini	Dig. 49.14.3.6	i	Cwm quinquennium in quo	Cum quinquennium quo		65	54	1	eye-checked	
+Nicolini	Dig. 49.14.6.1	i	Quodcunque privilegium fisco	Quodcumque privilegii fisco		418	407	3	re-read	
+Nicolini	Dig. 49.15.12.13	i	Si servus plurium	Si pluriwm servus		548	537	3	re-read	
+Nicolini	Dig. 49.15.12.2	i	Factae autem causae	Factae autem causae		134	123	1	eye-checked	
+Nicolini	Dig. 49.15.12.2	i	Facti awiem causae	Factae autem causae	l	134	123	1	sample-checked	
+Nicolini	Dig. 49.15.19.10	i	Postliminium est hominibus	Postliminium hominibus est		337	326	2	re-read	
+Nicolini	Dig. 49.15.2.1	i	Item equus aut equa	Equus item aut equa		97	86	3	re-read	
+Nicolini	Dig. 49.15.20.1	i	Expulsis hostibus ex agris	Verum est expulsis		643	632	2	re-read	
+Nicolini	Dig. 49.16.13.4	i	Irreverens miles non tantum	Inveverens miles non tantum		217	206	2	re-read	
+Nicolini	Dig. 49.16.3.19	i	Qui seditionem militum	Qui seditionem atrocem		381	370	4	re-read	
+Nicolini	Dig. 49.16.3.21	i	Et si multi	Ei cum multi		102	91	4	re-read	
+Nicolini	Dig. 49.16.3.4	i	Is quiin exploratione	Is qui exploratione		227	216	3	re-read	
+Nicolini	Dig. 49.16.6.2	i	Contumacia omnis militis	Contwmacia omnis adversus ducem		51	40	1	eye-checked	
+Nicolini	Dig. 49.17.15.3	i	Si servus peculii	Servus peculi quod		579	568	3	re-read	
+Nicolini	Dig. 49.17.19.4	i	Non tamen si ut haeres	Nox tamen wt haeves		304	293	3	re-read	
+Nicolini	Dig. 49.4.1.8	i	Quid igitur est	Quid igiiur si condicio		390	379	2	re-read	
+Nicolini	Dig. 5.1.2.6	i	Sed et si dubitetur	Sed sí dubitetux		451	440	4	re-read	
+Nicolini	Dig. 5.1.75	d	Marcellus notat si per dolum	in medio	D.,5,1,75	271	260	1	sample-checked	
+Nicolini	Dig. 5.2.15.2	i	Filius qui inofficiosi	Filius qui de inofficiosi		138	127	3	re-read	
+Nicolini	Dig. 5.2.21.1	i	Item quaesitum an haeres	[lem quaesitum est		241	230	1	eye-checked	
+Nicolini	Dig. 5.2.22.1	i	Item quaerebatur si non	Et quaerebatur si non		240	229	3	re-read	
+Nicolini	Dig. 5.2.22.3	i	Itemque si arrogavi	Item si adrogavi		245	234	3	re-read	
+Nicolini	Dig. 5.2.23.2	i	IJ Si cum duo sint	Si duo sint füi		510	499	2	re-read	
+Nicolini	Dig. 5.2.8.5	i	Sed neque impuberis	Sed nec impuberis		471	460	4	re-read	
+Nicolini	Dig. 5.3.13.4	i	Quod si quis	Quid si quis	D.,5,3.15	391	380	4	re-read	
+Nicolini	Dig. 5.3.13.6	d	Plane si accepta	in principio	D.,5,3.15	328	317	1	sample-checked	
+Nicolini	Dig. 5.3.13.6	d	Sed Sabinus in statulibero	in medio	D.,5,3,15	476	465	1	sample-checked	
+Nicolini	Dig. 5.3.20.11	i	Petitam autem fisco	Petilam autem heveditatem	D.,5,3,22	326	315	2	re-read	
+Nicolini	Dig. 5.3.20.12	i	Hoc adversus bonae fidei	Haec adversus bonae fidei	D.,5,3,22 !	159	148	2	re-read	
+Nicolini	Dig. 5.3.20.19	i	Sed et si res	Sed si ves	D.,5.3,23	460	449	1	eye-checked	
+Nicolini	Dig. 5.3.5.2	i	Quorum iudiciorum quae	Eorum iudiciorum quae		96	85	4	eye-checked	
+Nicolini	Dig. 5.4.1.2	d	Pro herede et si possessor	in medio	D.,5,4.1	347	336	1	sample-checked	
+Nicolini	Dig. 5.4.1.2	d	Proinde et si pro haerede	in medio	D.,5,4,1	350	339	1	sample-checked	
+Nicolini	Dig. 5.6.3.1	i	Sciendum est hanc actionem	Hanc actionem sciendum		156	145	4	re-read	
+Nicolini	Dig. 50.1.17.6	i	Postliminio regressi muneribus	Postliminio regressi patriae		337	326	1	eye-checked	
+Nicolini	Dig. 50.1.21.1	i	Paulus respondit eum	Paulus respondit eos		321	310	3	re-read	
+Nicolini	Dig. 50.1.38.6	i	Imperatores Verus et Antoninus	Imperatoves Antoninus et Verus	Pg	200	189	1	sample-checked	
+Nicolini	Dig. 50.13.1.7	i	Sed et caeterarum artium	Sed ceterarum artium	|	439	428	3	re-read	
+Nicolini	Dig. 50.15.1.4	i	Sed et Misenae	Sed et Emisenae	.	447	436	3	re-read	
+Nicolini	Dig. 50.15.1.8	i	Inclyta quoque Cyrenensium	In Dacia quoque	:	214	203	2	re-read	
+Nicolini	Dig. 50.15.4.2	i	Si vero quis agrum	Is vero qui		229	218	4	re-read	
+Nicolini	Dig. 50.15.8.3	i	Laodicaea in Syria	Laodicia in Syria		260	249	4	re-read	
+Nicolini	Dig. 50.16.164.1	i	Portionis nomen non semper	Pavtitionis nomen non semper		319	308	2	re-read	
+Nicolini	Dig. 50.16.178.1	i	Haereditas nomen iuris	Haerediias iuris nomen		154	143	4	re-read	
+Nicolini	Dig. 50.16.195.3	i	Servientium quoque solemus	Servitutium quoque solemus		496	485	3	re-read	
+Nicolini	Dig. 50.16.217.1	i	Ita data conditione	Item ita data		229	218	3	re-read	
+Nicolini	Dig. 50.16.238.3	i	Noxae appellatione omne	Noxiae appellatione omne	D.,50,16,237	308	297	4	re-read	
+Nicolini	Dig. 50.16.242.2	i	Plumbum quod pro tegulis	Plumbum quod tegulis		332	321	3	re-read	
+Nicolini	Dig. 50.16.242.4	i	Structuram loci alicuius	Straturam loci alicuius		615	604	2	re-read	
+Nicolini	Dig. 50.16.89.2	i	Inter red- dere et edere	Iutev edeve et veddi		218	207	4	re-read	
+Nicolini	Dig. 50.17.138.1	i	Nunquam ex postfacto	Numquam crescit ex post facto	D., 50,17, 181	310	299	2	re-read	
+Nicolini	Dig. 50.17.156.2	i	Cum quis in alicuius	Cwm ; quis in alii	D.,50,17,199	65	54	1	eye-checked	
+Nicolini	Dig. 50.17.19.1	i	Non solet doli	Non solet exceptio	D.,50,17,20	301	290	2	re-read	
+Nicolini	Dig. 50.17.73.4	i	Nec pasciscendo nec legem	Nec paciscendo nec legem	D.,50,17,74	289	278	4	re-read	
+Nicolini	Dig. 50.2.9.1	i	Non dubitandum quin	Non esse dubitandum		298	287	4	re-read	
+Nicolini	Dig. 50.4.1.2	i	Personalia sunt civilia	Personalia civilia sunt		325	314	3	re-read	
+Nicolini	Dig. 50.4.18.11	i	Camelelasia quoque similiter	Camelasia quoque similiter		41	30	1	eye-checked	
+Nicolini	Dig. 50.4.18.13	i	Defensores quoquecivitatum	Defensores quoque quos		76	65	2	re-read	
+Nicolini	Dig. 50.4.18.19	i	Elaeemporia et osprionia	Elempovia et bratura	E	94	83	2	re-read	
+Nicolini	Dig. 50.4.6.4	i	Quae munera patrimoniis	Munera quae patrimoniis		358	347	2	re-read	
+Nicolini	Dig. 50.5.1.3	i	Quamvis septuaginta quinque annorum	Qwamvis sexaginta quinque annorum		365	354	4	re-read	
+Nicolini	Dig. 50.5.10.1	i	Corpus mensorum írumenti	Corpus mensurarum frumenti	| |	52	41	2	re-read	
+Nicolini	Dig. 50.5.12.1	i	Comites praesidum proconsulum	Comites praesidum et proconsulum		46	35	2	re-read	
+Nicolini	Dig. 50.7.9.1	i	Imperatores Severus et Antoninus	Imperatores Antoninus el Severus	D.,50,7,8 1 bl EE	200	189	1	eye-checked	
+Nicolini	Dig. 50.8.2.10	i	Et quod depensum	Quod depensum pro collega	'	115	104	3	re-read	
+Nicolini	Dig. 50.8.7.1	i	Nisi ad novum	Nisi ad opus	D.,50,8,6 i i	296	285	3	re-read	
+Nicolini	Dig. 6.1.17.1	d	Idem Iulianus ait	in principio	D.,6,1,17	177	166	1	sample-checked	
+Nicolini	Dig. 6.1.17.1	d	Quod si dolo	in medio	D.,6,1,17	406	395	1	sample-checked	
+Nicolini	Dig. 6.2.7.1	i	Si lis aestimata	Si lis fuerit		536	525	4	re-read	
+Nicolini	Dig. 7.1.3.1	i	Constituitur autem ususfructus	Constitit autem usus		50	39	1	eye-checked	
+Nicolini	Dig. 7.1.6.1	i	Constituitur ad haec	Constituitur adhuc usus		50	39	3	re-read	
+Nicolini	Dig. 7.1.62.1	i	Si in vivariis	Si vivariis inclusae	D.,7,1,68 UU	530	519	1	eye-checked	
+Nicolini	Dig. 7.1.9.3	i	Sed et si metalla	Sed si haec emetalía	D.,7,1,10	454	443	2	re-read	
+Nicolini	Dig. 7.4.2.2	i	Cum singulis ususfructus	Cum singulis fructus	:	66	55	3	re-read	
+Nicolini	Dig. 7.4.24.2	i	Labeo ait nec sisumma	Labeo nec sí summa		258	247	4	re-read	
+Nicolini	Dig. 7.4.5.3	i	Siareae ususfructus	Si aveae sit		505	494	2	re-read	
+Nicolini	Dig. 7.6.5.6	i	Sicut fructuario confessoria	Sicut fructuario in vem	D.,7,6,6	595	584	1	eye-checked	
+Nicolini	Dig. 7.6.5.6	i	Sicut íructuario confessoria	Sicut fructuario in vem	D.,7,6,6	595	584	1	eye-checked	
+Nicolini	Dig. 7.8.12.2	i	Sed et si pecoris	Sed si pecoris		456	445	2	re-read	
+Nicolini	Dig. 7.8.12.3	i	Sed et si boum	Sed si bown		449	438	4	re-read	
+Nicolini	Dig. 7.8.2.1	i	Domus usus aut est	Domus wsus relictus	Í E "	86	75	2	re-read	
+Nicolini	Dig. 8.1.4.2	i	Intervalla quoque dierum	Intervalla dierum et hova-	i	224	213	1	eye-checked	
+Nicolini	Dig. 8.3.1.1	i	In praediis rusticis	In vusticis computanda		210	199	1	eye-checked	
+Nicolini	Dig. 8.4.11.1	i	Si per tuum fundum	Si prope tuum fundum	D.,8,4,.12	545	534	3	re-read	
+Nicolini	Dig. 8.4.6.1	d	Duas autem aedes	in fine	D.,8,4,6 E	86	75	1	sample-checked	
+Nicolini	Dig. 8.5.6.3	i	Haec autem vei	Haec autem actio		148	137	1	sample-checked	
+Nicolini	Dig. 9.1.1.14	d	Demum si commune	in medio	D.,9,r: i| |	78	67	1	sample-checked	
+Nicolini	Dig. 9.1.1.7	i	Et generaliter locum	Et generaliter locum		105	94	1	eye-checked	
+Nicolini	Dig. 9.2.11.5	i	Item et cum eo	MEE Item cum eo		233	222	1	eye-checked	
+Nicolini	Dig. 9.2.27.17	i	Rupisse autem eum	Rupisse eum utique	;	427	416	2	re-read	
+Nicolini	Dig. 9.2.27.23	i	Sed etsi mulum	Ei si mulum		118	107	2	re-read	
+Nicolini	Dig. 9.2.27.26	i	Idem in sylva	Idem et in silva		176	165	3	re-read	
+Nicolini	Dig. 9.2.27.35	i	Item si vietori	Item si tectori		251	240	2	eye-checked	
+Nicolini	Dig. 9.2.51.1	i	Idque consequens est	/dque est consequens	D.,9,2,52	188	177	3	re-read	
+Nicolini	Dig. 9.2.7.4	i	Si in colluctatione	Si quis in colluctatione		564	553	2	re-read	
+Nicolini	Dig. 9.2.7.4	i	Si quis colluctatione	S? quis in colluctatioune		559	548	1	eye-checked	
+Nicolini	Dig. 9.2.9.4	i	Sed et si per lusum	Sed si per lusum		456	445	2	re-read	
+Nicolini	Dig. 9.3.1.5	i	Sed cum liber	Sed cum homo		440	429	2	re-read	
+Nicolini	Dig. 9.3.7.5.1.5.16.7	d	Sed cum liber	in medio	Inst.1,6 | |	440	429	1	sample-checked	
+Nicolini	Dig. 9.4.39.4	i	Sed mortuo servo	Sed et mortuo		447	436	4	re-read	
+Nicolini	Inst. 1.00e.1	d	Ut utrunque tempus	in principio	Inst.,Prooem., pr-	638	627	1	sample-checked	
+Nicolini	Inst. 1.1.2	i	His igitur generaliter	His generaliter cognitis		158	147	4	re-read	
+Nicolini	Inst. 1.10.1	d	Et si tales personae	in medio	Inst.,1,10	120	109	1	sample-checked	
+Nicolini	Inst. 1.10.13	d	Nec non is qui	in medio	Inst,r,10	289	278	1	sample-checked	
+Nicolini	Inst. 1.10.2	d	Sane enim inter fratrem	in principio	Inst.,1,10	431	420	1	sample-checked	
+Nicolini	Inst. 1.10.3	i	Fratris veri vel sororis	Fratris vel sororis	H i	140	129	4	re-read	
+Nicolini	Inst. 1.10.6	d	Quia eadem duobus	in medio	Inst.,r,10 V MS	384	373	1	sample-checked	
+Nicolini	Inst. 1.10.6	d	Quod ita scilicet accipi	in principio	Inst.,r,1O " :	402	391	1	sample-checked	
+Nicolini	Inst. 1.10.6	d	Ut ecce privignam	in principio	Inst.,1,10	637	626	1	sample-checked	
+Nicolini	Inst. 1.10.9	d	Nam mec sponsam	in medio	Inst.,1,10 | |	282	271	1	sample-checked	
+Nicolini	Inst. 1.11	d	Item non aliter	in medio	Inst.,r,11 ! | ]	238	227	1	sample-checked	
+Nicolini	Inst. 1.11.2	d	Si vero pater	in medio	Inst.,r,1I	591	580	1	sample-checked	
+Nicolini	Inst. 1.11.3	d	Iiem non alias	in medio	Inst. r,1i1 | |	238	227	1	sample-checked	
+Nicolini	Inst. 1.11.4	i	Minorem natu maiorem	Miworem natu mon posse		276	265	3	re-read	
+Nicolini	Inst. 1.12.1	d	Ii vero qui in potestate	in principio	Inst.,1,12	190	179	1	sample-checked	
+Nicolini	Inst. 1.12.1	d	Parii ratione et si is	in medio	Inst.,1,:2 ]	318	307	1	sample-checked	
+Nicolini	Inst. 1.12.1	d	Sed si ex indulgentia	in fine	Inst.,1,12	480	469	1	sample-checked	
+Nicolini	Inst. 1.12.10	i	Et quidem neque naturales	Et quod meque maturales		114	103	3	re-read	
+Nicolini	Inst. 1.12.4	d	Militia enim vel consularis	in principio	Inst.,1,12	275	264	1	sample-checked	
+Nicolini	Inst. 1.12.6	d	Et tunc ex edicto	in fine	Inst.,1,12	121	110	1	sample-checked	
+Nicolini	Inst. 1.12.6	d	Nostra autem providentia	in medio	Inst. r,12 '	307	296	1	sample-checked	
+Nicolini	Inst. 1.13	d	Nam ex iis personis	in principio	Inst.,1,13 H 3 (0E	282	271	1	sample-checked	
+Nicolini	Inst. 1.13.5	i	Sed et si emancipato	Sed sí emancipato		451	440	4	re-read	
+Nicolini	Inst. 1.14.5	i	Si quis filiis	Si quis fi&abus		562	551	3	re-read	
+Nicolini	Inst. 1.15.1	d	Atqui per foeminini	in medio	Inst.,r,15	36	25	1	sample-checked	
+Nicolini	Inst. 1.16.1	i	Maxima capitis diminutio	Maxima est capitis		273	262	3	re-read	
+Nicolini	Inst. 1.16.3	i	Minima capitis diminutio	Minima est capitis		275	264	3	re-read	
+Nicolini	Inst. 1.19	d	Atqui patrono legitimo	in medio	Inst,r,19	36	25	1	sample-checked	
+Nicolini	Inst. 1.19	d	Quo defuncto si liberi	in principio	Inst.,1,19	395	384	1	sample-checked	
+Nicolini	Inst. 1.2.1	d	Hinc descendit maris	in medio	Inst.,1,2	158	147	1	sample-checked	
+Nicolini	Inst. 1.2.1	d	Quod vero naturalis	in medio	Inst.,1,2	417	406	1	sample-checked	
+Nicolini	Inst. 1.2.4	d	Plebs autem a populo	in medio	Inst.,1,2	331	320	1	sample-checked	
+Nicolini	Inst. 1.2.6	d	Cum lege regia	in principio	Inst.r,2	63	52	1	sample-checked	
+Nicolini	Inst. 1.2.6	d	Haec sunt quae constitutiones	in medio	Inst.,r,2 H | | H	152	141	1	sample-checked	
+Nicolini	Inst. 1.2.6	d	Plane ex his	in fine	Inst.,r,2	327	316	1	sample-checked	
+Nicolini	Inst. 1.20.1	d	Item si pure datus	in medio	Inst.,1,20	248	237	1	sample-checked	
+Nicolini	Inst. 1.20.3	d	Nam supradictislegibus	in medio	Inst.,1,20	284	273	1	sample-checked	
+Nicolini	Inst. 1.20.7	i	Cum ergo pupillorum	Cum igitur pupillorum		61	50	1	sample-checked	
+Nicolini	Inst. 1.21.1	d	Nanque placuit meliorem	in medio	Inst.,1,21	285	274	1	sample-checked	
+Nicolini	Inst. 1.22.6	i	Desinunt etiam tutores	DeSinunt autem esse	H uc	80	69	2	re-read	
+Nicolini	Inst. 1.24.1	i	Sed si ex testamento	Sed et si ex testamento		480	469	1	eye-checked	
+Nicolini	Inst. 1.25	d	Filii autem superstites	in medio	Inst.1,25	136	125	1	sample-checked	
+Nicolini	Inst. 1.25.1	d	Sed si in bello	in fine	Inst., 1,25	482	471	1	sample-checked	
+Nicolini	Inst. 1.25.12	i	Item is quistatus	Item siquis status		236	225	2	re-read	
+Nicolini	Inst. 1.25.16	i	Qui autem excusare	Qui excusave se	Inst.,1,25	372	361	2	re-read	
+Nicolini	Inst. 1.25.16	i	Qui autem vult	Qui autem se		372	361	3	re-read	
+Nicolini	Inst. 1.26.12	i	Novissime autem sciendum	Novissime sciendum est		307	296	3	re-read	
+Nicolini	Inst. 1.26.13	i	Suspectum eum putamus	Suspectum emim eum		619	608	2	re-read	
+Nicolini	Inst. 1.26.5	i	Suspectus autem est	S'uspectus est autem		619	608	3	re-read	
+Nicolini	Inst. 1.4	d	Ex his et illud	in fine	Inst., 1,4 :	128	117	1	sample-checked	
+Nicolini	Inst. 1.4.1	d	Et ex contrario	in medio	Inst.,1,4 N 3 UE	104	93	1	sample-checked	
+Nicolini	Inst. 1.4.1	d	Sive ex duobus ingenuis	in principio	Inst.,1,4	610	599	1	sample-checked	
+Nicolini	Inst. 1.5.1	d	Manumissio autem est	in principio	Inst.,r,5	271	260	1	sample-checked	
+Nicolini	Inst. 1.5.2	d	Nam Antoninus consultus	in principio	Inst.r,8 : ; :	280	269	1	sample-checked	
+Nicolini	Inst. 1.5.3	d	Latinos autem Iunianos	in medio	Inst.,1,5	260	249	1	sample-checked	
+Nicolini	Inst. 1.51.1.12.6	d	Sed emancipatio antea	in principio	Inst.,1,12	442	431	1	sample-checked	
+Nicolini	Inst. 1.51.1.14.5	d	Quod si nepotes	in medio	Inst.,1,14	411	400	1	sample-checked	
+Nicolini	Inst. 1.51.2.9.6	d	Ac prius de heveditatibus	in fine	Inst,2,9	14	3	1	sample-checked	
+Nicolini	Inst. 1.6.2	d	Cum non est verisimile	in fine	Inst.,r,6 Inst.,r,6 D.,27,1,33	63	52	1	sample-checked	
+Nicolini	Inst. 1.8.1	d	Ac prius dispbiciamus	in fine	Inst.,1,8	14	3	1	sample-checked	
+Nicolini	Inst. 1.8.2	d	Sed et maior	in principio	Inst.,1,8	446	435	1	sample-checked	
+Nicolini	Inst. 1.9.3	i	Qui autem ex filia	Qui tamen ex filia	Inst.,1,9	372	361	2	re-read	
+Nicolini	Inst. 100e.3	d	Ut liceat vobis	in medio	Inst.,Prooem., 3	637	626	1	sample-checked	
+Nicolini	Inst. 117	d	Eo enim ipso quo	in medio	Inst,1,17	95	84	1	sample-checked	
+Nicolini	Inst. 124.1	d	Sinautem ipsi tutores Sinautem mandatum susceperit	in fine	Inst. 1,24 C.,2,13,21	607	596	1	sample-checked	
+Nicolini	Inst. 2.1	d	Nemo igitur ad litus	in medio	Inst.,2,1	292	281	1	sample-checked	
+Nicolini	Inst. 2.1.1	d	Dwm iamen villis	in fine	Inst.,2,1	87	76	1	sample-checked	
+Nicolini	Inst. 2.1.10	d	Ideo autem muros	in medio	Inst.,2,r	186	175	1	sample-checked	
+Nicolini	Inst. 2.1.12	d	Cum vero tuam evaserit	in fine	Inst.,2,1 |	68	57	1	sample-checked	
+Nicolini	Inst. 2.1.14	d	Favos quoque si quos	in medio	Inst.,2,r	135	124	1	sample-checked	
+Nicolini	Inst. 2.1.14	i	Apium quoque fera	Apium quoque natura		31	20	1	eye-checked	Ochoa p. 35 prints the vulgate as “Apum quoque”
+Nicolini	Inst. 2.1.15	d	Revertendi autem animum	in fine	Inst.,2,1	427	416	1	sample-checked	
+Nicolini	Inst. 2.1.16	d	Ideoque si anseres	in medio	Inst.,2,1	187	176	1	sample-checked	
+Nicolini	Inst. 2.1.16	i	Gallinarum autem et anserum	Gallinavrum et anserum	t	144	133	3	re-read	
+Nicolini	Inst. 2.1.21	d	Plane si longiori	in medio	Inst.,2,1 '	329	318	1	sample-checked	
+Nicolini	Inst. 2.1.22	i	Quodsi inaliqua parte	Quodsí aliqua parte	Inst.,2,1	409	398	2	re-read	
+Nicolini	Inst. 2.1.23	d	Novus autem alveus	in medio	Inst.,2,1	308	297	1	sample-checked	
+Nicolini	Inst. 2.1.27	d	Sed et si diversae	in medio	Inst.,2,1 :	450	439	1	sample-checked	
+Nicolini	Inst. 2.1.27	d	Sed si diversae	in medio	Inst.,2,1	479	468	1	sample-checked	
+Nicolini	Inst. 2.1.29	i	Quod si aliqua	Sed sí aliqua	Inst.,2,r	405	394	2	re-read	
+Nicolini	Inst. 2.1.32	d	Caeterum sicut is	in medio	Inst.,2,1	40	29	1	sample-checked	
+Nicolini	Inst. 2.1.36	i	Is vero ad quem	Is ad quem		229	218	2	re-read	
+Nicolini	Inst. 2.1.40	d	Itaque stipendiaria quoque	in medio	Inst.,2,1	232	221	1	sample-checked	
+Nicolini	Inst. 2.1.48	i	Aliasane causa	Alia causa est		24	13	3	re-read	
+Nicolini	Inst. 2.1.8	d	Si quis autem auctoritate	in medio	Inst.,2,1	557	546	1	sample-checked	
+Nicolini	Inst. 2.1.8	i	Sacrae res quae sunt	Sacrae sunt	j	428	417	1	eye-checked	
+Nicolini	Inst. 2.1.9	d	In communem autem	in principio	Inst.,2,1	202	191	1	sample-checked	
+Nicolini	Inst. 2.10.2	d	Iure etenim honorario	in medio	Inst.,2,10	257	246	1	sample-checked	
+Nicolini	Inst. 2.10.2	i	Et praedicta quidem	Sed fraedicia quidem	j	112	101	3	eye-checked	
+Nicolini	Inst. 2.10.3.1.51.2.7.4	d	Sed cum paulatim Sed cum pessimum	in principio	Inst.,2,7	440	429	1	sample-checked	
+Nicolini	Inst. 2.10.5	i	Possunt autem omnes	Possunt autem testes		334	323	2	re-read	
+Nicolini	Inst. 2.10.9	d	Sed si filiusfamilias	in principio	Inst.,2,10 ; j i l Dii iri lr. i	480	469	1	sample-checked	
+Nicolini	Inst. 2.11.1	d	Caeterum si ut plerumque	in medio	Inst.,2,11	40	29	1	sample-checked	
+Nicolini	Inst. 2.11.1	d	Illis autem temporibus	in medio	Inst.,2,11 | |	192	181	1	sample-checked	
+Nicolini	Inst. 2.11.1	d	Is ergo miles	in medio	Inst.,2,11	227	216	1	sample-checked	
+Nicolini	Inst. 2.11.1	i	Plane de testamentis	Plane de militum		327	316	1	sample-checked	
+Nicolini	Inst. 2.11.2	i	Quinimo De et mutus	Quin immo ei mutus		393	382	2	re-read	
+Nicolini	Inst. 2.11.3	d	Post missionem vero	in principio	Inst.,2,1r:	336	325	1	sample-checked	
+Nicolini	Inst. 2.12.1	d	Ex hoc intelligere	in medio	Inst.,2,12 Dd i l ib í ie	128	117	1	sample-checked	
+Nicolini	Inst. 2.12.3	d	Unde nostra constitutio	in medio	Inst.,2,12 S "E à x Fi	632	621	1	sample-checked	
+Nicolini	Inst. 2.13	d	Alioqui si eum	in medio	Inst.,2,13	26	15	1	sample-checked	
+Nicolini	Inst. 2.13.1	d	Et in eo par De	in principio	Inst.,2,13 |	108	97	1	sample-checked	
+Nicolini	Inst. 2.13.1	d	Posthumi quoque liberi	in principio	Inst.,2,13	337	326	1	sample-checked	
+Nicolini	Inst. 2.13.1	i	Nominatim autem quis	Nominalim auiem exhervedavi		297	286	2	re-read	
+Nicolini	Inst. 2.13.5	i	Sed haec quidem	Sed haec vetustas		466	455	1	sample-checked	
+Nicolini	Inst. 2.13.6	i	Sed si expeditione	Sed si in expeditione		482	471	1	sample-checked	
+Nicolini	Inst. 2.14.1	d	Alienus quoque servus	in fine	Inst.,2,14	25	14	1	sample-checked	
+Nicolini	Inst. 2.14.1	d	Proprios autem olim	in principio	Inst.,2,14	352	341	1	sample-checked	
+Nicolini	Inst. 2.14.1	d	Proprius autem servus	in medio	Inst.,2,14 : i	352	341	1	sample-checked	
+Nicolini	Inst. 2.14.2	i	Servus etiam alienus	Servus alienus post domini	i ;	498	487	3	re-read	
+Nicolini	Inst. 2.14.3	i	Servus autem plurium	Servus plurium cum quibus		499	488	4	re-read	
+Nicolini	Inst. 2.14.5	d	Et si unum tantum	in medio	Inst.,2,14 '	120	109	1	sample-checked	
+Nicolini	Inst. 2.14.5	d	Neque enim idem ex parte	in fine	Inst.,2,14	293	282	1	sample-checked	
+Nicolini	Inst. 2.14.5	d	Non autem utique	in medio	Inst.,2,14	298	287	1	sample-checked	
+Nicolini	Inst. 2.17.3	d	Imperatores Severus et Antoninus	in medio	Inst,2,17 i 1 bj :	200	189	1	sample-checked	
+Nicolini	Inst. 2.17.3	i	Sed et si quis	Sed si quis priore		457	446	2	re-read	
+Nicolini	Inst. 2.18.1	d	Sed hoc dicitur	in medio	Inst.,2,18	466	455	1	sample-checked	
+Nicolini	Inst. 2.18.1	i	Non autem liberis	Non tantum aulem liberis	!	297	286	3	eye-checked	
+Nicolini	Inst. 2.18.5	i	Sed si e contrario	Sed et si e contrario		451	440	4	re-read	
+Nicolini	Inst. 2.19.2	d	Sed ut nepos '	in principio	Inst.,2,19	492	481	1	sample-checked	
+Nicolini	Inst. 2.19.4	d	Trestamenti autem factionem	in medio	Inst.,2,19 B |	622	611	1	sample-checked	
+Nicolini	Inst. 2.19.6	i	Sciendum est tamen	Scien dum tamen est		434	423	3	re-read	
+Nicolini	Inst. 2.20.12	d	Idem rescripserunt eum	in medio	Inst.,2,20	182	171	1	sample-checked	
+Nicolini	Inst. 2.20.16	d	Et si servus	in principio	Inst.,2,20 | |	120	109	1	sample-checked	
+Nicolini	Inst. 2.20.2	d	Sed ex constitutionibus	in medio	Inst.,2,20 ;	464	453	1	sample-checked	
+Nicolini	Inst. 2.20.25	d	Sub certa vero	in medio	Inst.,2,20	615	604	1	sample-checked	
+Nicolini	Inst. 2.20.29	i	Si quis in nomine	Si quid in omine		564	553	2	re-read	
+Nicolini	Inst. 2.20.31	d	Sed si conditionaliter i	in fine	Inst.,2,20	477	466	1	sample-checked	
+Nicolini	Inst. 2.20.34	d	Sed quia incivile	in medio	Inst.,2,20 B M .	474	463	1	sample-checked	
+Nicolini	Inst. 2.20.6	d	Hac ratione si ex duobus	in fine	Inst.,2,20	146	135	1	sample-checked	
+Nicolini	Inst. 2.23.12	d	Eadem observari censuimus	in fine	Inst.,2,23	89	78	1	sample-checked	
+Nicolini	Inst. 2.23.2	d	Et liberum est	in fine	Inst.,2,23 E E	110	99	1	sample-checked	
+Nicolini	Inst. 2.3.2	i	Inter rusticorum praediorum	In rusticorum praediorum		219	208	1	eye-checked	
+Nicolini	Inst. 2.3.4	d	Potest etiam in testamento	in medio	Inst.,2,3	338	327	1	sample-checked	
+Nicolini	Inst. 2.3.4	d	Potest etiam testamento	in medio	Inst.,2,3	338	327	1	sample-checked	
+Nicolini	Inst. 2.4	d	Sine testamento vero	in medio	Inst.,2,4	608	597	1	sample-checked	
+Nicolini	Inst. 2.4.1	d	Ne tamen in universum	in fine	lnst,2,4 |	286	275	1	sample-checked	
+Nicolini	Inst. 2.4.2	d	Sed utilitatis causa	in medio	Inst.,2,4	492	481	1	sample-checked	
+Nicolini	Inst. 2.5.1	d	Nec ulli alii ius	in fine	Inst,2,5 f	290	279	1	sample-checked	
+Nicolini	Inst. 2.5.1	i	Minus autem iuris	Minus autem scilicet		276	265	3	re-read	
+Nicolini	Inst. 2.5.2	d	Et convenienter si ad mulierem	in fine	Inst.2,5	102	91	1	sample-checked	
+Nicolini	Inst. 2.5.2	d	Et cum uxore	in medio	Inst.,2,5	102	91	1	sample-checked	
+Nicolini	Inst. 2.5.2	d	Et vix receptum	in principio	Inst.,2,5	122	111	1	sample-checked	
+Nicolini	Inst. 2.5.4	i	Sed et si pecorum	Sed si pecoris		456	445	1	sample-checked	
+Nicolini	Inst. 2.5.6	d	De haereditate autem	in principio	Inst,2,5 ] " I	72	61	1	sample-checked	
+Nicolini	Inst. 2.6	d	Et his modis	in fine	Inst.,2,6 " |	106	95	1	sample-checked	
+Nicolini	Inst. 2.6.1	d	Et ideo constitutionem	in medio	Inst.,2,6	107	96	1	sample-checked	
+Nicolini	Inst. 2.6.1	d	Rursus earum quae	in principio	Inst.,1,8	428	417	1	sample-checked	
+Nicolini	Inst. 2.6.4	d	Quippeeares	in fine	Inst.,2,6 ; .	394	383	1	sample-checked	
+Nicolini	Inst. 2.6.7	d	Abolita est enim	in fine	Inst,2,6	13	2	1	sample-checked	
+Nicolini	Inst. 2.6.9	d	Sed Papinianus scripsit	in principio	Inst.,2,6 i	472	461	1	sample-checked	
+Nicolini	Inst. 2.7.1	d	Donationum autem duo	in principio	Inst.,2,7 [ |	86	75	1	sample-checked	
+Nicolini	Inst. 2.7.2	d	Alia insuper multa	in medio	Inst.,2,7	24	13	1	sample-checked	
+Nicolini	Inst. 2.7.2	d	Et cum vetyo	in medio	Inst.,2,7	102	91	1	sample-checked	
+Nicolini	Inst. 2.7.2	d	Et quum retro	in medio	Inst.,2,7	115	104	1	sample-checked	
+Nicolini	Inst. 2.7.3	d	Sed tamen nomen	in medio	Inst.,2,7	491	480	1	sample-checked	
+Nicolini	Inst. 2.8.2	d	Ideoque si debitor	in medio	Inst.,2,8	187	176	1	sample-checked	
+Nicolini	Inst. 2.8.2	d	Sinautem aliter quam	in medio	Inst.,2,8	607	596	1	sample-checked	
+Nicolini	Inst. 2.9.6	d	Nam legatorum ius	in principio	Inst.2,9 I i :	282	271	1	sample-checked	
+Nicolini	Inst. 3.1.3	i	Sui autem haeredes	Sui auiem etiam ignorantes		616	605	1	eye-checked	
+Nicolini	Inst. 3.1.5	i	Per contrarium autem	Per contrarium evenit		323	312	4	re-read	
+Nicolini	Inst. 3.11.4	i	Yunc enim constitutioni	Tunc constitutioni locum	Inst.,3,12	627	616	1	sample-checked	
+Nicolini	Inst. 3.13	d	Obligatio est iuris	in principio	Inst.,3,14	311	300	1	sample-checked	
+Nicolini	Inst. 3.15.6	i	Conditiones quae ad praesens	Condiciones quae ad praetevitwm	Inst.,3,16	48	37	2	re-read	
+Nicolini	Inst. 3.16.1	d	Duo pluresve rei	in fine	Inst.,3,17	87	76	1	sample-checked	
+Nicolini	Inst. 3.17.1	d	Idem iuris est	in medio	Inst.,5,18	178	167	1	sample-checked	
+Nicolini	Inst. 3.18.2	i	Praetoriae sunt quae	Praetoriae quae a mero	Inst.,3,19	345	334	4	re-read	
+Nicolini	Inst. 3.19.17	i	Si scriptum in instrumento	St scriptum fuent	Inst.,3,20	576	565	2	re-read	
+Nicolini	Inst. 3.19.4	d	Ei vero qui	in fine	Inst.,3,20 | E	92	81	1	sample-checked	
+Nicolini	Inst. 3.23	d	In his autem quae	in medio	Inst.,3,24 |	206	195	1	sample-checked	
+Nicolini	Inst. 3.24.5	i	Conductor autem omnia	Conductor omnia secundum legem	Inst.,3,25	48	37	1	eye-checked	
+Nicolini	Inst. 3.26.2	i	Tua gratia et mandantis	'Tua gratia et mandantis	Inst.,3,27	627	616	1	eye-checked	
+Nicolini	Inst. 3.26.3	i	Aliena autem tantum	Aliena aulem causa	Inst.,3,27	25	14	4	re-read	
+Nicolini	Inst. 3.26.6	i	'Tua tantum gratia	Tua graHa intervenit	Inst.,3,27	627	616	1	eye-checked	
+Nicolini	Inst. 3.29.2	i	Est autem prodita	Est $rodiia stipulatio	Inst.,3,30	100	89	2	re-read	
+Nicolini	Inst. 3.5.2	i	Eos etiam qui	Hos etiam qui		96	85	2	re-read	
+Nicolini	Inst. 3.6.1	d	Quare in primis	in principio	Inst.,3,6	368	357	1	sample-checked	
+Nicolini	Inst. 3.6.2	i	Secundo gradu supra avus	Secundo supra avus		437	426	4	re-read	
+Nicolini	Inst. 3.6.3	i	Tertio gradu supra proavus	Tertio supra proavus	73	622	611	4	re-read	
+Nicolini	Inst. 3.6.5	i	Quinto gradu supra atavus	Quinto supra atavus		394	383	4	re-read	
+Nicolini	Inst. 3.6.6	i	Sexto gradu supra tritavus	Sexto gradu sunt		501	490	4	re-read	
+Nicolini	Inst. 3.7.2	i	Postea vero lege	Postea lege Papia	Inst.,3.8	336	325	3	re-read	
+Nicolini	Inst. 3.8.3	i	Nec interest an testamento	Nec interest testamento	Inst.,3.9 |	288	277	1	eye-checked	
+Nicolini	Inst. 3.9.2	i	Quos autem solus	Quos autem praetor	Inst.,3,10	419	408	4	re-read	
+Nicolini	Inst. 3.9.8	i	Novissime autem permittitur	Novissime enim promittituy	Inst.,3,10	307	296	2	re-read	
+Nicolini	Inst. 4.1.11	i	Interdum quoque furti	Intevdum furti tenetur		222	211	2	re-read	
+Nicolini	Inst. 4.1.2	i	Furtum vel a furvo	Furium autem vel a furvo		143	132	1	sample-checked	
+Nicolini	Inst. 4.1.3	i	Furtorum autem duo	Furtorum autem duo		143	132	1	eye-checked	
+Nicolini	Inst. 4.1.4	d	Oblatum íurtum dicitur	in principio	Ynst,4,r	311	300	1	sample-checked	
+Nicolini	Inst. 4.11.2	i	Sed hodie haec	Sed haec hodie) i	N	466	455	1	eye-checked	
+Nicolini	Inst. 4.12.1	i	Non autem omnes actiones	Non omnes autem actiones	.	298	287	2	re-read	
+Nicolini	Inst. 4.13.5	i	Item si in iu- dicio	Item si $wdicio		247	236	3	re-read	
+Nicolini	Inst. 4.13.6	d	Alioqui ex quam multis	in medio	Inst.,4,13	26	15	1	sample-checked	
+Nicolini	Inst. 4.13.6	d	Alioquin quam ex multis	in medio	Inst.,4,13 |	26	15	1	sample-checked	
+Nicolini	Inst. 4.15.3	d	Interdictum quoque quod	in fine	Inst.4,15	220	209	1	sample-checked	
+Nicolini	Inst. 4.15.3	d	Pro possessore is	in medio	Inst.,4,15	347	336	1	sample-checked	
+Nicolini	Inst. 4.15.5	d	Quin etiam animo De	in medio	Inst.,4,15	393	382	1	sample-checked	
+Nicolini	Inst. 4.15.6	i	Recuperandae possessionis causa	Reciperandae possessionis causa		423	412	2	re-read	
+Nicolini	Inst. 4.16.1	d	Idque eo maxime	in medio	Inst.,4,16	188	177	1	sample-checked	
+Nicolini	Inst. 4.16.1	d	Item actoris quoque	in medio	Inst.,4,16	232	221	1	sample-checked	
+Nicolini	Inst. 4.17.1	i	Ideoque si	Et ideo si noxali		108	97	1	eye-checked	
+Nicolini	Inst. 4.17.1	i	Ideoque si noxali	Et ideo si noxali		188	177	2	re-read	
+Nicolini	Inst. 4.18.5	d	Eadem lege et venefici	in fine	Inst.,4,18	89	78	1	sample-checked	
+Nicolini	Inst. 4.18.5	d	Sicarii autem appellantur	in fine	Inst.,4,18	595	584	1	sample-checked	
+Nicolini	Inst. 4.18.9	i	Item lex Iulia	Lex Iulia peculatus		262	251	3	re-read	
+Nicolini	Inst. 4.2.2	i	Sane in hac actione	In hac actione		431	420	2	re-read	
+Nicolini	Inst. 4.3.11	i	Liberum autem est	Liberum est aulem) m	: | v	264	253	2	re-read	
+Nicolini	Inst. 4.4.9	i	Atrox iniuria existimatur	Atrox iniuria aestimatur		36	25	2	re-read	
+Nicolini	Inst. 4.6.1	d	Nanque agit unusquisque	in principio	Inst.,4,6	285	274	1	sample-checked	
+Nicolini	Inst. 4.6.1	i	Omnium autem actionum	Omnium — actionum — quibus		314	303	2	re-read	
+Nicolini	Inst. 4.6.19	d	Item mista est	in medio	Inst.4,6	237	226	1	sample-checked	
+Nicolini	Inst. 4.6.20	d	Qualis est familiae	in principio	Inst..4,6	363	352	1	sample-checked	
+Nicolini	Inst. 4.6.24	i	Tripli vero agimus	Tripli vero cum quidam		626	615	2	re-read	
+Nicolini	Inst. 4.6.25	i	Quadrupli autem agitur	Quadrupli veluti furti		356	345	4	re-read	
+Nicolini	Inst. 4.6.3	d	Aliae autem sunt	in principio	Inst.,4,6	25	14	1	sample-checked	
+Nicolini	Inst. 4.6.33c	d	Ideo autem plus petere	in medio	Inst.,4,6	186	175	1	sample-checked	
+Nicolini	Inst. 4.6.33d	d	Praeterea si quis	in medio	Inst.,4,6 '	343	332	1	sample-checked	
+Nicolini	Inst. 4.6.34	i	Si minus intentione	Si minus in inlentione		539	528	4	re-read	
+Nicolini	Inst. 4.6.38	i	Sed si quis cum parente	Sed et si quis		458	447	1	sample-checked	
+Nicolini	Inst. 4.6.9	i	De constituta autem	De pecunia autem	1	72	61	3	re-read	
+Nicolini	Inst. 4.7.1	d	Et quia sive cum servis	in medio	Inst.,4,7	114	103	1	sample-checked	
+Nicolini	Inst. 41.4	d	Praeterea poena constituitur	in medio	Inst.,4,1	342	331	1	sample-checked	
+Ochoa	Cod. 1.1.8.8	i	Nos reddentes			109	97	1	sample-checked	
+Ochoa	Cod. 1.14.11	i	Cum de suo			54	42	2	re-read	
+Ochoa	Cod. 1.2.14 in_c	d	Sicut alienatio	in c.		174	162	1	sample-checked	
+Ochoa	Cod. 1.3.18 pr.	i	Parabolani			113	101	1	eye-checked	
+Ochoa	Cod. 1.3.34 pr.	i	Sed dignitas			140	128	1	sample-checked	
+Ochoa	Cod. 1.3.54.5	i	Ut non liceat			182	170	1	eye-checked	Nicolini p. 151 prints “Hoc etiam cognitum” with no vulgate variant
+Ochoa	Cod. 1.36.1 pr.	i	Titulus Lyciarchiae			179	167	1	eye-checked	
+Ochoa	Cod. 1.40.11	i	Mittemus			100	88	1	sample-checked	
+Ochoa	Cod. 1.5.5 pr.	i	Arriani			48	36	2	re-read	
+Ochoa	Cod. 1.51.11	i	Non minus			107	95	1	sample-checked	
+Ochoa	Cod. 1.54.1	i	Mulcta			100	88	1	eye-checked	
+Ochoa	Cod. 1.54.5	i	Mulctarum			100	88	1	eye-checked	
+Ochoa	Cod. 1.7.3 pr.	i	Hi qui sanctam			79	67	2	re-read	
+Ochoa	Cod. 1.9.18 pr.	i	T Hac valitura			77	65	1	sample-checked	
+Ochoa	Cod. 10.1.2	i	Instar rei			89	77	1	sample-checked	
+Ochoa	Cod. 10.32.20	i	Circensium			50	38	1	sample-checked	
+Ochoa	Cod. 10.32.20	i	Cyrenensium			60	48	2	re-read	
+Ochoa	Cod. 10.51.2	i	Cum auriculari			54	42	1	eye-checked	
+Ochoa	Cod. 10.51.4	i	Casus corporis			49	37	2	re-read	
+Ochoa	Cod. 10.64.1	i	Eam quae			65	53	2	re-read	
+Ochoa	Cod. 10.71.1	i	Nulli			110	98	1	sample-checked	
+Ochoa	Cod. 10.72.7	i	Diu minime			62	50	2	re-read	
+Ochoa	Cod. 11.2.3	i	Ab iis qui			42	30	2	re-read	
+Ochoa	Cod. 11.3.3	i	Ii qui fundos			83	71	2	re-read	
+Ochoa	Cod. 11.32.3 pr.	i	Si quae hereditatis			162	150	1	sample-checked	
+Ochoa	Cod. 11.34.1	i	Ii qui			83	71	2	re-read	
+Ochoa	Cod. 11.35.1	i	Fideiussores			74	62	1	eye-checked	
+Ochoa	Cod. 11.43.1 pr.	i	Aquarum			47	35	2	re-read	
+Ochoa	Cod. 11.48.4 pr.	i	Hi penes			79	67	2	re-read	
+Ochoa	Cod. 11.6.4	i	Pro iis quae			120	108	1	eye-checked	
+Ochoa	Cod. 11.66.2 pr.	i	Hi quos			79	67	2	re-read	
+Ochoa	Cod. 11.8.12	i	Ii etiam			83	71	1	sample-checked	
+Ochoa	Cod. 11.8.2	i	Baphii			48	36	2	re-read	
+Ochoa	Cod. 12.19.10 pr.	i	Hac parte			77	65	1	sample-checked	
+Ochoa	Cod. 12.33.5 pr.	i	His quidem			80	68	2	re-read	
+Ochoa	Cod. 12.36.3	i	Erant qui			66	54	2	re-read	
+Ochoa	Cod. 12.37.14	i	Lis scholaribus			83	71	2	re-read	
+Ochoa	Cod. 12.37.16 pr.	i	Iubemus			93	81	1	sample-checked	
+Ochoa	Cod. 12.37.2	i	Vicesimo			184	172	2	re-read	
+Ochoa	Cod. 12.40.1	i	Si quis locuples			165	153	1	sample-checked	
+Ochoa	Cod. 12.40.6	i	Hoc prospectum			80	68	2	re-read	
+Ochoa	Cod. 12.42.3	i	Si quis sine			164	152	1	eye-checked	
+Ochoa	Cod. 12.50.16	i	Iis Vid etiam His Iis tantummodo			83	71	1	sample-checked	
+Ochoa	Cod. 12.51.1 pr.	i	Tractatoriae			179	167	1	eye-checked	
+Ochoa	Cod. 12.59.6	i	In iis			86	74	1	eye-checked	
+Ochoa	Cod. 12.61.1	i	Si quis a			165	153	1	sample-checked	
+Ochoa	Cod. 2.1.1	i	Iisdem			83	71	1	sample-checked	
+Ochoa	Cod. 2.11.8	i	Si furti			154	142	2	re-read	
+Ochoa	Cod. 2.12.14	i	Non eo			107	95	1	sample-checked	
+Ochoa	Cod. 2.4.21	i	Sane in hac			138	126	1	sample-checked	
+Ochoa	Cod. 2.50.7	i	Ea quae			64	52	2	re-read	
+Ochoa	Cod. 3.1.15	i	Hodie post			81	69	1	sample-checked	
+Ochoa	Cod. 3.1.15 in_c	d	Sed hodie	in c.		142	130	1	sample-checked	
+Ochoa	Cod. 3.1.16	i	Si contigerit			149	137	1	eye-checked	
+Ochoa	Cod. 3.12.2	i	Ut in die			182	170	2	re-read	
+Ochoa	Cod. 3.22.1	i	Ea quae a te			64	52	1	sample-checked	
+Ochoa	Cod. 3.28.19	i	Sed si e contrario			143	131	1	sample-checked	
+Ochoa	Cod. 3.28.19	i	Si filiaefamilias Vid Si filiae familias Si filiam			153	141	1	sample-checked	
+Ochoa	Cod. 3.28.6	i	Unde si parens			181	169	1	sample-checked	
+Ochoa	Cod. 3.29.2	i	Si pater			159	147	1	sample-checked	
+Ochoa	Cod. 3.35.2	i	Si legis Aquiliae			157	145	1	sample-checked	
+Ochoa	Cod. 3.35.6	i	De iis quae			60	48	2	re-read	
+Ochoa	Cod. 3.36.24	i	Filius			74	62	1	sample-checked	
+Ochoa	Cod. 3.6.3	i	Momentaneae			100	88	1	sample-checked	
+Ochoa	Cod. 4.1.5	i	Mercalem			99	87	1	sample-checked	
+Ochoa	Cod. 4.10.3	i	Ob causam			111	99	1	eye-checked	
+Ochoa	Cod. 4.11.1 pr.	i	Cum stipulationes			58	46	2	re-read	
+Ochoa	Cod. 4.19.10	i	Neque item			105	93	1	sample-checked	
+Ochoa	Cod. 4.20.19 pr.	i	Si quis ab			167	155	1	sample-checked	
+Ochoa	Cod. 4.20.4	i	Sola temporis			175	163	1	sample-checked	
+Ochoa	Cod. 4.30.10	i	Asseveratio			48	36	2	re-read	
+Ochoa	Cod. 4.32.12	i	Ex praediis			72	60	2	re-read	
+Ochoa	Cod. 4.35.23 pr.	i	Ab Anastasio			42	30	1	sample-checked	
+Ochoa	Cod. 4.36.1 pr.	i	Si servus			169	157	1	sample-checked	
+Ochoa	Cod. 4.5.10 pr.	i	Si quis luravit			164	152	1	sample-checked	
+Ochoa	Cod. 4.51.1	i	Si Patroclus			160	148	1	sample-checked	
+Ochoa	Cod. 4.65.15	i	Si de fundo			150	138	1	sample-checked	
+Ochoa	Cod. 4.65.3	i	Aede quam			45	33	2	re-read	
+Ochoa	Cod. 4.65.4 pr.	i	Ex divi			71	59	2	re-read	
+Ochoa	Cod. 4.65.9	i	Emptorem			66	54	2	re-read	
+Ochoa	Cod. 5.11.5	i	Si pater			159	147	1	sample-checked	
+Ochoa	Cod. 5.12.14	i	Neque mater			105	93	1	eye-checked	
+Ochoa	Cod. 5.12.17	i	Res quas			136	124	1	sample-checked	
+Ochoa	Cod. 5.27.2	i	Nunc liberi			110	98	1	sample-checked	
+Ochoa	Cod. 5.3.16 pr.	i	Si a sponso			146	134	1	sample-checked	
+Ochoa	Cod. 5.3.20.1 in_c	d	Pater	in c.		114	102	1	sample-checked	
+Ochoa	Cod. 5.33.1 pr.	i	Illustribus			84	72	2	eye-checked	
+Ochoa	Cod. 5.34.4	i	Militiae			100	88	1	sample-checked	
+Ochoa	Cod. 5.37.12	i	De hereditatibus			60	48	1	sample-checked	
+Ochoa	Cod. 5.51.3	i	Si curator			150	138	1	sample-checked	
+Ochoa	Cod. 5.62.13	i	Ne senatorum			103	91	2	re-read	
+Ochoa	Cod. 5.9.1 pr.	i	Si filii			153	141	1	sample-checked	
+Ochoa	Cod. 5.9.3 pr.	i	In propter			87	75	2	re-read	
+Ochoa	Cod. 6.15.2	i	Cum priorem			57	45	2	re-read	
+Ochoa	Cod. 6.20.19 pr.	i	Quae tertiae			123	111	1	eye-checked	
+Ochoa	Cod. 6.23.29 pr.	i	T non			68	56	1	sample-checked	
+Ochoa	Cod. 6.27.2	i	Cum servi			58	46	1	sample-checked	
+Ochoa	Cod. 6.30.19 pr.	i	Cum in antiauioribus			56	44	2	re-read	
+Ochoa	Cod. 6.39.3	i	Si Proculiana			161	149	1	eye-checked	
+Ochoa	Cod. 6.50.17	i	Coheredibus			51	39	2	re-read	
+Ochoa	Cod. 6.50.6 pr.	i	In imponenda			86	74	2	re-read	
+Ochoa	Cod. 6.58.6	i	Defunctis			61	49	1	eye-checked	
+Ochoa	Cod. 6.6.8	i	Neque patronae			105	93	2	re-read	
+Ochoa	Cod. 6.60.1 pr.	i	Nisi tempus			106	94	1	sample-checked	
+Ochoa	Cod. 7.14.14	i	T Statui			176	164	1	sample-checked	
+Ochoa	Cod. 7.14.9 pr.	i	A libertina			42	30	1	sample-checked	
+Ochoa	Cod. 7.15.1 pr.	i	Heres			79	67	1	sample-checked	
+Ochoa	Cod. 7.21.1	i	Sive fuerit			175	163	1	sample-checked	
+Ochoa	Cod. 7.27.1	i	Sive fuerit			175	163	1	eye-checked	
+Ochoa	Cod. 7.39.1 pr.	i	Cum asseveres			54	42	1	sample-checked	
+Ochoa	Cod. 7.44.3 pr.	i	Brevissimas			49	37	2	re-read	
+Ochoa	Cod. 7.54.1	i	Is qui bona			91	79	2	re-read	
+Ochoa	Cod. 7.62.1	i	Hi qui ad			79	67	1	sample-checked	
+Ochoa	Cod. 7.62.16	i	Eos etiam			66	54	1	sample-checked	
+Ochoa	Cod. 7.64.1	i	Latam			95	83	1	sample-checked	
+Ochoa	Cod. 8.17.12 pr.	i	Assiduis			48	36	2	re-read	
+Ochoa	Cod. 8.4.10 pr.	i	Non abs re			106	94	1	eye-checked	
+Ochoa	Cod. 8.40.16	i	Liberum			97	85	1	sample-checked	
+Ochoa	Cod. 8.44.5	i	Ex his			71	59	1	eye-checked	
+Ochoa	Cod. 8.47.5	i	Mulierem			101	89	1	eye-checked	
+Ochoa	Cod. 8.53.21	i	Lata			95	83	1	sample-checked	
+Ochoa	Cod. 8.55.4	i	Cum confitearis			54	42	2	re-read	
+Ochoa	Cod. 9.1.21	i	Si liberti			157	145	1	sample-checked	
+Ochoa	Cod. 9.16.3	i	Si quis			163	151	1	sample-checked	
+Ochoa	Cod. 9.2.17	i	Accusationis			43	31	1	eye-checked	
+Ochoa	Cod. 9.2.17 pr.	i	Accusationis			43	31	1	sample-checked	
+Ochoa	Cod. 9.2.2 pr.	i	Si cuidam crimini			149	137	1	eye-checked	
+Ochoa	Cod. 9.41.3	i	Cum cognitionaliter			54	42	2	re-read	
+Ochoa	Cod. 9.47.18 pr.	i	Cum reis			58	46	2	re-read	
+Ochoa	Cod. 9.51.1	i	Cum salutatus			58	46	1	sample-checked	
+Ochoa	Cod. 9.8.6	i	Maiestatis			98	86	2	re-read	
+Ochoa	Cod. 9.9.24	i	Si eius a			152	140	1	sample-checked	
+Ochoa	Cod. 9.9.3	i	Non solum			108	96	1	sample-checked	
+Ochoa	Dig. 1.16.7 pr.	i	Si in aliquam			155	143	2	re-read	
+Ochoa	Dig. 1.18.1	i	Nomen praesidis			227	215	1	eye-checked	
+Ochoa	Dig. 1.18.10	i	De omnibus			60	48	2	re-read	
+Ochoa	Dig. 1.22.5	i	Consiliariis			52	40	2	re-read	
+Ochoa	Dig. 1.3.35	i	Sed ea quae			140	128	1	sample-checked	
+Ochoa	Dig. 1.5.15	i	Arethusa			47	35	2	re-read	
+Ochoa	Dig. 1.7.14	i	Sed et nepos			140	128	2	re-read	
+Ochoa	Dig. 1.7.34	i	Si tibi filius			202	190	1	eye-checked	
+Ochoa	Dig. 10.2.21	i	Idem est			82	70	2	re-read	
+Ochoa	Dig. 10.2.49	i	Qui heres			126	114	1	sample-checked	
+Ochoa	Dig. 11.3.14 pr.	i	Ut enim			181	169	1	sample-checked	
+Ochoa	Dig. 11.5.3	i	Quibus			130	118	1	sample-checked	
+Ochoa	Dig. 11.7.6 pr.	i	Vel quae pater familias			183	171	2	re-read	
+Ochoa	Dig. 11.7.8 pr.	i	Osidius			113	101	1	sample-checked	
+Ochoa	Dig. 11.8.2	i	Vetat lex			184	172	1	eye-checked	
+Ochoa	Dig. 11.8.2	i	Vetat lex regia			225	213	1	eye-checked	
+Ochoa	Dig. 12.1.1 pr.	i	Bene est			49	37	2	re-read	
+Ochoa	Dig. 12.2.11 pr.	i	Sed et si			140	128	1	sample-checked	
+Ochoa	Dig. 12.2.24	i	Quanto magis			124	112	2	re-read	
+Ochoa	Dig. 12.2.28 pr.	i	Duobus reis			64	52	2	re-read	
+Ochoa	Dig. 12.3.3	i	Numismatum			110	98	1	sample-checked	
+Ochoa	Dig. 12.6.17	i	Nam et si			101	89	2	re-read	
+Ochoa	Dig. 12.6.64	i	Si id quod			154	142	2	re-read	
+Ochoa	Dig. 13.1.1	i	In re furtiva			87	75	2	re-read	
+Ochoa	Dig. 13.1.5	i	Ex causa			71	59	2	re-read	
+Ochoa	Dig. 13.3.4	i	Si res			168	156	1	sample-checked	
+Ochoa	Dig. 13.4.6	i	Aut si			48	36	2	re-read	
+Ochoa	Dig. 13.5.13	i	Sed et si			140	128	1	sample-checked	
+Ochoa	Dig. 13.6.13 pr.	i	Si is qui			156	144	1	sample-checked	
+Ochoa	Dig. 13.6.16	i	Ita ut vel fur			91	79	2	re-read	
+Ochoa	Dig. 13.6.6	i	Et alterutro			67	55	1	sample-checked	
+Ochoa	Dig. 13.7.43 pr.	i	Pignori			116	104	1	sample-checked	
+Ochoa	Dig. 13.7.5	i	Idemque iuris			82	70	2	re-read	
+Ochoa	Dig. 14.2.3	i	Cum aut			54	42	1	sample-checked	
+Ochoa	Dig. 14.3.11 pr.	i	Sed et si			140	128	1	sample-checked	
+Ochoa	Dig. 14.3.8	i	Nam pleriaue			102	90	1	sample-checked	
+Ochoa	Dig. 14.4.3 pr.	i	Sed et si			141	129	1	sample-checked	
+Ochoa	Dig. 14.6.17	i	Si filius fam			153	141	1	sample-checked	
+Ochoa	Dig. 15.1.15	i	Et si duo			69	57	2	re-read	
+Ochoa	Dig. 15.1.42	i	In arrogatorem			85	73	1	eye-checked	
+Ochoa	Dig. 15.1.45	i	Et Et ideo			68	56	1	sample-checked	
+Ochoa	Dig. 15.1.6	i	Definitionem			61	49	1	eye-checked	
+Ochoa	Dig. 15.3.11	i	Quod si			133	121	1	sample-checked	
+Ochoa	Dig. 16.1.18	i	Idem est			81	69	2	re-read	
+Ochoa	Dig. 16.2.16 pr.	i	Si cum			150	138	1	sample-checked	
+Ochoa	Dig. 16.2.22	i	Si debebas			150	138	1	eye-checked	
+Ochoa	Dig. 16.3.18	i	Quod tumultus			133	121	1	sample-checked	
+Ochoa	Dig. 17.1.19	i	Servus			146	134	1	sample-checked	
+Ochoa	Dig. 17.2.5 pr.	i	Societas			175	163	1	eye-checked	
+Ochoa	Dig. 18.1.30	i	Sed et ad			140	128	1	sample-checked	
+Ochoa	Dig. 18.4.9	i	Et quid			69	57	1	eye-checked	
+Ochoa	Dig. 19.1.15	i	Funes			75	63	2	re-read	
+Ochoa	Dig. 19.1.3 pr.	i	Datio			60	48	2	re-read	
+Ochoa	Dig. 19.1.45 pr.	i	Idemque Iulianum			82	70	2	re-read	
+Ochoa	Dig. 19.2.18	i	In quo etiam			87	75	2	re-read	
+Ochoa	Dig. 19.2.45 pr.	i	Si tibi domum			170	158	2	re-read	
+Ochoa	Dig. 2.11.6	i	Si quis cum			167	155	1	sample-checked	
+Ochoa	Dig. 2.13.3	i	Ne quisquam			103	91	2	re-read	
+Ochoa	Dig. 2.14.13 pr.	i	Sed si is			144	132	1	sample-checked	
+Ochoa	Dig. 2.14.3	i	Post pignus			117	105	1	sample-checked	
+Ochoa	Dig. 2.14.34	i	Ius autem			94	82	2	re-read	
+Ochoa	Dig. 2.14.40 pr.	i	Tactumeius			178	166	1	sample-checked	
+Ochoa	Dig. 2.14.41	i	Si intra			155	143	1	eye-checked	
+Ochoa	Dig. 20.4.17	i	Qui a debitore			125	113	2	re-read	
+Ochoa	Dig. 21.1.17 pr.	i	Quis sit			131	119	1	sample-checked	
+Ochoa	Dig. 21.2.15 pr.	i	Sed et si			140	128	1	sample-checked	
+Ochoa	Dig. 21.2.2	i	Si in dupla			155	143	1	eye-checked	
+Ochoa	Dig. 22.1.11 pr.	i	Caius Seius			49	37	2	re-read	
+Ochoa	Dig. 22.1.14 pr.	i	Paulus			114	102	1	sample-checked	
+Ochoa	Dig. 22.1.15	i	Neque eorum			105	93	1	sample-checked	
+Ochoa	Dig. 22.1.24 pr.	i	Si quis binas			167	155	1	sample-checked	
+Ochoa	Dig. 22.1.33 pr.	i	Si bene collatae			148	136	1	eye-checked	
+Ochoa	Dig. 22.1.47	i	Paratum			113	101	1	sample-checked	
+Ochoa	Dig. 22.3.13	i	Cum de operis			54	42	1	sample-checked	
+Ochoa	Dig. 22.3.4	i	Emptorem			66	54	2	re-read	
+Ochoa	Dig. 22.4.3	i	Repetita			136	124	1	sample-checked	
+Ochoa	Dig. 22.5.2	i	In testibus			88	76	2	re-read	
+Ochoa	Dig. 23.1.12 pr.	i	Sed ea quae			140	128	1	sample-checked	
+Ochoa	Dig. 23.2.26	i	Reas adulterii			135	123	1	sample-checked	
+Ochoa	Dig. 23.2.41 pr.	i	Stuprum			176	164	1	sample-checked	
+Ochoa	Dig. 23.3.23	i	Quod autem			131	119	1	sample-checked	
+Ochoa	Dig. 23.3.79 pr.	i	Avus nepotis			48	36	2	re-read	
+Ochoa	Dig. 23.4.25	i	Qui de reddenda			125	113	1	sample-checked	
+Ochoa	Dig. 23.4.5 pr.	i	Conveniri			52	40	2	re-read	
+Ochoa	Dig. 24.1.38 pr.	i	Si servus			168	156	1	eye-checked	
+Ochoa	Dig. 24.1.39	i	Vir cum uxori			184	172	2	re-read	
+Ochoa	Dig. 24.1.40	i	Quod adipiscendae			131	119	1	eye-checked	
+Ochoa	Dig. 24.3.1	i	Dotis causa			64	52	2	re-read	
+Ochoa	Dig. 24.3.4	i	Si cum pater			150	138	1	sample-checked	
+Ochoa	Dig. 24.3.45	i	Caius Seius			49	37	2	re-read	
+Ochoa	Dig. 24.3.49 pr.	i	Macula			98	86	1	sample-checked	
+Ochoa	Dig. 24.3.63	i	Et sic desinit			69	57	2	re-read	
+Ochoa	Dig. 25.2.21 pr.	i	Si cum mulier			149	137	1	sample-checked	
+Ochoa	Dig. 26.1.12	i	Cum plerosque			57	45	1	sample-checked	
+Ochoa	Dig. 26.2.6	i	Quod si			133	121	1	sample-checked	
+Ochoa	Dig. 26.2.6	i	Quod si nepotes			242	230	1	eye-checked	
+Ochoa	Dig. 26.3.11 pr.	i	Quidam			130	118	1	sample-checked	
+Ochoa	Dig. 26.5.24	i	Divus Marcus			63	51	2	re-read	
+Ochoa	Dig. 26.7.16	i	Cum quaereretur			57	45	2	re-read	
+Ochoa	Dig. 26.7.2 pr.	i	Sive tutor			175	163	2	re-read	
+Ochoa	Dig. 26.7.34	i	Ad instruendam			44	32	2	re-read	
+Ochoa	Dig. 26.9.4	i	Et si extrinsecus			69	57	2	re-read	
+Ochoa	Dig. 27.1.8 pr.	i	Heres			79	67	1	sample-checked	
+Ochoa	Dig. 27.10.3	i	Cum deliberant			54	42	2	eye-checked	
+Ochoa	Dig. 27.3.1 pr.	i	De omnibus			61	49	1	sample-checked	
+Ochoa	Dig. 27.3.16 pr.	i	Si adhuc cum tutore			242	230	1	eye-checked	
+Ochoa	Dig. 27.7.8	i	Heres			79	67	1	eye-checked	
+Ochoa	Dig. 27.8.7	i	In magistratibus			224	212	1	eye-checked	
+Ochoa	Dig. 28.1.14	i	Qui testamento			233	221	1	eye-checked	
+Ochoa	Dig. 28.1.25	i	Si quis cum			166	154	1	sample-checked	
+Ochoa	Dig. 28.1.5	i	Qua aetate			233	221	1	eye-checked	
+Ochoa	Dig. 28.2.31	i	Cum apud			54	42	1	sample-checked	
+Ochoa	Dig. 28.2.8	i	Si a Primo			146	134	1	sample-checked	
+Ochoa	Dig. 28.3.7	i	Nam si miles			102	90	1	sample-checked	
+Ochoa	Dig. 28.3.8 pr.	i	Certum est			50	38	1	sample-checked	
+Ochoa	Dig. 28.5.11	i	Titius			179	167	1	sample-checked	
+Ochoa	Dig. 28.5.18	i	Quaesitum			123	111	1	sample-checked	
+Ochoa	Dig. 28.5.28	i	Si quis ita			165	153	1	sample-checked	
+Ochoa	Dig. 28.5.42	i	Et hoc Titus			67	55	1	sample-checked	
+Ochoa	Dig. 28.5.5	i	Apud Iulianum			47	35	1	sample-checked	
+Ochoa	Dig. 28.5.6 pr.	i	Sed et si			140	128	1	sample-checked	
+Ochoa	Dig. 29.1.23	i	Idem est			82	70	2	eye-checked	
+Ochoa	Dig. 29.1.8	i	Idem et			82	70	2	re-read	
+Ochoa	Dig. 29.1.8	i	Idem et si			242	230	1	eye-checked	
+Ochoa	Dig. 29.2.14	i	Idem etiam			82	70	2	re-read	
+Ochoa	Dig. 29.2.86 pr.	i	Pantonius			113	101	1	eye-checked	
+Ochoa	Dig. 29.2.90 pr.	i	Per procuratorem			115	103	2	re-read	
+Ochoa	Dig. 29.2.91	i	Si is qui			156	144	1	sample-checked	
+Ochoa	Dig. 29.4.18 pr.	i	Duo heredes			64	52	2	re-read	
+Ochoa	Dig. 29.5.18	i	Ex inofficioso			72	60	2	re-read	
+Ochoa	Dig. 29.5.22	i	Caius Seius			49	37	2	re-read	
+Ochoa	Dig. 29.5.6 pr.	i	Etsi certus			70	58	1	sample-checked	
+Ochoa	Dig. 29.7.13 pr.	i	Illud sine			83	71	2	re-read	
+Ochoa	Dig. 3.3.18	i	Et religionis			69	57	1	eye-checked	
+Ochoa	Dig. 3.3.46 pr.	i	Qui proposi			128	116	1	sample-checked	
+Ochoa	Dig. 3.3.52	i	Aut si			48	36	2	re-read	
+Ochoa	Dig. 3.4.1 pr.	i	Neque societatem			105	93	1	sample-checked	
+Ochoa	Dig. 3.5.18 pr.	i	At qui natura			48	36	2	re-read	
+Ochoa	Dig. 3.5.22	i	Si quis aliena			165	153	2	re-read	
+Ochoa	Dig. 3.5.24	i	Si quis aliena			165	153	2	re-read	
+Ochoa	Dig. 3.5.25	i	Cum affirmes			54	42	1	sample-checked	
+Ochoa	Dig. 33.1.12	i	Caius Seius			49	37	2	re-read	
+Ochoa	Dig. 33.1.15	i	Eum qui			70	58	2	re-read	
+Ochoa	Dig. 33.1.23	i	Cum quaeritur			57	45	1	sample-checked	
+Ochoa	Dig. 33.10.13	i	Numquam			110	98	1	sample-checked	
+Ochoa	Dig. 33.10.4	i	Instrumenti			89	77	1	sample-checked	
+Ochoa	Dig. 33.2.43	i	Multum			101	89	2	re-read	
+Ochoa	Dig. 33.4.5	i	Dote praelegata			64	52	2	eye-checked	
+Ochoa	Dig. 33.6.6	i	Cum vinum heres			59	47	2	re-read	
+Ochoa	Dig. 33.7.17 pr.	i	Pictoris			115	103	1	sample-checked	
+Ochoa	Dig. 33.7.23	i	Cum quaeritur			57	45	1	eye-checked	
+Ochoa	Dig. 33.7.8 pr.	i	Instrumenta			89	77	1	sample-checked	
+Ochoa	Dig. 33.8.3	i	Et si ancilla			69	57	2	re-read	
+Ochoa	Dig. 34.1.13 pr.	i	Caio Seio			49	37	2	re-read	
+Ochoa	Dig. 34.2.5	i	Apud Pamphilum			47	35	2	re-read	
+Ochoa	Dig. 34.2.5	i	Apud Phuphidium			47	35	2	re-read	
+Ochoa	Dig. 34.2.7	i	Si ita			156	144	1	eye-checked	
+Ochoa	Dig. 34.4.19	i	Si adimendo			147	135	1	eye-checked	
+Ochoa	Dig. 34.9.16 pr.	i	Cum secundis			58	46	1	sample-checked	
+Ochoa	Dig. 34.9.19	i	Si scriptis			168	156	1	sample-checked	
+Ochoa	Dig. 35.1.110	i	Si invitis			155	143	1	eye-checked	
+Ochoa	Dig. 35.1.34 pr.	i	Si nominatim			158	146	1	eye-checked	
+Ochoa	Dig. 35.1.6 pr.	i	Mulcta			100	88	1	eye-checked	
+Ochoa	Dig. 35.2.15 pr.	i	Quod de			132	120	1	sample-checked	
+Ochoa	Dig. 35.2.24 pr.	i	Paulus			114	102	1	sample-checked	
+Ochoa	Dig. 35.2.34	i	Iulianus			93	81	1	sample-checked	
+Ochoa	Dig. 35.2.68 pr.	i	Hereditatum			79	67	2	re-read	
+Ochoa	Dig. 35.2.8	i	In lege Falcidia			86	74	1	eye-checked	
+Ochoa	Dig. 35.2.81 pr.	i	Si et ususfructus			152	140	1	sample-checked	
+Ochoa	Dig. 35.2.9 pr.	i	In lege Falcidia			86	74	1	sample-checked	
+Ochoa	Dig. 36.1.35	i	Eum qui			70	58	1	eye-checked	
+Ochoa	Dig. 36.4.1 pr.	i	Cum venter			59	47	1	sample-checked	
+Ochoa	Dig. 36.4.12	i	Municipio			101	89	2	re-read	
+Ochoa	Dig. 36.4.7	i	Cum venter			59	47	1	eye-checked	
+Ochoa	Dig. 37.12.3 pr.	i	Pantonius			113	101	1	sample-checked	
+Ochoa	Dig. 37.14.12	i	Caius Seius			49	37	2	re-read	
+Ochoa	Dig. 37.14.21 pr.	i	Sive libertus			175	163	2	re-read	
+Ochoa	Dig. 37.4.14 pr.	i	Ex duobus			152	140	2	re-read	
+Ochoa	Dig. 37.4.18 pr.	i	Sed sub			144	132	1	sample-checked	
+Ochoa	Dig. 37.7.1 pr.	i	Quamvis			124	112	1	eye-checked	
+Ochoa	Dig. 38.1.32	i	Qui onerandae			127	115	1	sample-checked	
+Ochoa	Dig. 38.1.38 pr.	i	Ea demum			64	52	2	re-read	
+Ochoa	Dig. 38.16.7	i	Vel vivo			183	171	2	re-read	
+Ochoa	Dig. 38.2.20 pr.	i	Si libertus			157	145	1	sample-checked	
+Ochoa	Dig. 38.2.42 pr.	i	Si filius			153	141	1	eye-checked	
+Ochoa	Dig. 39.1.23	i	Si is cui			156	144	1	sample-checked	
+Ochoa	Dig. 39.2.38 pr.	i	Cum emptor			55	43	2	re-read	
+Ochoa	Dig. 39.3.14 pr.	i	Atteius			48	36	2	re-read	
+Ochoa	Dig. 39.4.2	i	Nec licebit			103	91	2	re-read	
+Ochoa	Dig. 39.5.21 pr.	i	Attilius			48	36	1	sample-checked	
+Ochoa	Dig. 39.5.6	i	Quis saxum			131	119	1	eye-checked	
+Ochoa	Dig. 39.6.26	i	Si ii qui			155	143	1	eye-checked	
+Ochoa	Dig. 39.6.26	i	Si ii qui invicem			225	213	1	eye-checked	
+Ochoa	Dig. 4.2.14 pr.	i	Si cum exceptione			150	138	1	sample-checked	
+Ochoa	Dig. 4.3.16	i	Item ait praetor			92	80	2	re-read	
+Ochoa	Dig. 4.3.2	i	Vel a quo			182	170	2	re-read	
+Ochoa	Dig. 4.3.32	i	Filius fam			74	62	1	sample-checked	
+Ochoa	Dig. 4.5.9	i	Et quandoque			68	56	1	eye-checked	
+Ochoa	Dig. 4.6.5 pr.	i	Sed et qui			140	128	1	sample-checked	
+Ochoa	Dig. 4.7.3 pr.	i	Quia etsi			129	117	1	sample-checked	
+Ochoa	Dig. 4.8.10	i	Vel ad alium			182	170	2	re-read	
+Ochoa	Dig. 4.8.16 pr.	i	Aut si			48	36	2	re-read	
+Ochoa	Dig. 4.8.52	i	Si quis iussus			166	154	1	eye-checked	
+Ochoa	Dig. 4.8.9 pr.	i	Sed et si in			141	129	1	sample-checked	
+Ochoa	Dig. 4.9.4 pr.	i	Sed et si ipsi			140	128	2	re-read	
+Ochoa	Dig. 40.1.10	i	Iulianus			94	82	2	re-read	
+Ochoa	Dig. 40.1.23	i	Caius Seius			49	37	2	re-read	
+Ochoa	Dig. 40.10.5	i	Qui ius			127	115	1	sample-checked	
+Ochoa	Dig. 40.11.1	i	Principe			119	107	2	re-read	
+Ochoa	Dig. 40.11.3	i	Quaeris			123	111	1	sample-checked	
+Ochoa	Dig. 40.12.1 pr.	i	Si quidem			163	151	1	sample-checked	
+Ochoa	Dig. 40.12.15	i	Idem est			82	70	2	re-read	
+Ochoa	Dig. 40.13.3	i	His qui			80	68	2	re-read	
+Ochoa	Dig. 40.14.4	i	Haec oratio			78	66	2	re-read	
+Ochoa	Dig. 40.5.15	i	Si quis ex causa			164	152	1	sample-checked	
+Ochoa	Dig. 40.5.35	i	Caetera, Caeteri, Caeteros Vid Cetera, Ceteri, Ceteros Caii Cassii			49	37	1	sample-checked	
+Ochoa	Dig. 40.5.43	i	Fideicommissaria			73	61	2	re-read	
+Ochoa	Dig. 40.5.46 pr.	i	Fideicommissaria			73	61	2	eye-checked	
+Ochoa	Dig. 40.9.19	i	Competit			51	39	2	re-read	
+Ochoa	Dig. 40.9.27 pr.	i	Qui in fraudem			126	114	1	sample-checked	
+Ochoa	Dig. 41.1.2	i	Vel ea quae			182	170	2	re-read	
+Ochoa	Dig. 41.1.26 pr.	i	Sed si ex meis			143	131	1	sample-checked	
+Ochoa	Dig. 41.1.4	i	Nisi sint			106	94	1	sample-checked	
+Ochoa	Dig. 41.2.37	i	Res pignoris			202	190	1	eye-checked	
+Ochoa	Dig. 41.2.7	i	Sed si nolit			202	190	1	eye-checked	
+Ochoa	Dig. 41.3.38	i	Quare ipse			125	113	1	sample-checked	
+Ochoa	Dig. 41.7.3	i	An manumittere			46	34	1	sample-checked	
+Ochoa	Dig. 42.1.59 pr.	i	In sententiis			88	76	2	re-read	
+Ochoa	Dig. 42.4.12	i	Cum legati			56	44	2	re-read	
+Ochoa	Dig. 42.5.2	i	Id est ubi			81	69	2	re-read	
+Ochoa	Dig. 42.5.29	i	Aufidius			48	36	2	re-read	
+Ochoa	Dig. 42.8.18	i	Si pignus			160	148	1	eye-checked	
+Ochoa	Dig. 42.8.6 pr.	i	Qui autem			125	113	1	sample-checked	
+Ochoa	Dig. 42.8.9	i	Qui a debitore			125	113	1	sample-checked	
+Ochoa	Dig. 43.10.1 pr.	i	Aediles			45	33	2	re-read	
+Ochoa	Dig. 43.16.16	i	Interdicto			90	78	2	re-read	
+Ochoa	Dig. 43.16.3 pr.	i	Idem est			82	70	2	re-read	
+Ochoa	Dig. 43.16.5	i	Si re Si rerum			168	156	1	sample-checked	
+Ochoa	Dig. 43.26.5	i	Sed et si manente			230	218	1	eye-checked	
+Ochoa	Dig. 43.8.4	i	In littore			86	74	1	sample-checked	
+Ochoa	Dig. 44.2.21 pr.	i	Si cum testamento			150	138	1	sample-checked	
+Ochoa	Dig. 44.4.11 pr.	i	Procurator			120	108	1	sample-checked	
+Ochoa	Dig. 44.7.4	i	Ex maleficiis			72	60	2	re-read	
+Ochoa	Dig. 45.1.123	i	Si plagii			160	148	1	sample-checked	
+Ochoa	Dig. 45.1.35 pr.	i	Si stipuler ut id			245	233	1	eye-checked	
+Ochoa	Dig. 45.1.63	i	Si quis ita			167	155	1	sample-checked	
+Ochoa	Dig. 45.1.8	i	In iis			86	74	1	sample-checked	
+Ochoa	Dig. 45.3.29	i	Si servus			169	157	1	sample-checked	
+Ochoa	Dig. 46.1.41 pr.	i	Si fideiussores			153	141	1	sample-checked	
+Ochoa	Dig. 46.1.71 pr.	i	Uranius			181	169	1	eye-checked	
+Ochoa	Dig. 46.3.10	i	Quod in diem			132	120	1	sample-checked	
+Ochoa	Dig. 46.3.23	i	Solutionem			176	164	1	eye-checked	
+Ochoa	Dig. 46.3.68	i	Si servus			169	157	1	sample-checked	
+Ochoa	Dig. 46.3.99	i	Creditorem			53	41	1	sample-checked	
+Ochoa	Dig. 46.3.99	i	Debitorem			61	49	2	re-read	
+Ochoa	Dig. 46.3.99	i	Paulus			114	102	1	sample-checked	
+Ochoa	Dig. 46.5.10	i	Si praeses			161	149	1	sample-checked	
+Ochoa	Dig. 46.5.10	i	Valerianus			182	170	1	sample-checked	
+Ochoa	Dig. 46.8.5	i	Non tantum			108	96	1	sample-checked	
+Ochoa	Dig. 46.8.5	i	Paulus			114	102	1	sample-checked	
+Ochoa	Dig. 47.10.10	i	Attentari			48	36	1	sample-checked	
+Ochoa	Dig. 47.10.23	i	Is qui in			91	79	1	sample-checked	
+Ochoa	Dig. 47.18.2	i	In effractores			85	73	1	eye-checked	
+Ochoa	Dig. 47.2.11	i	Is cuius			91	79	1	sample-checked	
+Ochoa	Dig. 47.2.16	i	Nec cum filio			103	91	1	eye-checked	
+Ochoa	Dig. 47.21.3 pr.	i	Agraria			45	33	2	re-read	
+Ochoa	Dig. 47.22.2	i	Qui illicitum			126	114	1	sample-checked	
+Ochoa	Dig. 47.23.1	i	Popularem actionem			230	218	1	eye-checked	
+Ochoa	Dig. 47.6.5	i	Si familia			152	140	1	sample-checked	
+Ochoa	Dig. 48.1.5 pr.	i	Si quis reus			166	154	1	sample-checked	
+Ochoa	Dig. 48.10.16 pr.	i	Instrumentorum			89	77	1	sample-checked	
+Ochoa	Dig. 48.10.16 pr.	i	Paulus			114	102	1	sample-checked	
+Ochoa	Dig. 48.10.24	i	Athales			48	36	2	re-read	
+Ochoa	Dig. 48.15.5	i	Eum qui			71	59	2	re-read	
+Ochoa	Dig. 48.18.17 pr.	i	Extraneo			73	61	2	re-read	
+Ochoa	Dig. 48.18.4	i	De incesto			60	48	1	sample-checked	
+Ochoa	Dig. 48.19.11 pr.	i	Respiciendum			136	124	1	eye-checked	
+Ochoa	Dig. 48.19.17 pr.	i	Quidam			130	118	1	sample-checked	
+Ochoa	Dig. 48.19.3	i	Praegnantis			118	106	1	eye-checked	
+Ochoa	Dig. 48.2.4	i	Qui iudicio			127	115	1	sample-checked	
+Ochoa	Dig. 48.20.1 pr.	i	Supplicii			177	165	1	sample-checked	
+Ochoa	Dig. 48.20.11 pr.	i	Condemnatus			51	39	2	re-read	
+Ochoa	Dig. 48.22.1	i	Capitulum			49	37	2	re-read	
+Ochoa	Dig. 48.22.10	i	Non etiam			107	95	1	sample-checked	
+Ochoa	Dig. 48.22.12	i	A sua civitate			42	30	1	sample-checked	
+Ochoa	Dig. 48.22.13	i	Manumissus			99	87	1	sample-checked	
+Ochoa	Dig. 48.3.11 pr.	i	Non dubium			107	95	1	sample-checked	
+Ochoa	Dig. 48.8.17	i	Si in publico			155	143	1	eye-checked	
+Ochoa	Dig. 49.1.14 pr.	i	Si prolusorio			161	149	2	re-read	
+Ochoa	Dig. 49.14.28	i	Si is qui			156	144	1	sample-checked	
+Ochoa	Dig. 49.14.5 pr.	i	Si procurator			161	149	1	eye-checked	
+Ochoa	Dig. 49.17.10	i	Ex nota			72	60	2	re-read	
+Ochoa	Dig. 49.17.19 pr.	i	Hereditate			79	67	2	re-read	
+Ochoa	Dig. 5.1.11	i	Si a non			146	134	1	sample-checked	
+Ochoa	Dig. 5.1.29	i	Qui prior			127	115	1	sample-checked	
+Ochoa	Dig. 5.2.23 pr.	i	Si proponas			161	149	1	sample-checked	
+Ochoa	Dig. 5.3.36 pr.	i	Si a patre			146	134	1	sample-checked	
+Ochoa	Dig. 50.13.3	i	Medicus			99	87	1	sample-checked	
+Ochoa	Dig. 50.16.12 pr.	i	Si cui ex			149	137	1	sample-checked	
+Ochoa	Dig. 50.16.122	i	Herennius			79	67	2	re-read	
+Ochoa	Dig. 50.16.157 pr.	i	Quantum			124	112	2	re-read	
+Ochoa	Dig. 50.16.233 pr.	i	Si calumnietur			148	136	1	eye-checked	
+Ochoa	Dig. 50.16.4	i	Pecuniae			115	103	1	sample-checked	
+Ochoa	Dig. 50.16.48	i	Qui neque			127	115	1	sample-checked	
+Ochoa	Dig. 50.16.57 pr.	i	Quibus			130	118	1	sample-checked	
+Ochoa	Dig. 50.16.88	i	Tantum			178	166	1	sample-checked	
+Ochoa	Dig. 50.17.107	i	Cum servis			58	46	1	sample-checked	
+Ochoa	Dig. 50.17.15	i	Qui actionem			125	113	1	sample-checked	
+Ochoa	Dig. 50.17.168 pr.	i	Capienda			49	37	2	re-read	
+Ochoa	Dig. 50.17.20	i	Quotiens de regulis			135	123	1	sample-checked	
+Ochoa	Dig. 50.17.29	i	Quod ab			131	119	1	sample-checked	
+Ochoa	Dig. 50.5.10 pr.	i	His oneribus			80	68	2	re-read	
+Ochoa	Dig. 50.8.9	i	Filius familias			74	62	1	eye-checked	
+Ochoa	Dig. 50.9.6	i	Municipali			101	89	2	re-read	
+Ochoa	Dig. 6.1.58	i	Is a quo			90	78	2	re-read	
+Ochoa	Dig. 6.2.16	i	Paulus			114	102	1	sample-checked	
+Ochoa	Dig. 6.2.2	i	Vel donationes			182	170	2	re-read	
+Ochoa	Dig. 7.1.15 pr.	i	Sed et clientes			141	129	1	sample-checked	
+Ochoa	Dig. 7.1.15 pr.	i	Sed et si quid			141	129	1	sample-checked	
+Ochoa	Dig. 7.1.23 pr.	i	Sed et sicuti			141	129	1	sample-checked	
+Ochoa	Dig. 7.1.66	i	Usufructuario			181	169	1	sample-checked	
+Ochoa	Dig. 7.4.12 pr.	i	Si cui balnei			149	137	1	eye-checked	
+Ochoa	Dig. 7.5.3	i	Postquam			117	105	1	sample-checked	
+Ochoa	Dig. 7.8.11	i	Denique			62	50	1	sample-checked	
+Ochoa	Dig. 8.3.12	i	Inter rusticorum			89	77	1	sample-checked	
+Ochoa	Dig. 8.3.29	i	Is qui			91	79	2	re-read	
+Ochoa	Dig. 8.6.11 pr.	i	Si is cui			156	144	1	sample-checked	
+Ochoa	Dig. 8.6.9	i	Si in partem			155	143	1	eye-checked	
+Ochoa	Dig. 9.2.19	i	Sed et si communem			140	128	1	sample-checked	
+Ochoa	Dig. 9.4.12	i	Si bonae			148	136	1	eye-checked	
+Ochoa	Inst. 1.1.2	i	His igitur			80	68	2	re-read	
+Ochoa	Inst. 1.12.10	i	Et quidem			69	57	1	eye-checked	
+Ochoa	Inst. 1.13.5	i	Sed et si			141	129	1	sample-checked	
+Ochoa	Inst. 1.20.7	i	Cum ergo			55	43	2	eye-checked	
+Ochoa	Inst. 1.24.1	i	Sed si ex			144	132	1	sample-checked	
+Ochoa	Inst. 1.25.12	i	Item is			92	80	1	sample-checked	
+Ochoa	Inst. 1.25.13 in_c	d	Cum sit	in c.		58	46	1	sample-checked	
+Ochoa	Inst. 1.25.14	i	Idem in			82	70	2	re-read	
+Ochoa	Inst. 1.25.19	i	Iidem			83	71	1	eye-checked	
+Ochoa	Inst. 1.5.3 in_c	d	Sed quoniam	in c.		143	131	1	sample-checked	
+Ochoa	Inst. 1.9.3 in_c	d	Qui autem	in c.		125	113	1	sample-checked	
+Ochoa	Inst. 2.1.14	i	Apum quoque			47	35	2	eye-checked	Nicolini p. 20 prints the vulgate as “Apium quoque fera”
+Ochoa	Inst. 2.1.15 in_c	d	In iis	in c.		86	74	1	sample-checked	
+Ochoa	Inst. 2.1.22 in_c	d	At insula	in c.		48	36	1	sample-checked	
+Ochoa	Inst. 2.1.27 in_c	d	Sed et si	in c.		141	129	1	sample-checked	
+Ochoa	Inst. 2.1.28 in_c	d	Quod si	in c.		133	121	1	sample-checked	
+Ochoa	Inst. 2.1.28 in_c	d	Sed nec	in c.		142	130	1	sample-checked	
+Ochoa	Inst. 2.1.29 in_c	d	Quod si	in c.		133	121	1	sample-checked	
+Ochoa	Inst. 2.1.36	i	Is vero			91	79	1	eye-checked	
+Ochoa	Inst. 2.1.48	i	Alia sane			45	33	2	re-read	
+Ochoa	Inst. 2.11.2	i	Quinimo			131	119	1	eye-checked	
+Ochoa	Inst. 2.12.3	i	Item surdus			93	81	1	sample-checked	
+Ochoa	Inst. 2.13.5	i	Sed haec quidem			141	129	1	sample-checked	
+Ochoa	Inst. 2.14.12	i	Ii quos			83	71	2	re-read	
+Ochoa	Inst. 2.14.2 in_c	d	Quin etiam	in c.		131	119	1	sample-checked	
+Ochoa	Inst. 2.17.3	i	Sed et si			141	129	1	sample-checked	
+Ochoa	Inst. 2.20.12 in_c	d	Iidem	in c.		83	71	1	sample-checked	
+Ochoa	Inst. 2.20.20 in_c	d	Idem scripserunt	in c.		82	70	1	sample-checked	
+Ochoa	Inst. 2.20.20 in_c	d	Iidem	in c.		83	71	1	sample-checked	
+Ochoa	Inst. 2.20.29	i	Si quis in nomine			165	153	1	sample-checked	
+Ochoa	Inst. 2.5.4	i	Sed si pecorum			144	132	1	eye-checked	
+Ochoa	Inst. 3.1.10	i	At ii qui			48	36	2	re-read	
+Ochoa	Inst. 3.11.4	i	Tunc enim			180	168	1	sample-checked	
+Ochoa	Inst. 3.19.4 in_c	d	Ei vero	in c.		65	53	1	sample-checked	
+Ochoa	Inst. 3.5.2	i	Eos etiam			66	54	1	sample-checked	
+Ochoa	Inst. 4.1.12	i	Ii qui			83	71	2	re-read	
+Ochoa	Inst. 4.11.2	i	Sed hodie			142	130	1	sample-checked	
+Ochoa	Inst. 4.12.1	i	Non autem			106	94	1	eye-checked	
+Ochoa	Inst. 4.13.6	i	Alioqui			46	34	1	eye-checked	Nicolini p. 139 prints “Haec exempli causa” with no vulgate variant
+Ochoa	Inst. 4.17.1	i	Ideoque si			82	70	1	sample-checked	
+Ochoa	Inst. 4.18.9	i	Item lex			92	80	1	sample-checked	
+Ochoa	Inst. 4.3.14 in_c	d	Ex hoc tamen	in c.		71	59	1	sample-checked	
+Ochoa	Inst. 4.3.15	i	At ne plurimi			48	36	2	re-read	
+Ochoa	Inst. 4.6.40	i	Cum eo quoque			55	43	1	sample-checked	
+Ochoa	Inst. 4.6.9	i	De constituta			60	48	1	sample-checked	
+Ochoa	Nov. 1.1.4 in_c	d	Haec quidem	in c.		78	66	1	sample-checked	
+Ochoa	Nov. 101 praef.	i	Perbellae			115	103	1	sample-checked	
+Ochoa	Nov. 101.3 pr.	i	Quominus			134	122	1	sample-checked	
+Ochoa	Nov. 101.3.1	i	Si vero			172	160	1	sample-checked	
+Ochoa	Nov. 101.4 pr.	i	At vero			48	36	2	re-read	
+Ochoa	Nov. 102.2	i	Principio			119	107	1	sample-checked	
+Ochoa	Nov. 102.3	i	Atque haec			48	36	2	re-read	
+Ochoa	Nov. 103.3	i	Quod si			133	121	1	sample-checked	
+Ochoa	Nov. 103.3.1	i	Eruntque			66	54	1	sample-checked	
+Ochoa	Nov. 105.1	i	Quantumcumque			124	112	1	eye-checked	
+Ochoa	Nov. 112.3 pr.	i	Omnem vero			111	99	1	sample-checked	
+Ochoa	Nov. 113.2	i	Super hoc			177	165	1	sample-checked	
+Ochoa	Nov. 115.2	i	Sed hoc			142	130	1	eye-checked	
+Ochoa	Nov. 115.6	i	Ad hoc aliud			44	32	2	re-read	
+Ochoa	Nov. 117.2	i	Ad hoc autem			44	32	2	re-read	
+Ochoa	Nov. 120.6 pr.	i	Et hoc			67	55	1	sample-checked	
+Ochoa	Nov. 120.6.2 in_c	d	Hoc etiam	in c.		80	68	1	sample-checked	
+Ochoa	Nov. 120.9 pr.	i	Ad hoc iubemus			44	32	1	eye-checked	
+Ochoa	Nov. 120.9.1	i	Ad hoc iubemus			44	32	1	sample-checked	
+Ochoa	Nov. 122.1 in_c	d	Nam si quid	in c.		102	90	1	sample-checked	
+Ochoa	Nov. 123.15 in_c	d	Hoc autem	in c.		80	68	1	sample-checked	
+Ochoa	Nov. 123.37	i	Sed et hoc			141	129	1	sample-checked	
+Ochoa	Nov. 128.20	i	Ad haec prohibemus			43	31	2	re-read	
+Ochoa	Nov. 128.22	i	Ad hoc iubemus			44	32	2	re-read	
+Ochoa	Nov. 128.4	i	Hoc autem			80	68	2	re-read	
+Ochoa	Nov. 128.7	i	Sin autem			175	163	1	eye-checked	
+Ochoa	Nov. 13 epil.	i	Cognoscentes			51	39	1	sample-checked	
+Ochoa	Nov. 13.1.1	i	Quoniam			134	122	1	sample-checked	
+Ochoa	Nov. 13.2	i	Quoniam			134	122	1	sample-checked	
+Ochoa	Nov. 13.3 pr.	i	Principio			119	107	1	sample-checked	
+Ochoa	Nov. 13.3.1	i	Unde oportet			181	169	1	sample-checked	
+Ochoa	Nov. 13.4 pr.	i	Habemus			76	64	1	sample-checked	
+Ochoa	Nov. 13.5	i	Erunt			66	54	2	re-read	
+Ochoa	Nov. 13.6 pr.	i	Sed ha			141	129	1	sample-checked	
+Ochoa	Nov. 130 praef.	i	Praecipuam			118	106	1	sample-checked	
+Ochoa	Nov. 130.1	i	Inde adeo			88	76	1	eye-checked	
+Ochoa	Nov. 130.2	i	Eas etiam			65	53	2	re-read	
+Ochoa	Nov. 130.3	i	Qui vero			129	117	1	sample-checked	
+Ochoa	Nov. 130.4	i	Sed et hoc			141	129	1	sample-checked	
+Ochoa	Nov. 130.7	i	Porro			117	105	1	sample-checked	
+Ochoa	Nov. 130.8	i	Haec autem			77	65	1	sample-checked	
+Ochoa	Nov. 130.9	i	Sancimus			138	126	1	sample-checked	
+Ochoa	Nov. 133 epil.	i	Quae igitur			122	110	1	sample-checked	
+Ochoa	Nov. 133.1	i	Cum vero			59	47	2	re-read	
+Ochoa	Nov. 133.5 pr.	i	Enimvero			66	54	2	re-read	
+Ochoa	Nov. 133.5.1	i	Certe			50	38	1	sample-checked	
+Ochoa	Nov. 134 praef.	i	Quaecumque			123	111	1	sample-checked	
+Ochoa	Nov. 134.2 in_c	d	Si vero contra	in c.		174	162	1	sample-checked	
+Ochoa	Nov. 134.2 in_c	d	Super hoc	in c.		177	165	1	sample-checked	
+Ochoa	Nov. 134.3.1 in_c	d	Appellationes	in c.		47	35	1	sample-checked	
+Ochoa	Nov. 14 in_c/pf	d	Hoc igitur	in c.		80	68	1	sample-checked	
+Ochoa	Nov. 140 epil.	i	Proinde			120	108	1	sample-checked	
+Ochoa	Nov. 140 praef.	i	Nihil in			106	94	1	sample-checked	
+Ochoa	Nov. 140.1 pr.	i	Quam itaque			124	112	2	re-read	
+Ochoa	Nov. 140.1.1	i	Ceterum			50	38	1	sample-checked	
+Ochoa	Nov. 143 in_c/pf	d	Quia enim	in c.		129	117	1	sample-checked	
+Ochoa	Nov. 145 praef.	i	Tametsi			178	166	1	sample-checked	
+Ochoa	Nov. 145.1	i	Haec cum multoties			77	65	1	sample-checked	
+Ochoa	Nov. 146 praef.	i	Aequum sane			45	33	1	eye-checked	
+Ochoa	Nov. 146.1.2	i	Quae vero			123	111	1	sample-checked	
+Ochoa	Nov. 146.2	i	Certe			50	38	1	sample-checked	
+Ochoa	Nov. 146.3	i	In votis			88	76	2	re-read	
+Ochoa	Nov. 147 praef.	i	Tametsi			178	166	1	sample-checked	
+Ochoa	Nov. 147.1	i	Huius rei			81	69	1	sample-checked	
+Ochoa	Nov. 147.2	i	Haec autem			77	65	1	sample-checked	
+Ochoa	Nov. 16 epil.	i	Tua tantum			179	167	1	sample-checked	
+Ochoa	Nov. 160 praef.	i	Aristocrates			47	35	1	sample-checked	
+Ochoa	Nov. 161.2	i	Atque ut			48	36	2	re-read	
+Ochoa	Nov. 17.17	i	Haec enim			77	65	1	sample-checked	
+Ochoa	Nov. 2.1	i	Prospeximus			121	109	1	eye-checked	
+Ochoa	Nov. 2.3 in_c	d	Sin autem	in c.		175	163	1	sample-checked	
+Ochoa	Nov. 21.2	i	Hoc unum			81	69	1	sample-checked	
+Ochoa	Nov. 21.2	i	Quapropter			124	112	2	re-read	
+Ochoa	Nov. 22.38	i	Eiusdem quoque			65	53	2	re-read	
+Ochoa	Nov. 22.43	i	Quae vero			123	111	1	sample-checked	
+Ochoa	Nov. 22.44.3	i	Sed siquidem			144	132	1	sample-checked	
+Ochoa	Nov. 22.46.3	i	Sed et in aliis			140	128	1	sample-checked	
+Ochoa	Nov. 23.2	i	Ad haec sancimus			43	31	2	re-read	
+Ochoa	Nov. 24 praef.	i	Numquam			110	98	1	sample-checked	
+Ochoa	Nov. 24.1	i	Haec nos			78	66	2	re-read	
+Ochoa	Nov. 24.3	i	Porro			117	105	1	sample-checked	
+Ochoa	Nov. 24.5	i	Quoniam			134	122	1	sample-checked	
+Ochoa	Nov. 24.6.1	i	Hanc sane			78	66	1	eye-checked	
+Ochoa	Nov. 25 praef.	i	Cum ad prima			53	41	1	sample-checked	
+Ochoa	Nov. 25.1	i	Quoniam			134	122	1	sample-checked	
+Ochoa	Nov. 25.2.1	i	Quibus			130	118	1	sample-checked	
+Ochoa	Nov. 25.3	i	Sed neque			142	130	1	sample-checked	
+Ochoa	Nov. 25.4.1	i	Deinde neque			62	50	1	eye-checked	
+Ochoa	Nov. 25.5 pr.	i	Scire			139	127	1	sample-checked	
+Ochoa	Nov. 25.5.1	i	Et publicorum			68	56	1	eye-checked	
+Ochoa	Nov. 25.5.3	i	Unde et			181	169	1	sample-checked	
+Ochoa	Nov. 26.2	i	Ideoque			82	70	2	re-read	
+Ochoa	Nov. 26.2.1	i	Ceterum			50	38	1	sample-checked	
+Ochoa	Nov. 26.2.2	i	Publicorum			121	109	1	sample-checked	
+Ochoa	Nov. 26.3 pr.	i	Curae autem			59	47	2	re-read	
+Ochoa	Nov. 26.4 pr.	i	Curabit			59	47	2	re-read	
+Ochoa	Nov. 26.4.2	i	Consularibus			52	40	1	eye-checked	
+Ochoa	Nov. 26.5 pr.	i	Haec etiam			77	65	1	sample-checked	
+Ochoa	Nov. 26.5.1	i	Subicietur			177	165	1	sample-checked	
+Ochoa	Nov. 27.1	i	Idemque hoc			82	70	2	re-read	
+Ochoa	Nov. 28 praef.	i	Quod pulchre			132	120	1	sample-checked	
+Ochoa	Nov. 28.1	i	Sed ad ista			139	127	1	sample-checked	
+Ochoa	Nov. 28.4.2	i	Harum nos			78	66	1	eye-checked	
+Ochoa	Nov. 28.6	i	Consimiliter			52	40	2	re-read	
+Ochoa	Nov. 28.7	i	Haec nos			78	66	1	sample-checked	
+Ochoa	Nov. 28.8	i	Porro			117	105	1	sample-checked	
+Ochoa	Nov. 29 epil.	i	Haec igitur			78	66	1	sample-checked	
+Ochoa	Nov. 29.1	i	Hanc sane			78	66	1	eye-checked	
+Ochoa	Nov. 29.2	i	Enimvero			66	54	1	sample-checked	
+Ochoa	Nov. 29.5 pr.	i	Ad haec			44	32	1	sample-checked	
+Ochoa	Nov. 29.5.1	i	Ipsa sane			90	78	1	sample-checked	
+Ochoa	Nov. 30 praef.	i	Quam amplum			124	112	1	sample-checked	
+Ochoa	Nov. 30.1 pr.	i	Hanc sane			78	66	2	re-read	
+Ochoa	Nov. 30.1.1	i	Ac cum aliis			43	31	1	sample-checked	
+Ochoa	Nov. 30.10	i	Porro			117	105	1	sample-checked	
+Ochoa	Nov. 30.11.1	i	Subicietur			177	165	1	sample-checked	
+Ochoa	Nov. 30.11.2	i	Et subditis			69	57	1	eye-checked	
+Ochoa	Nov. 30.2	i	Curatorum			59	47	2	re-read	
+Ochoa	Nov. 30.3	i	Porro			117	105	1	sample-checked	
+Ochoa	Nov. 30.4	i	Quoniam			134	122	1	sample-checked	
+Ochoa	Nov. 30.5.1	i	Sed cum			139	127	1	sample-checked	
+Ochoa	Nov. 30.6 pr.	i	His igitur			80	68	1	sample-checked	
+Ochoa	Nov. 30.6.2	i	T Sed et annonas			141	129	1	sample-checked	
+Ochoa	Nov. 30.7 pr.	i	Sane Tamiacae			138	126	1	sample-checked	
+Ochoa	Nov. 30.7.1	i	Sed et ipsam			141	129	1	sample-checked	
+Ochoa	Nov. 30.7.2	i	At vero			48	36	1	sample-checked	
+Ochoa	Nov. 30.7.3	i	Sed et cursum			141	129	1	sample-checked	
+Ochoa	Nov. 30.9 pr.	i	Neque amplius			105	93	1	sample-checked	
+Ochoa	Nov. 30.9.1	i	Quae ipsum			123	111	1	sample-checked	
+Ochoa	Nov. 31 praef.	i	Perperam			115	103	1	sample-checked	
+Ochoa	Nov. 31.1 pr.	i	Unde quattuor			181	169	1	sample-checked	
+Ochoa	Nov. 31.1.1	i	Secundum			139	127	1	eye-checked	
+Ochoa	Nov. 31.1.3	i	Constituimus			52	40	1	sample-checked	
+Ochoa	Nov. 31.2	i	His ita			80	68	2	re-read	
+Ochoa	Nov. 31.2.1	i	Quae vero			123	111	1	sample-checked	
+Ochoa	Nov. 33 in_c	d	Ut ergo	in c.		181	169	1	sample-checked	
+Ochoa	Nov. 38 praef.	i	Ac neque			43	31	1	sample-checked	
+Ochoa	Nov. 38 praef.	i	Qui nobis			127	115	1	sample-checked	
+Ochoa	Nov. 38.1	i	Si post hanc			161	149	1	sample-checked	
+Ochoa	Nov. 38.2 pr.	i	Si vero et			172	160	1	sample-checked	
+Ochoa	Nov. 38.2.1	i	Insuper			89	77	1	sample-checked	
+Ochoa	Nov. 38.3	i	Enimvero			66	54	2	re-read	
+Ochoa	Nov. 38.5	i	Si vero tam			172	160	1	sample-checked	
+Ochoa	Nov. 38.6	i	Ad haec			44	32	2	re-read	
+Ochoa	Nov. 40.1.1	i	Ita tamen			91	79	1	sample-checked	
+Ochoa	Nov. 42 epil.	i	Custodiat			60	48	1	sample-checked	
+Ochoa	Nov. 42.1.1	i	Nec utique			104	92	1	sample-checked	
+Ochoa	Nov. 42.1.2	i	Sit itaque			175	163	1	eye-checked	
+Ochoa	Nov. 42.2	i	Sed nec			142	130	1	sample-checked	
+Ochoa	Nov. 42.3.3	i	Haec pro			78	66	1	eye-checked	
+Ochoa	Nov. 43 epil.	i	Quae igitur			122	110	1	sample-checked	
+Ochoa	Nov. 43.1 pr.	i	Ceterae			50	38	1	sample-checked	
+Ochoa	Nov. 43.1.3	i	Haec nos			78	66	1	eye-checked	
+Ochoa	Nov. 44.1.1	i	Ut ergo			181	169	1	sample-checked	
+Ochoa	Nov. 45 praef.	i	Retulit nuper			137	125	1	sample-checked	
+Ochoa	Nov. 45.1	i	Enimvero			66	54	2	re-read	
+Ochoa	Nov. 46 in_c/pf	d	Quo circa	in c.		131	119	1	sample-checked	
+Ochoa	Nov. 46 praef.	i	Quo circa			131	119	1	sample-checked	
+Ochoa	Nov. 50.2	i	Ceterum			50	38	1	sample-checked	
+Ochoa	Nov. 56 praef.	i	Plurimas			116	104	1	sample-checked	
+Ochoa	Nov. 59 epil.	i	Quae igitur			122	110	1	sample-checked	
+Ochoa	Nov. 59 praef.	i	Si quidquid			163	151	1	sample-checked	
+Ochoa	Nov. 59.1	i	Inde adeo			88	76	1	sample-checked	
+Ochoa	Nov. 59.2	i	Eas igitur			65	53	2	re-read	
+Ochoa	Nov. 59.4 pr.	i	Si vero			172	160	1	sample-checked	
+Ochoa	Nov. 59.5	i	Dentur			62	50	2	re-read	
+Ochoa	Nov. 59.6	i	Haec autem			77	65	1	sample-checked	
+Ochoa	Nov. 59.7	i	Haec nos			78	66	2	re-read	
+Ochoa	Nov. 6.1.2	i	Neque enim			105	93	1	sample-checked	
+Ochoa	Nov. 6.3	i	Non autem			106	94	1	sample-checked	
+Ochoa	Nov. 60 praef.	i	Qui varietatem			129	117	1	eye-checked	
+Ochoa	Nov. 60.2.2	i	Sed hoc quidem			142	130	1	sample-checked	
+Ochoa	Nov. 61.1.3 in_c	d	Et Et	in c.		68	56	1	sample-checked	
+Ochoa	Nov. 62 praef.	i	Ante de his			47	35	1	sample-checked	
+Ochoa	Nov. 64.2	i	Si quis vero			165	153	1	sample-checked	
+Ochoa	Nov. 66.1.3	i	Quia vero			129	117	1	sample-checked	
+Ochoa	Nov. 68 praef.	i	Scimus			139	127	1	sample-checked	
+Ochoa	Nov. 68.1 pr.	i	Ipsam nos			90	78	2	re-read	
+Ochoa	Nov. 68.1.1	i	Haec itaque			78	66	1	sample-checked	
+Ochoa	Nov. 7 epil.	i	Haec omnino			78	66	1	sample-checked	
+Ochoa	Nov. 7 in_c/pf	d	Ad hoc autem	in c.		44	32	1	sample-checked	
+Ochoa	Nov. 7.7 pr.	i	Si vero in			172	160	1	sample-checked	
+Ochoa	Nov. 72.1 in_c	d	Hac itaque	in c.		77	65	1	sample-checked	
+Ochoa	Nov. 73.5	i	Sed et si			140	128	1	sample-checked	
+Ochoa	Nov. 73.7.2 in_c	d	Si vero nullus	in c.		172	160	1	sample-checked	
+Ochoa	Nov. 73.7.3	i	Si vero nihil			172	160	1	eye-checked	
+Ochoa	Nov. 73.8.1 in_c	d	Ut autem	in c.		181	169	1	sample-checked	
+Ochoa	Nov. 78.4.1	i	Hoc similiter			81	69	1	sample-checked	
+Ochoa	Nov. 79 in_c/ep	d	Scriptum	in c.		139	127	1	sample-checked	
+Ochoa	Nov. 79.3	i	Sciant igitur			138	126	1	eye-checked	
+Ochoa	Nov. 8.1 pr.	i	Haec autem			77	65	1	sample-checked	
+Ochoa	Nov. 8.11	i	Itaque			92	80	2	re-read	
+Ochoa	Nov. 8.13 in_c	d	Oportebit	in c.		112	100	1	sample-checked	
+Ochoa	Nov. 80 praef.	i	Cum Dei auxilio			54	42	1	sample-checked	
+Ochoa	Nov. 829 in_c	d	Hoc autem	in c.		80	68	1	sample-checked	
+Ochoa	Nov. 87 praef.	i	Ne quid			102	90	1	eye-checked	
+Ochoa	Nov. 87.1	i	Et quamquam			68	56	1	eye-checked	
+Ochoa	Nov. 88.2.1	i	Et propterea			68	56	1	eye-checked	
+Ochoa	Nov. 89.3 in_c	d	Cum semel	in c.		58	46	1	sample-checked	
+Ochoa	Nov. 89.8 in_c	d	Si quis igitur	in c.		166	154	1	sample-checked	
+Ochoa	Nov. 90.9	i	Et hic vero			67	55	1	sample-checked	
+Ochoa	Nov. 91.5 in_c	d	Hoc autem	in c.		80	68	1	sample-checked	
+Ochoa	Nov. 99.1.1	i	Sin gutem			175	163	1	sample-checked	

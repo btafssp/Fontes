@@ -1,5 +1,6 @@
 body{margin:0;padding:0;background:#f4f3f0;font-family:Georgia,"Times New Roman",serif;font-size:15px;line-height:1.35;color:#111}
 h1{padding:1rem 1rem .3rem;margin:0;font-size:1.6em}
+#version{margin:0 1rem .5rem;font-size:.85em;color:#555}
 #topnav{padding:0 1rem .5rem;font-size:.92em;color:#444}
 #topnav a{margin-right:1.15em}
 #bar{position:sticky;top:0;z-index:5;background:#fff;padding:.5em 1rem;border-bottom:1px solid #ccc;display:flex;flex-wrap:wrap;gap:.5em;align-items:center}

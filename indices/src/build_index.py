@@ -15,6 +15,7 @@ Layout (see README.md):
     vulgate/   Donahue and Kuttner source tables, build_vulgate.py (writes data/vulgate.json)
 """
 import argparse
+import datetime
 import hashlib
 import json
 import os
@@ -70,10 +71,32 @@ def slots():
         "IT": load("intratext-links.json"),
         "RX": load("reno-incipits.json"),
         "AU": load("authenticae.json"),
+        "VI": load("vulgate-incipits.json")["p"],
     }
 
 
-def build():
+DATE_RE = re.compile(rb'data-built="(\d{4}-\d{2}-\d{2})"')
+
+
+def version():
+    v = read_text(HERE / "VERSION").strip()
+    if not re.fullmatch(r"\d+\.\d+\.\d+(-[a-z]+)?", v):
+        raise SystemExit("VERSION must look like 0.3.0-beta, not %r" % v)
+    return v
+
+
+def page_date(path):
+    """The "Last updated" date in an existing page, or None."""
+    if not path.exists():
+        return None
+    m = DATE_RE.search(path.read_bytes())
+    return m.group(1).decode() if m else None
+
+
+def build(built_on=None):
+    built_on = built_on or os.environ.get("BUILD_DATE") or datetime.date.today().isoformat()
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", built_on):
+        raise SystemExit("build date must be YYYY-MM-DD, not %r" % built_on)
     data = {k: dumps(v) for k, v in slots().items()}
     text = {
         "STATS": read_text(HERE / "text" / "stats.html"),
@@ -86,6 +109,8 @@ def build():
     parts = dict(text)
     parts["CSS"] = read_text(HERE / "template" / "style.css")
     parts["APP"] = app
+    parts["VERSION"] = version()
+    parts["BUILT"] = built_on
     page = fill(read_text(HERE / "template" / "page.html"), parts)
     return page.encode("utf-8")
 
@@ -116,7 +141,12 @@ def main(argv=None):
     args = ap.parse_args(argv)
 
     page = INDICES / PAGE_NAME
-    built = build()
+    out = Path(args.out) if args.out else page
+    # The date changes only when the content does: rebuild with the date already in the page first.
+    old = page_date(page if args.check else out)
+    built = build(old) if old else build()
+    if not args.check and not (out.exists() and out.read_bytes() == built):
+        built = build()
     digest = hashlib.sha256(built).hexdigest()
     if args.sha256:
         print("%d bytes  sha256 %s" % (len(built), digest))
@@ -126,7 +156,6 @@ def main(argv=None):
         print("%s: %s (%d bytes built, %d bytes on disk, sha256 %s)"
               % (page.name, "identical" if same else "DIFFERENT", len(built), len(current), digest))
         return 0 if same else 1
-    out = Path(args.out) if args.out else page
     if out.exists() and out.read_bytes() == built:
         print("unchanged: %s (%d bytes, sha256 %s)" % (out.name, len(built), digest))
         return 0

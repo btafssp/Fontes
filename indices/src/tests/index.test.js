@@ -433,7 +433,7 @@ section("show-more");
   page.clickRes({ id: "moreInc" }); page.setColl("civil"); eq(countOf(/class="inc"/g) <= 80, true, "changing the collection resets to 80");
   page.setColl("");
   page.type("de");
-  eq(info(), "1260 titles (first 80 shown); 3566 incipits (first 80 shown)", "'de' first page");
+  eq(info(), "1260 titles (first 80 shown); 3580 incipits (first 80 shown)", "'de' first page (vulgate incipits are searchable too)");
   check(/Show more titles \(1180 remaining\)/.test(res()), "Show more titles (1180 remaining)");
   eq(countOf(/<div class="g">/g), 80, "80 title groups shown");
   page.clickRes({ id: "moreTit" });
@@ -795,7 +795,7 @@ section("build");
 section("authenticae");
 {
   const AU = G("AU"), findAuth = G("findAuth"), auHTML = G("auHTML");
-  eq(AU.length, 223, "223 Authenticae");
+  eq(G("AU").length, 223, "223 Authenticae");
   eq(readData("authenticae.json").length, 223, "data/authenticae.json records");
   check(AU.every((r, i) => r[0] === i + 1), "Krueger's order (seq 1..223)");
   const firstInc = (q) => { const h = findAuth(q, ""); return h.length ? AU[h[0]][3] : null; };
@@ -883,6 +883,7 @@ section("appendix");
   for (const k of ["App. 6", "App. 7", "App. 9"]) check(!(k in places), k + " has no title (Schoell-Kroll print no rubric)");
   const appInc = CIV.filter((r) => /^App\. /.test(r[2])).map((r) => r[2]);
   for (const k of ["App. 6", "App. 7.1", "App. 9"]) check(appInc.includes(k), k + " incipit is indexed");
+  const vul = readData("vulgate.json");
   const about = html.match(/<section id="about"[\s\S]*?<\/section>/)[0];
   const gaps = about.slice(about.indexOf("<h3>Known gaps</h3>"), about.indexOf("<h3>Wishlist</h3>"));
   const wish = about.slice(about.indexOf("<h3>Wishlist</h3>"));
@@ -1128,6 +1129,149 @@ section("spelling");
   check(findInc("nihil", "").length === findInc("nichil", "").length && findInc("nihil", "").length > 100, "'nihil' and 'nichil' find the same incipits");
   // the page has no highlighting of matched text, so none can be lost
   check(!/<mark|class="hl"/.test(html), "the page does not highlight matches (nothing to preserve)");
+}
+
+// vulgate incipits (Nicolini 1970, Ochoa 1965): data/vulgate-incipits.json, built from vulgate-incipits/vulgate-incipits.tsv
+{
+  section("vulgate incipits");
+  { const src = html.match(/<li id="src-krueger-auth">[\s\S]*?<\/li>/); check(!!src && src[0].includes("Krueger’s Addenda (CIC II, 1914, pp. 514–516) were read; none alters a title, inscription, incipit or lex number."), "Sources: the Krueger item states that the Addenda were read"); }
+  const VI = G("VI");
+  const civLoci = new Set(CIV.map((e) => e[2]));
+  const keys = Object.keys(VI);
+  check(keys.length > 1400, "vulgate incipits attached to " + keys.length + " loci");
+  check(keys.every((k) => civLoci.has(k)), "every vulgate-incipit locus is a Grenoble incipit locus");
+  const recs = keys.flatMap((k) => VI[k]);
+  check(recs.every((x) => (x[0] === "i" || x[0] === "d") && x[1] && /^(Nicolini|Ochoa) p\. \d+$/.test(x[2])), "each reading has kind, text and a cite 'Nicolini p. N' / 'Ochoa p. N'");
+  check(recs.every((x) => x[3].startsWith(x[2] + ";") && /(two readings of the page image agree|rests on the sample check|checked by eye on the page image)$/.test(x[3])), "each tooltip gives the source, page and verification status");
+  check(recs.every((x) => !/[0-9|*^]/.test(x[1])), "no digits or OCR marks in a reading");
+  check(!keys.some((k) => /^Nov\./.test(k) && VI[k].some((x) => x[2].startsWith("Nicolini"))), "Nicolini gives no Novels");
+  // tsv rows are the source; every shown row comes from it
+  const tsv = fs.readFileSync(path.join(SRC, "vulgate-incipits", "vulgate-incipits.tsv"), "utf8").split("\n").filter((l) => l && !l.startsWith("#")).slice(1);
+  check(tsv.length >= recs.length, "the source table holds every shown reading (" + tsv.length + " rows, " + recs.length + " shown)");
+  const left = fs.readFileSync(path.join(SRC, "vulgate-incipits", "left-out.tsv"), "utf8").split("\n").filter((l) => l && !l.startsWith("#")).slice(1).map((l) => l.split("\t"));
+  const rows = tsv.map((l) => l.split("\t"));
+  const shown = new Set(recs.map((x) => fold(x[1])));
+  check(!fs.existsSync(path.join(SRC, "vulgate-incipits", "pending.tsv")), "no pending readings remain: every doubtful reading was checked on the page image");
+  check(left.length > 0 && left.every((r) => r[9] === "left out" && r[10] && r[10].length > 10), "each left-out reading is marked 'left out' and gives its reason");
+  check(rows.every((r) => ["eye-checked", "re-read", "sample-checked"].includes(r[9])), "each source row has status eye-checked, re-read or sample-checked");
+  check(rows.filter((r) => r[9] === "eye-checked").length > 300, "the eye-checked readings are in the source table");
+  // Ochoa-Nicolini conflicts: both books' readings appear, each attributed to its book and page
+  const viAt = (loc) => VI[loc] || [];
+  check(viAt("Inst. 2.1.14").some((x) => x[1] === "Apum quoque" && x[2] === "Ochoa p. 35") && viAt("Inst. 2.1.14").some((x) => x[1] === "Apium quoque fera" && x[2] === "Nicolini p. 20"), "Inst. 2.1.14: Ochoa p. 35 and Nicolini p. 20 both shown");
+  check(viAt("Inst. 4.13.6").some((x) => x[1] === "Alioqui" && x[2] === "Ochoa p. 34" && x[3].includes("Nicolini p. 139")), "Inst. 4.13.6: Ochoa's reading names what Nicolini p. 139 prints");
+  check(viAt("Cod. 1.3.54.5").some((x) => x[1] === "Ut non liceat" && x[2] === "Ochoa p. 170" && x[3].includes("Nicolini p. 151")), "Cod. 1.3.54.5: Ochoa's reading names what Nicolini p. 151 prints");
+  check(viAt("Inst. 2.5.4").some((x) => x[1] === "Sed si pecorum" && x[2] === "Ochoa p. 132") && !viAt("Inst. 2.5.5").some((x) => x[1] === "Sed si pecorum"), "Ochoa's 'Sed si pecorum' sits at Inst. 2.5.4, as printed");
+  check(!viAt("Inst. 4.18.10").some((x) => x[1] === "Est inter publica"), "Inst. 4.18.10: the critical reading is not shown as the vulgate");
+  // examples checked on the page images (stage 1 sample)
+  const hitAt = (q, loc) => findInc(q, "").find((h) => h[2][0] === loc);
+  const ex = [["Sed causa cognita", "Dig. 48.18.1.25", "Causaque cognita habenda"], ["Contumacia omnis militis", "Dig. 49.16.6.2", "Contumacia omnis adversus ducem"], ["Igitur hac in perpetuum", "Cod. 4.26.13.1", "Igitur in perpetuum"], ["Et praedicta quidem", "Inst. 2.10.2", "Sed praedicta quidem"], ["Haec nos", "Nov. 43.1.3", "Haec omnia prohibentes"], ["Mulcta", "Cod. 1.54.1", "Multa damnum"]];
+  for (const [v, loc, g] of ex) {
+    const h = hitAt(v, loc);
+    check(!!h, "vulgate '" + v + "' finds " + loc);
+    if (h) { const s = incHTML(h); check(s.includes("vulg. <i>" + v) && s.includes(g) && /class="var vg" title="(Nicolini|Ochoa) p\. \d+;/.test(s), loc + ": Grenoble incipit shown with the vulgate reading and its tooltip"); }
+  }
+  check(!!hitAt("mulcta", "Cod. 1.54.1") && !!hitAt("multa damnum", "Cod. 1.54.1"), "Grenoble and vulgate wording find the same incipit");
+  // Stats table of vulgate incipits = the data
+  const vt = statsHtml.match(/<h3>Vulgate incipits \(Nicolini 1970, Ochoa 1965\)<\/h3>\n<table>([\s\S]*?)<\/table>/);
+  check(!!vt, "Stats: vulgate incipits table");
+  if (vt) {
+    const cntv = (c, src, k) => keys.filter((l) => l.startsWith(c + " ") && VI[l].some((x) => x[0] === k && (!src || x[2].startsWith(src)))).length;
+    for (const m of vt[1].matchAll(/<tr><td>([^<]+)<\/td><td class="n">(\d+)<\/td><td class="n">(\d+)<\/td><td class="n">(\d+)<\/td><td class="n">(\d+)<\/td><\/tr>/g)) {
+      eq([+m[2], +m[3], +m[4], +m[5]].join(","), [cntv(m[1], "Nicolini", "i"), cntv(m[1], "Ochoa", "i"), cntv(m[1], "", "i"), cntv(m[1], "", "d")].join(","), "Stats: vulgate incipit loci in " + m[1]);
+    }
+    const shownN = recs.length, eyeN = recs.filter((x) => x[3].endsWith("checked by eye on the page image")).length;
+    check(statsHtml.includes("Of the " + shownN.toLocaleString("en-US") + " readings shown, " + eyeN + " were checked by eye"), "Stats: readings shown and checked by eye");
+    check(statsHtml.includes(left.length + " readings checked on the page images are left out") && html.includes(left.length + " of them are left out") && html.includes("Still not shown:"), "Stats and About: left-out readings and what is still unread");
+  }
+  const dLoc = keys.find((k) => VI[k].some((x) => x[0] === "d"));
+  check(!!dLoc, "vulgate divisions inside a lex are present");
+  if (dLoc) { const h = findInc(dLoc, "").find((x) => x[2][0] === dLoc); check(!!h && incHTML(h).includes("vulg. division: <i>"), dLoc + ": the vulgate division is shown as a note"); }
+}
+
+
+// version and build date on the front page
+{
+  const ver = fs.readFileSync(path.join(SRC, "VERSION"), "utf8").trim();
+  check(/^\d+\.\d+\.\d+(-[a-z]+)?$/.test(ver), "VERSION file holds a version (" + ver + ")");
+  eq(ver, "0.3.0-beta", "VERSION is 0.3.0-beta");
+  check(html.includes('<span id="ver">' + ver + "</span>"), "front page shows the version from the VERSION file");
+  const dm = html.match(/<time id="built" datetime="(\d{4}-\d{2}-\d{2})" data-built="\1">(\d{4}-\d{2}-\d{2})<\/time>/);
+  check(!!dm, "front page shows the build date in ISO form YYYY-MM-DD");
+  if (dm) {
+    eq(dm[2], dm[1], "the shown date is the build date");
+    const d = new Date(dm[1] + "T00:00:00Z");
+    check(!isNaN(d) && d.toISOString().slice(0, 10) === dm[1], "the build date is a real calendar date");
+    check(d.getTime() <= Date.now() + 86400000, "the build date is not in the future");
+  }
+  check(/Version <span id="ver">[^<]+<\/span> · Last updated <time/.test(html), "front page reads 'Version … · Last updated …'");
+}
+
+
+// ---------------------------------------------------------------- tab accuracy (About, Sources, Stats, README)
+{
+  section("tab accuracy");
+  const vul = readData("vulgate.json");
+  const about = html.match(/<section id="about"[\s\S]*?<\/section>/)[0];
+  const sources = html.match(/<section id="sources"[\s\S]*?<\/section>/)[0];
+  const readme = fs.readFileSync(path.join(SRC, "README.md"), "utf8");
+  const allPlaces = D.flatMap((g) => g[1]);
+  const byColl = (c) => allPlaces.filter((p) => p[0] === c);
+  // Reno abbreviations per collection = About
+  const reno = ["Inst.", "Dig.", "Cod.", "Nov."].map((c) => byColl(c).filter((p) => p[2] && p[2].length).length + " of " + byColl(c).length + " " + c).join(", ");
+  check(about.includes("Reno’s abbreviations exist only for " + reno.replace(/, (\d+ of \d+ Nov\.)$/, " and $1") + " titles."), "About: Reno abbreviation coverage = the title data (" + reno + ")");
+  // collections named in "every place it occurs"
+  const colls = [...new Set(allPlaces.map((p) => p[0]))];
+  const list = (about.match(/with every place it occurs: (.*?)\. Titles/) || [])[1] || "";
+  check(colls.every((c) => (list + ".").split(",").map((s) => s.trim()).includes(c)), "About: every collection of the title index is named (" + colls.join(", ") + ")");
+  // vulgate Digest titles: About names each one shown
+  const digT = Object.entries(vul.p).filter(([k, vs]) => k.startsWith("Dig.") && vs.some((v) => v[0] === "t")).map(([k]) => k);
+  eq(digT.length, 5, "five vulgate Digest titles");
+  check(digT.every((k) => about.includes(k.replace("Dig. ", "D.")) || (k === "Dig. 43.20" && about.includes("<i>De aqua quotidiana</i>")) || about.includes(k)), "About: names every vulgate Digest title shown (" + digT.join(", ") + ")");
+  // Ochoa-Diez vulgate titles shown in the title line, with their citation
+  const och = allPlaces.filter((p) => p[9] && p[9].vulg);
+  eq(och.length, 15, "15 Ochoa–Diez vulgate titles");
+  check(statsHtml.includes("the Ochoa–Diez 1965 vulgate titles (" + och.length + ") are separate"), "Stats: Ochoa–Diez vulgate titles");
+  check(about.includes("The vulgate titles of Ochoa–Diez 1965 are shown in the same way") && och.every((p) => /^Ochoa–Diez 1965, pp?\. /.test(p[9].cite)), "About: Ochoa–Diez vulgate titles and their citation");
+  // Authenticae: titles whose lex headings print a vulgate number
+  const kv = fs.readFileSync(path.join(SRC, "authenticae", "krueger-vulgate-numbers.tsv"), "utf8").split("\n").filter((l) => l && !l.startsWith("#")).slice(1).map((l) => l.split("\t"));
+  const ktitles = [...new Set(kv.map((r) => "C. " + r[0] + ", " + r[1]))];
+  const sentence = (about.match(/the titles in which a lex heading prints such a number are (.*?)\d+ Authenticae/) || [])[1] || "";
+  eq(ktitles.length, 7, "seven titles print a vulgate number on a lex heading");
+  check(ktitles.every((t) => (sentence.replace(/,? and /, "; ").replace(/\.\s*$/, "") + ";").includes(t.slice(3) + ";")) && (sentence.match(/\d+, \d+/g) || []).length === ktitles.length, "About: the titles with parenthetical vulgate lex numbers = krueger-vulgate-numbers.tsv (" + ktitles.join("; ") + ")");
+  eq(G("AU").length, 223, "223 Authenticae");
+  check(statsHtml.includes("the 223 inserted Authenticae") && sources.includes("the 223 inserted Authenticae"), "Stats and Sources: 223 Authenticae");
+  // vulgate incipits not shown because the locus is not in the incipit index
+  const civLoci2 = new Set(CIV.map((r) => r[2]));
+  const viRows = fs.readFileSync(path.join(SRC, "vulgate-incipits", "vulgate-incipits.tsv"), "utf8").split("\n").filter((l) => l && !l.startsWith("#")).slice(1).map((l) => l.split("\t"));
+  const skip = viRows.filter((r) => !civLoci2.has(r[1]) && !civLoci2.has(r[1] + " pr."));
+  const nSkip = (f, k) => skip.filter((r) => r[0] === f && r[2] === k).length;
+  const skText = skip.length + " readings in the source table whose locus is not a Grenoble incipit locus, counted by the build: " + nSkip("Ochoa", "d") + " Ochoa “in c.” divisions whose locus carries that mark, " + nSkip("Nicolini", "d") + " Nicolini divisions whose locus was garbled by the OCR, and " + nSkip("Nicolini", "i") + " Nicolini incipits";
+  check(about.includes(skText), "About: vulgate-incipit readings not shown, by kind (" + skText + ")");
+  check(skip.filter((r) => r[0] === "Ochoa" && r[2] === "d").every((r) => /in_c/.test(r[1])), "every skipped Ochoa division carries the 'in c.' mark in its locus");
+  // outdated wording must not return
+  check(!/still to come, for vulgate incipit variants/.test(sources), "Sources: Nicolini is no longer 'still to come'");
+  check(sources.includes("Pars III is the source of the vulgate incipits"), "Sources: Nicolini item points to the vulgate incipits");
+  check(!/Status: `verified`/.test(readme) && readme.includes("`eye-checked`"), "README: one status list, with eye-checked");
+  check(!/v0\.\d/.test(about + sources + statsHtml), "no release-number wording in the tabs");
+  // search examples given in About
+  const hits = (q) => { page.type(q); return { info: info(), text: strip(res()) }; };
+  for (const q of ["maiest", "praescr", "electione", "reg. iur", "nupt"]) check(!/^0 titles/.test(hits(q).info), "About example '" + q + "' finds titles");
+  const same = (a, b) => hits(a).text === hits(b).text;
+  check(same("michi", "mihi") && same("nichil", "nihil") && same("praeceptum", "preceptum") && same("coelum", "caelum") && same("caelum", "celum"), "About: michi = mihi, nichil = nihil, praeceptum = preceptum, coelum = caelum = celum");
+  check(hits("monacus").info.startsWith("0 titles; 0 incipits") && !hits("monachus").info.endsWith("; 0 incipits") && same("cristus", "christus"), "About: monacus does not find monachus; cristus finds christus");
+  check(same("hic", "ic"), "About: hic and ic are not told apart");
+  for (const q of ["dig 48.4", "Cod. 1.2", "Nov. 22"]) check(hits(q).info.startsWith("1 title"), "About locus example '" + q + "' finds one title");
+  check(hits("Nov. 22 c. 3").info === "1 title; 1 incipit", "About: 'Nov. 22 c. 3' finds one chapter");
+  const n22 = hits("Nov. 22").text;
+  check(!/Nov\. (122|220)\b/.test(n22), "About: 'Nov. 22' does not find Nov. 122 or 220");
+  for (const q of ["coll. 9 tit. 1", "coll. ix tit. 1", "Auth. coll. 4.1", "coll. 4,1", "coll. 4.1"]) check(hits(q).info.startsWith("1 title"), "About collatio example '" + q + "' finds one title");
+  check(hits("coll. 4").info.startsWith("7 titles"), "About: 'coll. 4' finds the whole collatio (7 titles)");
+  check(hits("Cod. 8.12").text.includes("Cod. 8.11"), "About: a vulgate number (Cod. 8.12) finds the title that carries it (Cod. 8.11)");
+  for (const q of ["Auth. ad C. 1, 2, 14", "auth 1.2.14", "C. 1.2.14", "Nov. 7 c. 1"]) check(/Authenticae \(\d+\)/.test(hits(q).text), "About Authenticae example '" + q + "' finds Authenticae");
+  for (const q of ["Ab imperatoribus", "A collatione", "Firmiter", "Paulus libro 12 ad edictum"]) check(!hits(q).info.endsWith("; 0 incipits"), "About incipit example '" + q + "' finds incipits");
+  check(hits("peratoribus").info.endsWith("; 0 incipits"), "About: incipit words are matched at their beginning");
+  const r48 = hits("Reno Nov. 48").text, l48 = hits("Nov. 48").text;
+  check(r48.includes("printed as Nov. 48, here at Nov. 47") && hits("Nov. 48").info.startsWith("1 title") && l48.includes("De iureiurando morientis"), "About: 'Reno Nov. 48' finds the moved rubric at Nov. 47; 'Nov. 48' finds Nov. 48");
 }
 
 console.log((failed ? "FAILED " + failed + " of " : "OK ") + total + " checks" + (failed ? "" : " passed") + " in " + (Date.now() - t0) + " ms");
