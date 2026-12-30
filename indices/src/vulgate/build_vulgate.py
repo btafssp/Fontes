@@ -226,9 +226,34 @@ def build():
             m = re.fullmatch(r"Cod\. %d\.(\d+)" % b, code)
             if m and first <= int(m.group(1)) <= last:
                 add(code, "s", "Cod. %d.%d" % (b, int(m.group(1)) + d), cite, text)
-    omit("Cod.", "Book 2 (2.8 ff.)", "vulgate numbering", "Krueger's headings print vulgate numbers one higher from 2.8 on, but Donahue note 17 says Lyon 1604 does not split 2.7 (agrees with the modern numbering): conflict, nothing added")
-    omit("Cod.", "Book 10 (10.57 ff.)", "vulgate numbering", "Donahue note 4 says all later titles are one lower, but his footnote 15 shows Lyon 10.56 already contains 'de conductoribus vectigalium fisci' (= modern 10.57), and Krueger's headings show a second shift of one from about 10.58: unresolved, nothing added from 10.57 on")
-    omit("Cod.", "Book 11 (11.3 ff.)", "vulgate numbering", "Krueger's headings print vulgate numbers one lower from 11.3 on; Donahue has no note on Book 11: nothing added")
+    # Codex Books 2, 10 (10.57 ff.) and 11: read in glossed vulgate editions, since Lyon 1604 was not accessible.
+    # Record, with read/inferred status: codex-vulgate-numbers.tsv (citations rechecked; see its header).
+    VEN = "Venice 1574, Codex (glossed), %s"
+    LYO = "Lyon 1627, Volumen (glossed), %s"
+    add("Cod. 2.7", "t", "De advocatis diversorum iudicum", VEN % "col. 281",
+        "vulgate title VIII begins at CJ.2.7.20 (Suggestionem viri illustris comitis rerum privatarum et proconsulis Asiae); Donahue, note 17, agrees on the place (some manuscripts begin a new title at CJ.2.7.20), but says Lyon 1604 does not split 2.7; Lyon 1604 itself was not seen")
+    add("Cod. 2.7", "n", "inserted title “De advocatis diversorum iudicum” between C.2.7.19 and C.2.7.20 (begins at C.2.7.20, Suggestionem viri illustris comitis rerum privatarum et proconsulis Asiae; Donahue, note 17, agrees on the place)",
+        VEN % "col. 281")
+    for code in sorted(pl):
+        m = re.fullmatch(r"Cod\. 2\.(\d+)", code)
+        if m and 8 <= int(m.group(1)) <= 58:
+            add(code, "s", "Cod. 2.%d" % (int(m.group(1)) + 1), VEN % "col. 281, col. 288 and cols. 445-446 (running head)",
+                "the vulgate splits modern 2.7, adding title VIII De advocatis diversorum iudicum; later titles of Book 2 are one higher")
+    add("Cod. 10.57", "s", "Cod. 10.55", LYO % "col. 102",
+        "no separate vulgate title: modern 10.57 De conductoribus vectigalium fisci lies inside vulgate LV, whose rubric ends et de conductoribus vectigalium fisci")
+    for code in sorted(pl):
+        m = re.fullmatch(r"Cod\. 10\.(\d+)", code)
+        if m and 58 <= int(m.group(1)) <= 78:
+            add(code, "s", "Cod. 10.%d" % (int(m.group(1)) - 2), LYO % "cols. 102-103 and col. 120",
+                "after the lost 10.31 the vulgate is one lower, and modern 10.57 has no vulgate title of its own; from 10.58 the vulgate titles are two lower")
+    for code in ("Cod. 11.1", "Cod. 11.2"):
+        add(code, "s", "Cod. 11.1", LYO % "col. 121",
+            "modern 11.1 and 11.2 are one vulgate title, I De naviculariis seu naucleris publicas species transportantibus et de tollenda lustralis auri collatione")
+    for code in sorted(pl):
+        m = re.fullmatch(r"Cod\. 11\.(\d+)", code)
+        if m and 3 <= int(m.group(1)) <= 78:
+            add(code, "s", "Cod. 11.%d" % (int(m.group(1)) - 1), LYO % "cols. 121, 123-124, 136 and 227",
+                "modern 11.1 and 11.2 are one vulgate title; later titles of Book 11 are one lower")
 
         # variants identical (after folding) to the printed place title are not repeated
     ochoa = []

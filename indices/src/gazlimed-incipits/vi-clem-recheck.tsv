@@ -1,0 +1,513 @@
+# Recheck of VI and Clem. Gazlimed candidates against SCTA and Legal Concepts, both Friedberg II, 1881. Retrieved 2026-12-30.
+# Legal Concepts: https://legalconcepts.org/tools/citations, public title data /data/passages/{s|m}-{book}-{title}.json.
+# A form is displayed only if it agrees with SCTA and with the opening of Ochoa. Legal Concepts is a comparison witness.
+entry	locus	previous	gazlimed_form	scta_url	scta_result	scta_reading	legal_concepts_locus	legal_concepts_result	legal_concepts_reading	displayed
+1	VI 2.15.11	ocr-rejected	A collatione beneficii quam communiter	https://scta.info/resource/wef6td-d1e788-Dd1e261	differs	A collatione beneficii quum communiter	VI 2.15.11	differs	A collatione beneficii quum communiter	no
+26	VI 1.14.11	shown	Ab arbitris qui secundum formam	https://scta.info/resource/wef6td-d1e339-Dd1e464	agrees	Ab arbitris qui secundum formam	VI 1.14.11	agrees	Ab arbitris qui secundum formam	yes
+27	Clem. 1.11.1	shown	Ab ecclesia adversus lapsum	https://scta.info/resource/kdhaWs-d1e185-d1e111	agrees	Ab ecclesia adversus lapsum	Clem. 1.11.1	agrees	Ab ecclesia adversus lapsum	yes
+30	VI 1.6.31	shown	Ab eo qui contra electum	https://scta.info/resource/wef6td-d1e178-Dd1e2443	agrees	Ab eo qui contra electum	VI 1.6.31	agrees	Ab eo qui contra electum	yes
+31	VI 2.15.6	shown	Ab eo qui appellat infra	https://scta.info/resource/wef6td-d1e788-Dd1e185	agrees	Ab eo qui appellat infra	VI 2.15.6	agrees	Ab eo qui appellat infra	yes
+49	VI 2.14.3	shown	Abbate sane etc. Abbas de Bonefac	https://scta.info/resource/wef6td-d1e768-Dd1e146	agrees	Abbate sane … Abbas de Bonefac	VI 2.14.3	agrees	Abbate sane … Abbas de Bonefac	yes
+55	Clem. 1.2.1	shown	Abbates aut alii religiosi	https://scta.info/resource/kdhaWs-d1e76-Dd1e108	agrees	Abbates aut alii religiosi	Clem. 1.2.1	agrees	Abbates aut alii religiosi	yes
+56	VI 5.7.3	shown	Abbates quos apostolica sedes	https://scta.info/resource/wef6td-d1e1491-Dd1e256	agrees	Abbates quos apostolica sedes	VI 5.7.3	agrees	Abbates quos apostolica sedes	yes
+69	VI 1.20.1	shown	Absolutionis beneficium	https://scta.info/resource/wef6td-d1e460-Dd1e109	agrees	Absolutionis beneficium	VI 1.20.1	agrees	Absolutionis beneficium	yes
+72	Clem. 5.9.2	shown	Abusionibus quas nonnulli	https://scta.info/resource/kdhaWs-d1e699-Dd1e123	agrees	Abusionibus quas nonnulli	Clem. 5.9.2	agrees	Abusionibus quas nonnulli	yes
+99	VI 5.13.42	shown	Accessorium naturam sequi	https://scta.info/resource/wef6td-d1e1612-d1e397	agrees	Accessorium naturam sequi	VI 5.13.42	agrees	Accessorium naturam sequi	yes
+118	VI 5.2.8	shown	Accusatus de haeresi vel suspectus	https://scta.info/resource/wef6td-d1e1390-Dd1e436	agrees	Accusatus de haeresi vel suspectus	VI 5.2.8	agrees	Accusatus de haeresi vel suspectus	yes
+125	VI 2.6.1	ocr-rejected	Actor ad terminum venire	https://scta.info/resource/wef6td-d1e627-Dd1e109	differs	Actor qui ad terminum venire	VI 2.6.1	differs	Actor qui ad terminum venire	no
+126	VI 5.13.50	shown	Actus legitimi conditionem	https://scta.info/resource/wef6td-d1e1612-d1e453	agrees	Actus legitimi conditionem	VI 5.13.50	agrees	Actus legitimi conditionem	yes
+132	VI 2.14.2	shown	Ad apostolicae dignitatis etc. Sane	https://scta.info/resource/wef6td-d1e768-Dd1e124	agrees	Ad apostolicae dignitatis … Sane	VI 2.14.2	agrees	Ad apostolicae dignitatis … h Sane	yes
+164	Clem. 2.6.1	shown	Ad compescendas litigantium malitias	https://scta.info/resource/kdhaWs-d1e265-Dd1e108	agrees	Ad compescendas litigantium malitias	Clem. 2.6.1	agrees	Ad compescendas litigantium malitias	yes
+167	VI 2.5.2	shown	Ad decimas quas canonici	https://scta.info/resource/wef6td-d1e607-Dd1e124	agrees	Ad decimas quas canonici	VI 2.5.2	agrees	Ad decimas quas canonici	yes
+225	Clem. 3.13.2	shown	Ad nostrum quod dolentes	https://scta.info/resource/kdhaWs-d1e503-Dd1e123	agrees	Ad nostrum quod dolentes	Clem. 3.13.2	agrees	Ad nostrum quod dolentes	yes
+226	Clem. 5.3.3	shown	Ad nostrum qui desideranter	https://scta.info/resource/kdhaWs-d1e626-Dd1e173	agrees	Ad nostrum qui desideranter	Clem. 5.3.4	agrees	Ad nostrum qui desideranter	yes
+242	VI 5.3.1	ocr-rejected	Ad succidendos infructuosus	https://scta.info/resource/wef6td-d1e1410-Dd1e109	differs	Ad succidendos infructuosos	VI 5.3.1	differs	Ad succidendos infructuosos	no
+317	VI 5.11.24	shown	Alma mater ecclesia plerumque	https://scta.info/resource/wef6td-d1e1572-Dd1e1452	agrees	Alma mater ecclesia plerumque	VI 5.11.24	agrees	Alma mater ecclesia plerumque	yes
+322	VI 1.12.1	ocr-rejected	Allercationis antiquae dubium	https://scta.info/resource/wef6td-d1e299-Dd1e109	differs	Altercationis antiquae dubium	VI 1.12.1	differs	Altercationis antiquae dubium	no
+337	VI 3.12.1	shown	Animarum periculis et scandalis	https://scta.info/resource/wef6td-d1e1036-Dd1e109	agrees	Animarum periculis et scandalis	VI 3.12.1	agrees	Animarum periculis et scandalis	yes
+378	Clem. 2.12.5	shown	Appellanti ab interlocutoria	https://scta.info/resource/kdhaWs-d1e338-Dd1e172	agrees	Appellanti ab interlocutoria	Clem. 2.12.5	agrees	Appellanti ab interlocutoria	yes
+379	VI 2.15.9	ocr-rejected	Appellatio quae in scriptis	https://scta.info/resource/wef6td-d1e788-Dd1e230	differs	Appellatio quam in scriptis	VI 2.15.9	differs	Appellatio quam in scriptis	no
+394	Clem. 5.7.2	shown	Archiepiscopo per quaevis loca	https://scta.info/resource/kdhaWs-d1e675-Dd1e136	agrees	Archiepiscopo per quaevis loca	Clem. 5.7.2	agrees	Archiepiscopo per quaevis loca	yes
+410	Clem. 3.10.2	shown	Attendentes quod ubi gubernaculum	https://scta.info/resource/kdhaWs-d1e466-Dd1e180	agrees	Attendentes quod ubi gubernaculum	Clem. 3.10.2	agrees	Attendentes quod ubi gubernaculum	yes
+413	VI 1.6.5	shown	Avaritiae cecitas et damnandae ambitionis	https://scta.info/resource/wef6td-d1e178-Dd1e678	agrees	Avaritiae caecitas et damnandae ambitionis	VI 1.6.5	agrees	Avaritiae caecitas et damnandae ambitionis	yes
+417	VI 3.7.7	shown	Auctoritate Martini papae	https://scta.info/resource/wef6td-d1e935-Dd1e210	agrees	Auctoritate Martini Papae	VI 3.7.7	agrees	Auctoritate Martini Papae	yes
+418	VI 5.7.4	shown	Auctoritate sedis apostolicae	https://scta.info/resource/wef6td-d1e1491-Dd1e303	agrees	Auctoritate sedis apostolicae	VI 5.7.4	agrees	Auctoritate sedis apostolicae	yes
+468	VI 3.14.4	shown	Beneficium illius qui religionem	https://scta.info/resource/wef6td-d1e1076-Dd1e158	agrees	Beneficium illius qui religionem	VI 3.14.4	agrees	Beneficium illius qui religionem	yes
+469	VI 5.13.1	shown	Beneficium ecclesiasticum non potest	https://scta.info/resource/wef6td-d1e1612-d1e112	agrees	Beneficium ecclesiasticum non potest	VI 5.13.1	agrees	Beneficium ecclesiasticum non potest	yes
+529	Clem. 2.3.1	shown	Causa beneficiali per appellationem	https://scta.info/resource/kdhaWs-d1e228-d1e111	agrees	Causa beneficiali per appellationem	Clem. 2.3.1	agrees	Causa beneficiali per appellationem	yes
+605	VI 3.1.1	shown	Clerici qui clericalis ordinis	https://scta.info/resource/wef6td-d1e814-Dd1e109	agrees	Clerici qui clericalis ordinis	VI 3.1.1	agrees	Clerici qui clericalis ordinis	yes
+606	VI 3.2.1	ocr-rejected	Clerici cum unicis virginibus	https://scta.info/resource/wef6td-d1e834-Dd1e109	differs	Clerici qui cum unicis	VI 3.2.1	differs	Clerici qui cum unicis	no
+613	VI 3.23.3	shown	Clericis laicos infestos	https://scta.info/resource/wef6td-d1e1258-Dd1e143	agrees	Clericis laicos infestos	VI 3.23.3	agrees	Clericis laicos infestos	yes
+665	VI 1.15.5	ocr-rejected	Collatione officii per legatum	https://scta.info/resource/wef6td-d1e359-Dd1e318	differs	Collatio beneficii per legatum	VI 1.15.5	differs	Collatio beneficii per legatum	no
+669	VI 1.6.35	shown	Commissa tibi parrochialis ecclesia	https://scta.info/resource/wef6td-d1e178-Dd1e2682	agrees	Commissa tibi parochialis ecclesia	VI 1.6.35	agrees	Commissa tibi parochialis ecclesia	yes
+682	VI 2.15.8	shown	Concertationi antiquae finem	https://scta.info/resource/wef6td-d1e788-Dd1e215	agrees	Concertationi antiquae finem	VI 2.15.8	agrees	Concertationi antiquae finem	yes
+749	VI 1.6.41	ocr-rejected	Constitutio felicis recordationis G. papae	https://scta.info/resource/wef6td-d1e178-Dd1e3005	differs	Constitutio felicis recordationis Gregorii Papae	VI 1.6.41	differs	Constitutio felicis recordationis Gregorii Papae	no
+750	Clem. 1.3.4	shown	Constitutionem Ut circa editam	https://scta.info/resource/kdhaWs-d1e87-Dd1e189	agrees	Constitutionem Ut circa editam	Clem. 1.3.4	agrees	Constitutionem Ut circa editam	yes
+751	VI 3.14.3	shown	Constitutionem Innocentianam	https://scta.info/resource/wef6td-d1e1076-Dd1e142	agrees	Constitutionem Innocentianam	VI 3.14.3	agrees	Constitutionem Innocentianam	yes
+752	VI 5.11.9	shown	Constitutionem felicis recordationis	https://scta.info/resource/wef6td-d1e1572-Dd1e794	agrees	Constitutionem felicis recordationis	VI 5.11.9	agrees	Constitutionem felicis recordationis	yes
+753	VI 5.12.2	shown	Constitutionem felicis recordationis	https://scta.info/resource/wef6td-d1e1592-Dd1e187	agrees	Constitutionem felicis recordationis	VI 5.12.2	agrees	Constitutionem felicis recordationis	yes
+780	VI 1.4.1	shown	Consuetudinem quam in vestra ecclesia	https://scta.info/resource/wef6td-d1e137-Dd1e109	agrees	Consuetudinem quam in vestra ecclesia	VI 1.4.1	agrees	Consuetudinem quam in vestra ecclesia	yes
+781	VI 3.3.1	ocr-rejected	Consuetudinem quae quibusdam	https://scta.info/resource/wef6td-d1e854-Dd1e109	differs	Consuetudinem quae in	VI 3.3.1	differs	Consuetudinem quae in	no
+821	VI 2.11.1	shown	Contingit in nonnullis ecclesiis	https://scta.info/resource/wef6td-d1e728-Dd1e109	agrees	Contingit in nonnullis ecclesiis	VI 2.11.1	agrees	Contingit in nonnullis ecclesiis	yes
+830	VI 5.2.13	shown	Contra christianos qui ad ritum	https://scta.info/resource/wef6td-d1e1390-Dd1e989	agrees (different SCTA numbering or placement)	Contra Christianos qui ad ritum	VI 5.2.13	agrees	Contra Christianos qui ad ritum	yes
+832	VI 5.13.57	shown	Contra eum qui legem dicere	https://scta.info/resource/wef6td-d1e1612-d1e499	agrees	Contra eum qui legem dicere	VI 5.13.57	agrees	Contra eum qui legem dicere	yes
+860	VI 2.15.1	shown	Cordi nobis est lites minuere	https://scta.info/resource/wef6td-d1e788-Dd1e109	agrees	Cordi nobis est lites minuere	VI 2.15.1	agrees	Cordi nobis est lites minuere	yes
+882	VI 3.4.27	shown	Cui de non sacerdotali praebenda	https://scta.info/resource/wef6td-d1e874-Dd1e524	agrees	Cui de non sacerdotali praebenda	VI 3.4.27	agrees	Cui de non sacerdotali praebenda	yes
+884	VI 5.13.53	shown	Cui licet quod est plus licet	https://scta.info/resource/wef6td-d1e1612-d1e475	agrees	Cui licet quod est plus licet	VI 5.13.53	agrees	Cui licet quod est plus licet	yes
+891	Clem. 2.12.7	ocr-rejected	Cum a repulsione exceptionis	https://scta.info/resource/kdhaWs-d1e338-Dd1e205	differs	uum a repulsione exceptionis	Clem. 2.12.7	differs	Suum a repulsione exceptionis	no
+894	VI 2.14.4	ocr-rejected	Cum ab uno arbitrorum	https://scta.info/resource/wef6td-d1e768-Dd1e165	agrees	Quum ab uno arbitrorum	VI 2.14.4	agrees	Quum ab uno arbitrorum	yes
+909	VI 2.14.1	ocr-rejected	Cum eterni tribunal Iudicis	https://scta.info/resource/wef6td-d1e768-Dd1e109	agrees	Quum aeterni tribunal iudicis	VI 2.14.1	agrees	Quum aeterni tribunal iudicis	yes
+910	VI 1.3.4	ocr-rejected	Cum aliquibus recipiendi aliquem	https://scta.info/resource/wef6td-d1e108-Dd1e207	agrees	Quum aliquibus recipiendi aliquem	VI 1.3.4	agrees	Quum aliquibus recipiendi aliquem	yes
+916	VI 2.15.5	ocr-rejected	Cum appellationibus frivolis	https://scta.info/resource/wef6td-d1e788-Dd1e170	agrees	Quum appellationibus frivolis	VI 2.15.5	agrees	Quum appellationibus frivolis	yes
+931	VI 2.2.3	ocr-rejected	Cum laicus pro quo solvisti		differs	[chapter unavailable]	VI 2.2.3	differs	Quum C laicus pro quo solvisti	no
+954	Clem. 1.3.8	ocr-rejected	Cum concessa religioso a superiore	https://scta.info/resource/kdhaWs-d1e87-Dd1e249	agrees	Quum concessa religioso a superiore	Clem. 1.3.8	agrees	Quum concessa religioso a superiore	yes
+965	VI 5.2.7	ocr-rejected	Cum contumacia in causa	https://scta.info/resource/wef6td-d1e1390-Dd1e407	agrees	Quum contumacia in causa	VI 5.2.7	agrees	Quum contumacia in causa	yes
+967	VI 3.4.5	ocr-rejected	Cum de beneficio ecclesiastico	https://scta.info/resource/wef6td-d1e874-Dd1e170	agrees	Quum de beneficio ecclesiastico	VI 3.4.4	agrees	Quum de beneficio ecclesiastico	yes
+968	VI 5.7.2	ocr-rejected	Cum de diversis mundi partibus	https://scta.info/resource/wef6td-d1e1491-Dd1e220	agrees	Quum de diversis mundi partibus	VI 5.7.2	agrees	Quum de diversis mundi partibus	yes
+969	Clem. 3.11.1	ocr-rejected	Cum de quibusdam mulieribus beguinabus	https://scta.info/resource/kdhaWs-d1e479-Dd1e108	agrees	Quum de quibusdam mulieribus Beguinabus	Clem. 3.11.1	agrees	Quum de quibusdam mulieribus Beguinabus	yes
+1009	Clem. 1.6.1	ocr-rejected	Cum ecclesiae quibus praeficiuntur	https://scta.info/resource/kdhaWs-d1e124-Dd1e108	agrees	Quum ecclesiae quibus praeficiuntur	Clem. 1.6.1	agrees	Quum ecclesiae quibus praeficiuntur	yes
+1011	Clem. 3.3.1	ocr-rejected	Cum ei quem in scientia	https://scta.info/resource/kdhaWs-d1e381-Dd1e108	agrees	Quum ei quem in scientia	Clem. 3.3.1	agrees	Quum ei quem in scientia	yes
+1014	VI 1.16.7	ocr-rejected	Cum episcopus in tota sua dioecesi	https://scta.info/resource/wef6td-d1e379-Dd1e517	agrees	Quum episcopus in tota sua dioecesi	VI 1.16.7	agrees	Quum episcopus in tota sua dioecesi	yes
+1047	VI 1.6.34	ocr-rejected	Cum ex eo quod felicis recordationis	https://scta.info/resource/wef6td-d1e178-Dd1e2581	agrees	Quum ex eo quod felicis recordationis	VI 1.6.34	agrees	Quum ex eo quod felicis recordationis	yes
+1048	VI 5.6.1	ocr-rejected	Cum ex eo quod Praedicatores	https://scta.info/resource/wef6td-d1e1471-Dd1e109	agrees	Quum ex eo quod Praedicatores	VI 5.6.1	agrees	Quum ex eo quod Praedicatores	yes
+1057	VI 1.6.29	ocr-rejected	Cum expediat concordare iura iuribus	https://scta.info/resource/wef6td-d1e178-Dd1e2357	agrees	Quum expediat concordare iura iuribus	VI 1.6.29	differs	Otium expediat concordare iura iuribus	yes
+1071	Clem. 1.4.1	ocr-rejected	Cum illusio et variatio in personis	https://scta.info/resource/kdhaWs-d1e99-Dd1e108	agrees	Quum illusio et variatio in personis	Clem. 1.4.1	agrees	Quum illusio et variatio in personis	yes
+1080	VI 3.4.25	ocr-rejected	Cum in ecclesia tua quae duodecim	https://scta.info/resource/wef6td-d1e874-Dd1e494	differs	Quum in ecclesia tua quae XII	VI 3.4.25	differs	Quum in ecclesia tua quae XII	no
+1083	VI 3.4.33	ocr-rejected	Cum in ecclesiis canonicorum	https://scta.info/resource/wef6td-d1e874-Dd1e621	agrees	Quum in ecclesiis canonicorum	VI 3.4.33	agrees	Quum in ecclesiis canonicorum	yes
+1085	VI 1.13.3	ocr-rejected	Cum in generali concessione	https://scta.info/resource/wef6td-d1e319-Dd1e176	agrees	Quum in generali concessione	VI 1.13.2	agrees	Quum in generali concessione	yes
+1086	VI 3.4.16	ocr-rejected	Cum in illis quibus beneficia	https://scta.info/resource/wef6td-d1e874-Dd1e343	agrees	Quum in illis quibus beneficia	VI 3.4.16	agrees	Quum in illis quibus beneficia	yes
+1093	VI 1.3.2	ocr-rejected	Cum in multis iuris articulis	https://scta.info/resource/wef6td-d1e108-Dd1e144	agrees	Quum in multis iuris articulis	VI 1.3.2	agrees	Quum in multis iuris articulis	yes
+1096	VI 2.11.3	ocr-rejected	Cum in positionibus super electionis	https://scta.info/resource/wef6td-d1e728-Dd1e124	agrees (different SCTA numbering or placement)	Quum in positionibus super electionis	VI 2.11.3	agrees	Quum in positionibus super electionis	yes
+1128	Clem. 2.8.1	ocr-rejected	Cum Iudaei quidam et Sarraceni	https://scta.info/resource/kdhaWs-d1e289-Dd1e108	agrees	Quum Iudaei quidam et Sarraceni	Clem. 2.8.1	agrees	Quum Iudaei quidam et Sarraceni	yes
+1134	Clem. 2.5.2	ocr-rejected	Cum lite pendente nihil	https://scta.info/resource/kdhaWs-d1e253-Dd1e123	agrees	Quum lite pendente nihil	Clem. 2.5.2	agrees	Quum lite pendente nihil	yes
+1141	VI 5.11.1	ocr-rejected	Cum medicinalis sit excommunicatio	https://scta.info/resource/wef6td-d1e1572-Dd1e111	agrees	Quum medicinalis sit excommunicatio	VI 5.11.1	agrees	Quum medicinalis sit excommunicatio	yes
+1150	VI 1.6.30	ocr-rejected	Cum non deceat alicui	https://scta.info/resource/wef6td-d1e178-Dd1e2392	agrees	Quum non deceat alicui	VI 1.6.30	agrees	Quum non deceat alicui	yes
+1155	VI 5.13.66	ocr-rejected	Cum non stat per eum	https://scta.info/resource/wef6td-d1e1612-d1e563	agrees	Quum non stat per eum	VI 5.13.66	agrees	Quum non stat per eum	yes
+1160	VI 1.9.3	ocr-rejected	Cum nullus clericum parrochiae	https://scta.info/resource/wef6td-d1e238-Dd1e111	agrees (different SCTA numbering or placement)	Quum nullus clericum parochiae	VI 1.9.3	agrees	Quum nullus clericum parochiae	yes
+1196	VI 5.7.7	ocr-rejected	Cum personae ecclesiasticae	https://scta.info/resource/wef6td-d1e1491-Dd1e457	differs	uum personae ecclesiasticae	VI 5.7.7	agrees	Quum personae ecclesiasticae	yes	accepted: Legal Concepts confirms Gazlimed; the SCTA reading is a slip
+1198	VI 1.14.8	ocr-rejected	Cum plures sub illa forma	https://scta.info/resource/wef6td-d1e339-Dd1e360	agrees (different SCTA numbering or placement)	Quum plures sub illa forma	VI 1.14.8	agrees	Quum plures sub illa forma	yes
+1208	VI 5.13.39	ocr-rejected	Cum quid prohibetur prohibentur	https://scta.info/resource/wef6td-d1e1612-d1e374	agrees	Quum quid prohibetur prohibentur	VI 5.13.39	agrees	Quum quid prohibetur prohibentur	yes
+1210	VI 2.12.2	ocr-rejected	Cum quidam saeculares iudices	https://scta.info/resource/wef6td-d1e735-Dd1e124	agrees	Quum quidam saeculares iudices	VI 2.12.2	agrees	Quum quidam saeculares iudices	yes
+1213	VI 5.11.23	ocr-rejected	Cum quis absque tuo mandato	https://scta.info/resource/wef6td-d1e1572-Dd1e1416	agrees (different SCTA numbering or placement)	Quum quis absque tuo mandato	VI 5.11.23	agrees	Quum quis absque tuo mandato	yes
+1214	VI 5.13.14	ocr-rejected	Cum quis in ius accedit alterius	https://scta.info/resource/wef6td-d1e1612-d1e205	differs	Quum quis in ius succedit alterius	VI 5.13.14	differs	Quum quis in ius succedit alterius	no
+1215	VI 3.12.2	ocr-rejected	Cum quis cuius maiores sunt	https://scta.info/resource/wef6td-d1e1036-Dd1e124	agrees	Quum quis cuius maiores sunt	VI 3.12.2	agrees	Quum quis cuius maiores sunt	yes
+1227	Clem. 5.9.1	ocr-rejected	Cum secundum statuta canonica	https://scta.info/resource/kdhaWs-d1e699-Dd1e108	agrees	Quum secundum statuta canonica	Clem. 5.9.1	agrees	Quum secundum statuta canonica	yes
+1228	VI 5.2.19	ocr-rejected	Cum secundum leges civiles	https://scta.info/resource/wef6td-d1e1390-Dd1e1325	agrees	Quum secundum leges civiles	VI 5.2.19	agrees	Quum secundum leges civiles	yes
+1236	VI 3.4.32	ocr-rejected	Cum singula beneficia sint	https://scta.info/resource/wef6td-d1e874-Dd1e606	differs	Quum singula officia sint	VI 3.4.32	differs	Quum singula officia sint	no
+1243	Clem. 3.13.1	ocr-rejected	Cum sit naturae consonum	https://scta.info/resource/kdhaWs-d1e503-Dd1e108	agrees	Quum sit naturae consonum	Clem. 3.13.1	agrees	Quum sit naturae consonum	yes
+1244	Clem. 5.1.2	ocr-rejected	Cum sit nimis absurdum	https://scta.info/resource/kdhaWs-d1e602-Dd1e123	agrees	Quum sit nimis absurdum	Clem. 5.1.3	agrees	Quum sit nimis absurdum	yes
+1251	VI 5.13.11	ocr-rejected	Cum sunt partium iura obscura	https://scta.info/resource/wef6td-d1e1612-d1e184	agrees	Quum sunt partium iura obscura	VI 5.13.11	agrees	Quum sunt partium iura obscura	yes
+1297	Clem. 5.8.3	shown	Cupientes eos quos ad observantiam	https://scta.info/resource/kdhaWs-d1e687-Dd1e154	agrees	Cupientes eos quos ad observantiam	Clem. 5.8.3	agrees	Cupientes eos quos ad observantiam	yes
+1298	VI 1.6.16	shown	Cupientes ecclesiarum vacationibus	https://scta.info/resource/wef6td-d1e178-Dd1e1235	agrees	Cupientes ecclesiarum vacationibus	VI 1.6.16	agrees	Cupientes ecclesiarum vacationibus	yes
+1501	VI 5.11.8	shown	Decernimus ut iudices saeculares	https://scta.info/resource/wef6td-d1e1572-Dd1e769	agrees	Decernimus ut iudices saeculares	VI 5.11.8	agrees	Decernimus ut iudices saeculares	yes
+1504	VI 3.23.2	shown	Decet domum Domini sanctitudo	https://scta.info/resource/wef6td-d1e1258-Dd1e127	agrees	Decet domum Domini sanctitudo	VI 3.23.2	agrees	Decet domum Domini sanctitudo	yes
+1505	VI 5.13.16	shown	Decet concessum a principe	https://scta.info/resource/wef6td-d1e1612-d1e219	agrees	Decet concessum a principe	VI 5.13.16	agrees	Decet concessum a principe	yes
+1525	VI 5.2.14	shown	Decrevit felicis recordationis	https://scta.info/resource/wef6td-d1e1390-Dd1e1021	agrees	Decrevit felicis recordationis	VI 5.2.14	agrees	Decrevit felicis recordationis	yes
+1536	VI 5.9.2	shown	Degradatio qualiter fieri debeat	https://scta.info/resource/wef6td-d1e1531-Dd1e160	agrees	Degradatio qualiter fieri debeat	VI 5.9.2	agrees	Degradatio qualiter fieri debeat	yes
+1542	VI 1.15.4	shown	Deliberatione provida duximus	https://scta.info/resource/wef6td-d1e359-Dd1e244	agrees	Deliberatione provida duximus	VI 1.15.4	agrees	Deliberatione provida duximus	yes
+1591	VI 3.7.2	shown	Detestanda iniquorum perversitas	https://scta.info/resource/wef6td-d1e935-Dd1e124	agrees	Detestanda iniquorum perversitas	VI 3.7.2	agrees	Detestanda iniquorum perversitas	yes
+1639	Clem. 3.14.2	shown	Dignum prorsus et congruum	https://scta.info/resource/kdhaWs-d1e515-Dd1e123	agrees	Dignum prorsus et congruum	Clem. 3.14.2	agrees	Dignum prorsus et congruum	yes
+1662	VI 5.11.6	shown	Dilecto filio decano Aurelianensi	https://scta.info/resource/wef6td-d1e1572-Dd1e416	agrees	Dilecto filio decano Aurelianensi	VI 5.11.6	agrees	Dilecto filio decano Aurelianensi	yes
+1693	Clem. 3.1.1	ocr-rejected	Diocesanis locorum districte	https://scta.info/resource/kdhaWs-d1e357-Dd1e108	differs	Dioecesanis locorum districte	Clem. 3.1.1	differs	Dioecesanis locorum districte	no
+1700	VI 3.13.1	shown	Discretioni vestrae mandamus	https://scta.info/resource/wef6td-d1e1056-Dd1e109	agrees	Discretioni vestrae mandamus	VI 3.13.1	agrees	Discretioni vestrae mandamus	yes
+1703	VI 1.3.3	shown	Dispendia litium equitatis compendio	https://scta.info/resource/wef6td-d1e108-Dd1e157	agrees	Dispendia litium aequitatis compendio	VI 1.3.3	agrees	Dispendia litium aequitatis compendio	yes
+1705	VI 2.8.1	shown	Dispendiis quae propter electiones	https://scta.info/resource/wef6td-d1e667-Dd1e109	agrees	Dispendiis quae propter electiones	VI 2.8.1	agrees	Dispendiis quae propter electiones	yes
+1706	Clem. 2.1.2	shown	Dispendiosam prorogationem litium	https://scta.info/resource/kdhaWs-d1e204-d1e124	agrees	Dispendiosam prorogationem litium	Clem. 2.1.2	agrees	Dispendiosam prorogationem litium	yes
+1730	VI 5.13.59	shown	Dolo facit qui petit	https://scta.info/resource/wef6td-d1e1612-d1e515	agrees	Dolo facit qui petit	VI 5.13.59	agrees	Dolo facit qui petit	yes
+1751	Clem. 3.7.2	shown	Dudum a Bonifacio papa	https://scta.info/resource/kdhaWs-d1e430-Dd1e123	agrees	Dudum a Bonifacio Papa	Clem. 3.7.2	agrees	Dudum a Bonifacio Papa	yes
+1754	VI 3.9.1	shown	Dudum etc. Dictus vero	https://scta.info/resource/wef6td-d1e975-Dd1e109	agrees	Dudum … Dictus vero	VI 3.9.1	agrees	Dudum … Dictus vero	yes
+1778	VI 1.3.14	shown	Duobus super provisione	https://scta.info/resource/wef6td-d1e108-Dd1e790	agrees	Duobus super provisione	VI 1.3.14	agrees	Duobus super provisione	yes
+1786	VI 5.13.26	ocr-rejected	Ea quae sunt a iudice	https://scta.info/resource/wef6td-d1e1612-d1e286	differs	Ea quae fiunt a iudice	VI 5.13.26	differs	Ea quae fiunt a iudice	no
+1870	VI 1.21.1	ocr-rejected	Ecclesia quae ad tractandam	https://scta.info/resource/wef6td-d1e480-Dd1e109	differs	Ecclesia quae ad retractandam	VI 1.21.1	differs	Ecclesia quae ad retractandam	no
+1876	VI 1.8.4	ocr-rejected	Ecclesia cathedrali vacante	https://scta.info/resource/wef6td-d1e218-Dd1e280	agrees	Ecclesia cathedrali vacante	VI 1.8.4	differs	Ecclesiae cathedrali vacanti	no
+1919	VI 3.4.29	shown	Ei cui provideri mandatur	https://scta.info/resource/wef6td-d1e874-Dd1e558	agrees	Ei cui provideri mandatur	VI 3.4.29	agrees	Ei cui provideri mandatur	yes
+1946	Clem. 3.7.1	shown	Eos qui propriae temeritatis	https://scta.info/resource/kdhaWs-d1e430-Dd1e108	agrees	Eos qui propriae temeritatis	Clem. 3.7.1	agrees	Eos qui propriae temeritatis	yes
+1947	Clem. 3.9.2	shown	Eos qui deinceps in discretionis	https://scta.info/resource/kdhaWs-d1e454-Dd1e123	agrees	Eos qui deinceps in discretionis	Clem. 3.9.2	agrees	Eos qui deinceps in discretionis	yes
+1953	Clem. 4.1.1	shown	Eos qui divino timore postposito	https://scta.info/resource/kdhaWs-d1e583-Dd1e108	agrees	Eos qui divino timore postposito	Clem. 4.1.1	agrees	Eos qui divino timore postposito	yes
+1954	VI 1.9.2	shown	Eos qui clericos parrochiae	https://scta.info/resource/wef6td-d1e238-Dd1e111	agrees (different SCTA numbering or placement)	Eos qui clericos parochiae	VI 1.9.2	agrees	Eos qui clericos parochiae	yes
+1955	VI 3.23.5	shown	Eos qui temporale dominium	https://scta.info/resource/wef6td-d1e1258-Dd1e176	agrees	Eos qui temporale dominium	VI 3.23.5	agrees	Eos qui temporale dominium	yes
+1956	VI 5.11.22	shown	Eos qui a sententia canonis	https://scta.info/resource/wef6td-d1e1572-Dd1e1356	agrees	Eos qui a sententia canonis	VI 5.11.22	agrees	Eos qui a sententia canonis	yes
+1959	VI 1.17.1	ocr-rejected	Episcopali vacante potest capitulum	https://scta.info/resource/wef6td-d1e400-Dd1e109	differs	Episcopali sede vacante potest capitulum	VI 1.17.1	differs	Episcopali sede vacante potest capitulum	no
+1982	VI 5.7.8	shown	Episcoporum et aliorum praelatorum	https://scta.info/resource/wef6td-d1e1491-Dd1e558	agrees	Episcoporum et aliorum praelatorum	VI 5.7.8	agrees	Episcoporum et aliorum praelatorum	yes
+1995	VI 2.13.1	shown	Episcopum qui ecclesias et decimas	https://scta.info/resource/wef6td-d1e748-Dd1e109	agrees	Episcopum qui ecclesias et decimas	VI 2.13.1	agrees	a Episcopum qui ecclesias et decimas	yes
+2033	VI 3.24.3	ocr-rejected	Episcopus seu quicumque alius	https://scta.info/resource/wef6td-d1e1278-Dd1e139	agrees	Episcopus seu quicunque alius	VI 3.24.3	agrees	Episcopus seu quicunque alius	yes
+2078	Clem. 1.9.2	shown	Etsi ab apostolicae sedis legato	https://scta.info/resource/kdhaWs-d1e160-Dd1e126	agrees	Etsi ab apostolicae sedis legato	Clem. 1.9.2	agrees	Etsi ab apostolicae sedis legato	yes
+2079	VI 3.6.1	ocr-rejected	Et si capitulum sede vacante	https://scta.info/resource/wef6td-d1e915-Dd1e109	differs	Etsi capitulam sede vacante	VI 3.6.1	differs	Etsi capitulam sede vacante	no
+2090	VI 5.8.1	shown	Etsi pignorationes quas vulgaris	https://scta.info/resource/wef6td-d1e1511-Dd1e109	agrees	Etsi pignorationes quas vulgaris	VI 5.8.1	agrees	Etsi pignorationes quas vulgaris	yes
+2093	VI 2.14.5	shown	Etsi sententia diffinitiva	https://scta.info/resource/wef6td-d1e768-Dd1e180	agrees	Etsi sententia diffinitiva	VI 2.14.5	agrees	Etsi sententia diffinitiva	yes
+2103	VI 2.6.2	shown	Eum qui a tua interlocutoria	https://scta.info/resource/wef6td-d1e627-Dd1e124	agrees	Eum qui a tua interlocutoria	VI 2.6.2	agrees	Eum qui a tua interlocutoria	yes
+2104	VI 2.7.1	ocr-rejected	Cum qui super dignitate	https://scta.info/resource/wef6td-d1e647-Dd1e109	differs	Eum qui super dignitate	VI 2.7.1	differs	Eum qui super dignitate	no
+2105	VI 3.4.7	ocr-rejected	Eum cui canonicatus alicuius	https://scta.info/resource/wef6td-d1e874-Dd1e200	differs	Eum cui Canonicatus alicuis	VI 3.4.7	differs	Eum cui canonicatus alicuis	no
+2106	VI 3.4.18	shown	Eum qui beneficium cui animarum	https://scta.info/resource/wef6td-d1e874-Dd1e379	agrees	Eum qui beneficium cui animarum	VI 3.4.18	agrees	Eum qui beneficium cui animarum	yes
+2107	VI 5.13.31	shown	Eum qui certus est certiorari	https://scta.info/resource/wef6td-d1e1612-d1e322	agrees	Eum qui certus est certiorari	VI 5.13.31	agrees	Eum qui certus est certiorari	yes
+2121	VI 5.13.38	ocr-rejected	Ex eo non debet quis fructus	https://scta.info/resource/wef6td-d1e1612-d1e366	differs	Ex eo non debet quis fructum	VI 5.13.38	differs	Ex eo non debet quis fructum	no
+2124	VI 1.6.32	ocr-rejected	Ex eo quod electionem episcopi	https://scta.info/resource/wef6td-d1e178-Dd1e2483	differs	Ex eo quod ad electionem episcopi	VI 1.6.32	differs	Ex eo quod ad electionem episcopi	no
+2130	Clem. 5.5.1	shown	Ex gravi ad nos insinuatione	https://scta.info/resource/kdhaWs-d1e651-Dd1e108	agrees	Ex gravi ad nos insinuatione	Clem. 5.5.1	agrees	Ex gravi ad nos insinuatione	yes
+2225	VI 4.1.1	shown	Ex sponsalibus puris et certis	https://scta.info/resource/wef6td-d1e1304-Dd1e109	agrees	Ex sponsalibus puris et certis	VI 4.1.1	agrees	Ex sponsalibus puris et certis	yes
+2253	VI 5.13.63	shown	Exceptionem obiiciens non videtur	https://scta.info/resource/wef6td-d1e1612-d1e542	agrees	Exceptionem obiiciens non videtur	VI 5.13.63	agrees	Exceptionem obiiciens non videtur	yes
+2262	Clem. 2.10.1	ocr-rejected	Excommucationis exceptio dilatoriae	https://scta.info/resource/kdhaWs-d1e313-Dd1e108	differs	Excommunicationis exceptio dilatorie	Clem. 2.10.1	differs	Excommunicationis exceptio dilatorie	no
+2271	VI 3.20.2	ocr-rejected	Exigit perversorum audacia	https://scta.info/resource/wef6td-d1e1197-Dd1e124	agrees	Exigit perversorum audacia	VI 3.20.2	differs	Exigit 1 perversorum audacia	yes
+2275	Clem. 5.11.1	ocr-rejected	Exivi de paradiso dixi rigabo	https://scta.info/resource/kdhaWs-d1e724-Dd1e108	agrees	Exivi de paradiso dixi rigabo	Clem. 5.11.1	agrees	Exivi de paradiso dixi rigabo	yes
+2333	VI 3.7.4	shown	Executor super provisione	https://scta.info/resource/wef6td-d1e935-Dd1e162	agrees	Exsecutor super provisione	VI 3.7.4	agrees	Exsecutor super provisione	yes
+2345	VI 5.13.73	shown	Factum legitime retractari	https://scta.info/resource/wef6td-d1e1612-d1e618	agrees	Factum legitime retractari	VI 5.13.73	agrees	Factum legitime retractari	yes
+2351	VI 3.20.3	ocr-rejected	Felicis recordationis G. papa	https://scta.info/resource/wef6td-d1e1197-Dd1e139	differs	Felicis recordationis Gregorius Papa	VI 3.20.3	differs	Felicis recordationis Gregorius Papa	no
+2352	VI 5.9.5	shown	Felicis recordationis Honorii papae	https://scta.info/resource/wef6td-d1e1531-Dd1e311	agrees	Felicis recordationis Honorii Papae	VI 5.9.5	agrees	Felicis recordationis Honorii Papae	yes
+2361	Clem. 1.1.1	shown	Fidei catholicae fundamento	https://scta.info/resource/kdhaWs-d1e65-Dd1e108	agrees	Fidei catholicae fundamento	Clem. 1.1.1	agrees	Fidei catholicae fundamento	yes
+2362	VI 1.1.1	shown	Fideli ac devota professione	https://scta.info/resource/wef6td-d1e68-Dd1e109	agrees	Fideli ac devota professione	VI 1.1.1	agrees	Fideli ac devota professione	yes
+2369	VI 5.2.3	shown	Filii vel heredes illorum qui	https://scta.info/resource/wef6td-d1e1390-Dd1e231	agrees	Filii vel heredes illorum qui	VI 5.2.3	agrees	Filii vel heredes illorum qui	yes
+2419	Clem. 5.6.1	shown	Frequens et assidua nos	https://scta.info/resource/kdhaWs-d1e663-Dd1e108	agrees	Frequens et assidua nos	Clem. 5.6.1	differs	Frequens et assidua nosquorundam	yes
+2422	VI 2.5.1	ocr-rejected	Frequens et assidua querela	https://scta.info/resource/wef6td-d1e607-Dd1e109	differs	Frequens et assidua	VI 2.5.1	differs	Frequens et assidua	no
+2430	VI 1.6.17	shown	Fundamenta militantis ecclesiae	https://scta.info/resource/wef6td-d1e178-Dd1e1810	agrees	Fundamenta militantis ecclesiae	VI 1.6.17	agrees	Fundamenta militantis ecclesiae	yes
+2442	Clem. 1.6.3	shown	Generalem ecclesiae observantiam	https://scta.info/resource/kdhaWs-d1e124-Dd1e138	agrees	Generalem ecclesiae observantiam	Clem. 1.6.3	agrees	Generalem ecclesiae observantiam	yes
+2444	VI 1.6.13	shown	Generali constitutione sancimus	https://scta.info/resource/wef6td-d1e178-Dd1e1067	agrees	Generali constitutione sancimus	VI 1.6.13	agrees	Generali constitutione sancimus	yes
+2450	VI 5.13.34	shown	Generi per speciem derogatur	https://scta.info/resource/wef6td-d1e1612-d1e342	agrees	Generi per speciem derogatur	VI 5.13.34	agrees	Generi per speciem derogatur	yes
+2454	VI 3.22.1	shown	Gloriosus Deus in sanctis	https://scta.info/resource/wef6td-d1e1237-Dd1e109	agrees	Gloriosus Deus in sanctis	VI 3.22.1	agrees	Gloriosus Deus in sanctis	yes
+2455	VI 1.8.2	shown	Grandi non immerito etc. Mandamus	https://scta.info/resource/wef6td-d1e218-Dd1e144	agrees	Grandi non immerito … Mandamus	VI 1.8.2	agrees	Grandi non immerito … Mandamus	yes
+2458	VI 1.3.7	shown	Gratia quam super beneficio	https://scta.info/resource/wef6td-d1e108-Dd1e330	agrees	Gratia quam super beneficio	VI 1.3.7	agrees	Gratia quam super beneficio	yes
+2471	Clem. 3.14.1	shown	Gravi nimirum turbatione movemur	https://scta.info/resource/kdhaWs-d1e515-Dd1e108	agrees	Gravi nimirum turbatione movemur	Clem. 3.14.1	agrees	Gravi nimirum turbatione movemur	yes
+2499	VI 1.14.15	shown	Hac constitutione perpetuo valitura	https://scta.info/resource/wef6td-d1e339-Dd1e599	agrees	Hac constitutione perpetuo valitura	VI 1.14.15	agrees	Hac constitutione perpetuo valitura	yes
+2549	VI 3.4.12	shown	Hi qui auctoritate apostolica	https://scta.info/resource/wef6td-d1e874-Dd1e282	agrees	Hi qui auctoritate apostolica	VI 3.4.12	agrees	Hi qui auctoritate apostolica	yes
+2663	VI 3.9.2	shown	Hoc consultissimo prohibemus	https://scta.info/resource/wef6td-d1e975-Dd1e124	agrees	Hoc consultissimo prohibemus	VI 3.9.2	agrees	Hoc consultissimo prohibemus	yes
+2760	VI 5.13.13	shown	Ignorantia facti non iuris excusat	https://scta.info/resource/wef6td-d1e1612-d1e198	agrees	Ignorantia facti non iuris excusat	VI 5.13.13	agrees	Ignorantia facti non iuris excusat	yes
+2844	VI 5.13.41	shown	Imputari non debet ei	https://scta.info/resource/wef6td-d1e1612-d1e389	agrees	Imputari non debet ei	VI 5.13.41	agrees	Imputari non debet ei	yes
+2849	VI 5.13.70	ocr-rejected	In alternativis debitoris est	https://scta.info/resource/wef6td-d1e1612-d1e593	agrees	In alternativis debitoris est	VI 5.13.70	differs	In altemativis debitoris est	yes
+2852	VI 2.4.2	shown	In appellationis causa quamquam	https://scta.info/resource/wef6td-d1e586-Dd1e124	agrees	In appellationis causa quanquam	VI 2.4.2	agrees	In appellationis causa quanquam	yes
+2892	VI 1.6.2	shown	In electionibus et postulationibus	https://scta.info/resource/wef6td-d1e178-Dd1e184	agrees	In electionibus et postulationibus	VI 1.6.2	agrees	In electionibus et postulationibus	yes
+2898	VI 5.2.5	shown	In fidei favorem concedimus	https://scta.info/resource/wef6td-d1e1390-Dd1e332	agrees	In fidei favorem concedimus	VI 5.2.5	agrees	In fidei favorem concedimus	yes
+2920	VI 5.13.12	shown	In iudiciis non est acceptio	https://scta.info/resource/wef6td-d1e1612-d1e192	agrees	In iudiciis non est acceptio	VI 5.13.12	agrees	In iudiciis non est acceptio	yes
+2932	VI 5.13.69	shown	In malis promissis fidem	https://scta.info/resource/wef6td-d1e1612-d1e586	agrees	In malis promissis fidem	VI 5.13.69	agrees	In malis promissis fidem	yes
+2951	VI 5.13.30	shown	In obscuris minimum est	https://scta.info/resource/wef6td-d1e1612-d1e316	agrees	In obscuris minimum est	VI 5.13.30	agrees	In obscuris minimum est	yes
+2959	VI 5.13.65	shown	In pari delicto vel causa	https://scta.info/resource/wef6td-d1e1612-d1e557	agrees	In pari delicto vel causa	VI 5.13.65	agrees	In pari delicto vel causa	yes
+2962	Clem. 1.3.5	shown	In plerisque ecclesiis	https://scta.info/resource/kdhaWs-d1e87-Dd1e204	agrees	In plerisque ecclesiis	Clem. 1.3.5	agrees	In plerisque ecclesiis	yes
+2963	VI 5.13.49	shown	In poenis benignior est	https://scta.info/resource/wef6td-d1e1612-d1e446	agrees	In poenis benignior est	VI 5.13.49	agrees	In poenis benignior est	yes
+2977	VI 5.13.56	shown	In re communi potior est	https://scta.info/resource/wef6td-d1e1612-d1e492	agrees	In re communi potior est	VI 5.13.56	agrees	In re communi potior est	yes
+3016	VI 1.6.43	shown	Indemnitatibus monasteriorum	https://scta.info/resource/wef6td-d1e178-Dd1e3069	agrees	Indemnitatibus monasteriorum	VI 1.6.43	agrees	Indemnitatibus monasteriorum	yes
+3027	VI 5.10.3	shown	Indulgentiae quae ab uno	https://scta.info/resource/wef6td-d1e1551-Dd1e180	agrees	Indulgentiae quae ab uno	VI 5.10.3	agrees	Indulgentiae quae ab uno	yes
+3028	VI 5.13.17	shown	Indultum a iure beneficium	https://scta.info/resource/wef6td-d1e1612-d1e224	agrees	Indultum a iure beneficium	VI 5.13.17	agrees	Indultum a iure beneficium	yes
+3060	VI 5.2.16	shown	Inquisitores haereticae pravitatis	https://scta.info/resource/wef6td-d1e1390-Dd1e1098	agrees	Inquisitores haereticae pravitatis	VI 5.2.16	agrees	Inquisitores haereticae pravitatis	yes
+3067	VI 5.13.45	shown	Inspicimus in obscuris quod est	https://scta.info/resource/wef6td-d1e1612-d1e415	agrees	Inspicimus in obscuris quod est	VI 5.13.45	agrees	Inspicimus in obscuris quod est	yes
+3072	Clem. 1.10.1	shown	Instrumento vel litteris quibus te	https://scta.info/resource/kdhaWs-d1e172-Dd1e108	agrees	Instrumento vel literis quibus te	Clem. 1.10.1	agrees	Instrumento vel literis quibus te	yes
+3115	Clem. 5.1.1	shown	Inter sollicitudines nostris	https://scta.info/resource/kdhaWs-d1e602-Dd1e108	agrees	Inter sollicitudines nostris	Clem. 5.1.1	agrees	Inter sollicitudines nostris	yes
+3156	VI 1.3.1	shown	Ipso iure rescriptum	https://scta.info/resource/wef6td-d1e108-Dd1e109	agrees	Ipso iure rescriptum	VI 1.3.1	agrees	Ipso iure rescriptum	yes
+3170	VI 1.11.1	shown	Is qui defectum patitur natalium	https://scta.info/resource/wef6td-d1e279-Dd1e111	agrees	Is qui defectum patitur natalium	VI 1.11.1	agrees	Is qui defectum patitur natalium	yes
+3171	VI 1.19.3	shown	Is qui a procuratore super hoc	https://scta.info/resource/wef6td-d1e440-Dd1e193	agrees	Is qui a procuratore super hoc	VI 1.19.3	agrees	Is qui a procuratore super hoc	yes
+3172	VI 1.6.19	shown	Is qui contra electionis formam	https://scta.info/resource/wef6td-d1e178-Dd1e1927	agrees	Is qui contra electionis formam	VI 1.6.19	agrees	Is qui contra electionis formam	yes
+3174	VI 3.14.1	shown	Is qui monasterium ante XIV	https://scta.info/resource/wef6td-d1e1076-Dd1e109	agrees	Is qui monasterium ante XIV	VI 3.14.1	agrees	Is qui monasterium ante XIV	yes
+3176	VI 5.13.44	shown	Is qui tacet non fatetur	https://scta.info/resource/wef6td-d1e1612-d1e410	agrees	Is qui tacet non fatetur	VI 5.13.44	agrees	Is qui tacet non fatetur	yes
+3177	VI 5.13.46	ocr-rejected	Is qui in ius succedit alterius	https://scta.info/resource/wef6td-d1e1612-d1e423	agrees	Is qui in ius succedit alterius	VI 5.13.46	agrees	Is qui in ius succedit alterius	yes
+3178	VI 5.4.3	shown	Is qui mandat aliquem verberari	https://scta.info/resource/wef6td-d1e1430-Dd1e109	agrees (different SCTA numbering or placement)	Is qui mandat aliquem verberari	VI 5.4.3	agrees	Is qui mandat aliquem verberari	yes
+3182	VI 1.14.12	shown	Is cui ab Apostolica Sede	https://scta.info/resource/wef6td-d1e339-Dd1e489	agrees	Is cui ab apostolica sede	VI 1.14.12	agrees	Is cui ab apostolica sede	yes
+3183	VI 1.6.42	shown	Is cui procuratio seu administratio	https://scta.info/resource/wef6td-d1e178-Dd1e3036	agrees	Is cui procuratio seu administratio	VI 1.6.42	agrees	Is cui procuratio seu administratio	yes
+3184	VI 3.4.19	shown	Is cui conceditur ut auctoritate	https://scta.info/resource/wef6td-d1e874-Dd1e394	agrees	Is cui conceditur ut auctoritate	VI 3.4.19	agrees	Is cui conceditur ut auctoritate	yes
+3185	VI 5.11.20	shown	Is cui est ecclesiae interdictus	https://scta.info/resource/wef6td-d1e1572-Dd1e1283	agrees	Is cui est ecclesiae interdictus	VI 5.11.20	agrees	Is cui est ecclesiae interdictus	yes
+3270	VI 1.14.5	ocr-rejected	Iudex ab apostolica Sede datus	https://scta.info/resource/wef6td-d1e339-Dd1e240	agrees	Iudex ab apostolica sede datus	VI 1.14.5	differs	Index ab apostolica sede datus	yes
+3275	Clem. 1.8.1	shown	Iudices super receptione testium	https://scta.info/resource/kdhaWs-d1e148-Dd1e108	agrees	Iudices super receptione testium	Clem. 1.8.1	agrees	Iudices super receptione testium	yes
+3341	VI 1.15.2	shown	Legatos quibus in certis provinciis	https://scta.info/resource/wef6td-d1e359-Dd1e149	agrees	Legatos quibus in certis provinciis	VI 1.15.2	agrees	Legatos quibus in certis provinciis	yes
+3357	VI 2.15.2	shown	Legitima suspicionis causa	https://scta.info/resource/wef6td-d1e788-Dd1e124	agrees	Legitima suspicionis causa	VI 2.15.2	agrees	Legitima suspicionis causa	yes
+3378	VI 2.15.12	shown	Licet ab interlocutoria per quam	https://scta.info/resource/wef6td-d1e788-Dd1e276	agrees	Licet ab interlocutoria per quam	VI 2.15.12	agrees	Licet ab interlocutoria per quam	yes
+3381	VI 1.6.14	shown	Licet canon a felicis recordationis	https://scta.info/resource/wef6td-d1e178-Dd1e1128	agrees	Licet canon a felicis recordationis	VI 1.6.14	agrees	Licet canon a felicis recordationis	yes
+3386	VI 3.4.2	ocr-rejected	Licet ecclesiarum personarum	https://scta.info/resource/wef6td-d1e874-Dd1e124	differs	Licet ecclesiarum personatuum	VI 3.4.2	differs	Licet ecclesiarum personatuum	no
+3387	VI 3.4.28	shown	Licet episcopus beneficium	https://scta.info/resource/wef6td-d1e874-Dd1e540	agrees	Licet episcopus beneficium	VI 3.4.28	agrees	Licet episcopus beneficium	yes
+3392	VI 5.11.14	shown	Licet excommunicationis sententia	https://scta.info/resource/wef6td-d1e1572-Dd1e1051	agrees	Licet excommunicationis sententia	VI 5.11.14	agrees	Licet excommunicationis sententia	yes
+3397	VI 1.13.2	shown	Licet in officialem episcopi	https://scta.info/resource/wef6td-d1e319-Dd1e149	agrees	Licet in officialem episcopi	VI 1.13.2	agrees	Licet in officialem episcopi	yes
+3399	VI 3.10.1	ocr-rejected	Licet in tua diocesi aliqui	https://scta.info/resource/wef6td-d1e995-Dd1e109	differs	Licet in tua dioecesi aliqui	VI 3.10.1	differs	Licet in tua dioecesi aliqui	no
+3400	VI 1.19.7	shown	Licet is qui procurator constituitur	https://scta.info/resource/wef6td-d1e440-Dd1e386	agrees	Licet is qui procurator constituitur	VI 1.19.7	agrees	Licet is qui procurator constituitur	yes
+3403	VI 2.11.2	shown	Licet mulieres quae alienationibus	https://scta.info/resource/wef6td-d1e728-Dd1e124	agrees	Licet mulieres quae alienationibus	VI 2.11.2	agrees	Licet mulieres quae alienationibus	yes
+3408	VI 3.12.4	shown	Licet pater minores filios	https://scta.info/resource/wef6td-d1e1056-Dd1e158	agrees (different SCTA numbering or placement)	Licet pater minores filios	VI 3.12.4	agrees	Licet pater minores filios	yes
+3415	VI 1.2.1	shown	Licet Romanus pontifex	https://scta.info/resource/wef6td-d1e88-Dd1e109	agrees	Licet Romanus Pontifex	VI 1.2.1	agrees	Licet Romanus Pontifex	yes
+3422	VI 5.7.11	shown	Licet vobis concessum existat	https://scta.info/resource/wef6td-d1e1491-Dd1e763	agrees	Licet vobis concessum exsistat	VI 5.7.11	agrees	Licet vobis concessum exsistat	yes
+3448	Clem. 2.7.1	shown	Litteris nostris quibus nos	https://scta.info/resource/kdhaWs-d1e277-Dd1e108	agrees	Literis nostris quibus nos	Clem. 2.7.1	agrees	Literis nostris quibus nos	yes
+3454	VI 5.13.48	shown	Locupletari non debet aliquis	https://scta.info/resource/wef6td-d1e1612-d1e438	agrees	Locupletari non debet aliquis	VI 5.13.48	agrees	Locupletari non debet aliquis	yes
+3465	VI 2.1.1	ocr-rejected	Iuris esse ambiguum non videtur	https://scta.info/resource/wef6td-d1e526-Dd1e109	agrees	Iuris esse ambiguum non videtur	VI 2.1.1	agrees	Iuris esse ambiguum non videtur	yes
+3490	VI 3.4.10	shown	Mandato nostro sub ea forma	https://scta.info/resource/wef6td-d1e874-Dd1e252	agrees	Mandato nostro sub ea forma	VI 3.4.10	agrees	Mandato nostro sub ea forma	yes
+3493	VI 3.4.41	shown	Mandatum apostolicum tibi	https://scta.info/resource/wef6td-d1e874-Dd1e749	agrees	Mandatum apostolicum tibi	VI 3.4.41	agrees	Mandatum apostolicum tibi	yes
+3515	VI 2.10.1	shown	Mediatores per quos scelus simonie	https://scta.info/resource/wef6td-d1e707-Dd1e109	agrees	Mediatores per quos scelus simoniae	VI 2.10.1	agrees	Mediatores per quos scelus simoniae	yes
+3573	Clem. 3.4.1	shown	Monasteriorum et aliarum administrationum	https://scta.info/resource/kdhaWs-d1e393-Dd1e108	agrees	Monasteriorum et aliarum administrationum	Clem. 3.4.1	agrees	Monasteriorum et aliarum administrationum	yes
+3579	VI 5.13.25	shown	Mora sua cuilibet est nociva	https://scta.info/resource/wef6td-d1e1612-d1e280	agrees	Mora sua cuilibet est nociva	VI 5.13.25	agrees	Mora sua cuilibet est nociva	yes
+3598	VI 2.1.2	shown	Mulieres quas vagari non convenit	https://scta.info/resource/wef6td-d1e526-Dd1e124	agrees	Mulieres quas vagari non convenit	VI 2.1.2	agrees	Mulieres quas vagari non convenit	yes
+3620	Clem. 5.3.1	shown	Multorum querela sedis apostolicae	https://scta.info/resource/kdhaWs-d1e626-Dd1e108	agrees	Multorum querela sedis apostolicae	Clem. 5.3.1	agrees	Multorum querela sedis apostolicae	yes
+3621	Clem. 5.8.2	shown	Multorum ad nos gravis querela	https://scta.info/resource/kdhaWs-d1e687-Dd1e136	agrees	Multorum ad nos gravis querela	Clem. 5.8.2	agrees	Multorum ad nos gravis querela	yes
+3626	VI 5.13.33	ocr-rejected	Mutari consilium quis non potest	https://scta.info/resource/wef6td-d1e1612-d1e333	differs	Mutare consilium quis non potest	VI 5.13.33	differs	Mutare consilium quis non potest	no
+3639	VI 5.2.10	ocr-rejected	Ne aliqui dubitationem sollicitam	https://scta.info/resource/wef6td-d1e1390-Dd1e674	agrees	Ne aliqui dubitationem sollicitam	VI 5.2.10	agrees	Ne aliqui dubitationem sollicitam	yes
+3640	VI 5.7.5	ocr-rejected	Ne aliqui de indultis apostolicis	https://scta.info/resource/wef6td-d1e1491-Dd1e354	differs	Ne aliqui de induitis apostolicis	VI 5.7.5	agrees	Ne aliqui de indultis apostolicis	yes	accepted: Legal Concepts confirms Gazlimed; the SCTA reading is a slip
+3643	VI 3.7.3	shown	Ne captandae alienae mortis	https://scta.info/resource/wef6td-d1e935-Dd1e146	agrees	Ne captandae alienae mortis	VI 3.7.3	agrees	Ne captandae alienae mortis	yes
+3644	Clem. 3.5.1	shown	Ne concessione iuris utentibus	https://scta.info/resource/kdhaWs-d1e406-Dd1e108	agrees	Ne concessione iuris utentibus	Clem. 3.5.1	agrees	Ne concessione iuris utentibus	yes
+3651	Clem. 3.10.1	shown	Ne in agro dominico sacra	https://scta.info/resource/kdhaWs-d1e466-Dd1e108	agrees	Ne in agro dominico sacra	Clem. 3.10.1	agrees	Ne in agro dominico sacra	yes
+3660	Clem. 1.3.2	shown	Ne Romani electioni pontificis	https://scta.info/resource/kdhaWs-d1e87-Dd1e123	agrees	Ne Romani electioni Pontificis	Clem. 1.3.2	agrees	Ne Romani electioni Pontificis	yes
+3701	VI 4.3.1	shown	Nedum inter baptizatum	https://scta.info/resource/wef6td-d1e1344-Dd1e109	agrees	Nedum inter baptizatum	VI 4.3.1	agrees	Nedum inter baptizatum	yes
+3720	VI 1.6.15	shown	Nemo deinceps parrochialem	https://scta.info/resource/wef6td-d1e178-Dd1e1199	agrees	Nemo deinceps parochialem	VI 1.6.15	agrees	Nemo deinceps parochialem	yes
+3731	VI 5.13.6	ocr-rejected	Nemo potest ad impossibile legari	https://scta.info/resource/wef6td-d1e1612-d1e146	differs	Nemo potest ad impossibile obligari	VI 5.13.6	differs	Nemo potest ad impossibile obligari	no
+3803	Clem. 5.3.2	shown	Nolentes splendorem solitum	https://scta.info/resource/kdhaWs-d1e626-Dd1e158	agrees	Nolentes splendorem solitum	Clem. 5.3.3	agrees	Nolentes splendorem solitum	yes
+3831	VI 5.13.22	shown	Non debet aliquis alterius odio	https://scta.info/resource/wef6td-d1e1612-d1e259	agrees	Non debet aliquis alterius odio	VI 5.13.22	agrees	Non debet aliquis alterius odio	yes
+3854	VI 5.13.60	shown	Non est in mora qui potest	https://scta.info/resource/wef6td-d1e1612-d1e521	agrees	Non est in mora qui potest	VI 5.13.60	agrees	Non est in mora qui potest	yes
+3860	VI 5.13.58	shown	Non est obligatorium contra	https://scta.info/resource/wef6td-d1e1612-d1e507	agrees	Non est obligatorium contra	VI 5.13.58	agrees	Non est obligatorium contra	yes
+3866	VI 5.13.19	shown	Non est sine culpa qui rei	https://scta.info/resource/wef6td-d1e1612-d1e238	agrees	Non est sine culpa qui rei	VI 5.13.19	agrees	Non est sine culpa qui rei	yes
+3871	VI 1.4.3	shown	Non est dum tamen alias	https://scta.info/resource/wef6td-d1e137-Dd1e192	agrees	Non est dum tamen alias	VI 1.4.3	agrees	Non est dum tamen alias	yes
+3875	VI 5.13.18	shown	Non firmatur tractu temporis	https://scta.info/resource/wef6td-d1e1612-d1e230	agrees	Non firmatur tractu temporis	VI 5.13.18	agrees	Non firmatur tractu temporis	yes
+3882	VI 1.19.1	shown	Non indiscrete iudex censetur	https://scta.info/resource/wef6td-d1e440-Dd1e109	agrees	Non indiscrete iudex censetur	VI 1.19.1	agrees	Non indiscrete iudex censetur	yes
+3919	VI 5.13.32	shown	Non licet actori quod reo	https://scta.info/resource/wef6td-d1e1612-d1e327	agrees	Non licet actori quod reo	VI 5.13.32	agrees	Non licet actori quod reo	yes
+3973	Clem. 1.10.2	shown	Non potest procurator ad agendum	https://scta.info/resource/kdhaWs-d1e172-Dd1e123	agrees	Non potest procurator ad agendum	Clem. 1.10.2	agrees	Non potest procurator ad agendum	yes
+3977	VI 3.4.21	shown	Non potest dispensatio super	https://scta.info/resource/wef6td-d1e874-Dd1e427	agrees	Non potest dispensatio super	VI 3.4.21	agrees	Non potest dispensatio super	yes
+3979	VI 5.13.52	shown	Non praestat impedimentum	https://scta.info/resource/wef6td-d1e1612-d1e466	agrees	Non praestat impedimentum	VI 5.13.52	agrees	Non praestat impedimentum	yes
+3981	VI 1.4.2	shown	Non putamus illam consuetudinem	https://scta.info/resource/wef6td-d1e137-Dd1e188	agrees	Non putamus illam consuetudinem	VI 1.4.2	agrees	Non putamus illam consuetudinem	yes
+4007	VI 2.15.7	shown	Non solum innovata post appellationem	https://scta.info/resource/wef6td-d1e788-Dd1e200	agrees	Non solum innovata post appellationem	VI 2.15.7	agrees	Non solum innovata post appellationem	yes
+4008	VI 3.14.2	shown	Non solum etc. Licet zelum	https://scta.info/resource/wef6td-d1e1076-Dd1e124	agrees	Non solum … Licet zelum	VI 3.14.2	agrees	Non solum … Licet zelum	yes
+4087	VI 2.4.3	ocr-rejected	Nulla tibi iudex iniuriam fecisse	https://scta.info/resource/wef6td-d1e586-Dd1e139	differs	Nullam tibi iudex iniuriam fecisse	VI 2.4.3	differs	Nullam tibi iudex iniuriam fecisse	no
+4106	VI 1.6.8	shown	Nulli licere decernimus	https://scta.info/resource/wef6td-d1e178-Dd1e840	agrees	Nulli licere decernimus	VI 1.6.8	agrees	Nulli licere decernimus	yes
+4150	VI 1.9.4	shown	Nullus episcopus vel quivis alius	https://scta.info/resource/wef6td-d1e238-Dd1e268	agrees (different SCTA numbering or placement)	Nullus episcopus vel quivis alius	VI 1.9.4	agrees	Nullus episcopus vel quivis alius	yes
+4153	VI 5.13.62	shown	Nullus ex consilio dummodo	https://scta.info/resource/wef6td-d1e1612-d1e534	agrees	Nullus ex consilio dummodo	VI 5.13.62	agrees	Nullus ex consilio dummodo	yes
+4180	VI 5.13.20	ocr-rejected	Nulli pluribus uti defensionibus	https://scta.info/resource/wef6td-d1e1612-d1e246	differs	Nullus pluribus uti defensionibus	VI 5.13.20	differs	Nullus pluribus uti defensionibus	no
+4192	VI 1.6.28	shown	Nullus religiosus ad abbatiam	https://scta.info/resource/wef6td-d1e178-Dd1e2325	agrees	Nullus religiosus ad abbatiam	VI 1.6.28	agrees	Nullus religiosus ad abbatiam	yes
+4256	VI 5.13.15	shown	Odia restringi et favores	https://scta.info/resource/wef6td-d1e1612-d1e213	agrees	Odia restringi et favores	VI 5.13.15	agrees	Odia restringi et favores	yes
+4264	VI 1.15.1	shown	Officii nostri debitum remediis	https://scta.info/resource/wef6td-d1e359-Dd1e109	agrees	Officii nostri debitum remediis	VI 1.15.1	agrees	Officii nostri debitum remediis	yes
+4374	VI 1.16.3	shown	Ordinarii locorum subditos suos	https://scta.info/resource/wef6td-d1e379-Dd1e280	agrees	Ordinarii locorum subditos suos	VI 1.16.3	agrees	Ordinarii locorum subditos suos	yes
+4398	VI 1.18.1	shown	Pactum cum rectore parrochialis	https://scta.info/resource/wef6td-d1e420-Dd1e109	agrees	Pactum cum rectore parochialis	VI 1.18.1	agrees	Pactum cum rectore parochialis	yes
+4422	Clem. 2.11.2	shown	Pastoralis cura sollicitudinis	https://scta.info/resource/kdhaWs-d1e326-Dd1e120	agrees	Pastoralis cura sollicitudinis	Clem. 2.11.2	agrees	Pastoralis cura sollicitudinis	yes
+4424	VI 3.5.1	shown	Pastoralis officii debitum exequentes	https://scta.info/resource/wef6td-d1e895-Dd1e109	agrees	Pastoralis officii debitum exsequentes	VI 3.5.1	agrees	Pastoralis officii debitum exsequentes	yes
+4455	VI 5.13.5	shown	Peccati venia non datur	https://scta.info/resource/wef6td-d1e1612-d1e140	agrees	Peccati venia non datur	VI 5.13.5	agrees	Peccati venia non datur	yes
+4457	VI 5.13.4	shown	Peccatum non dimittitur nisi	https://scta.info/resource/wef6td-d1e1612-d1e133	agrees	Peccatum non dimittitur nisi	VI 5.13.4	agrees	Peccatum non dimittitur nisi	yes
+4463	VI 4.3.2	shown	Per catechismum qui praecedit	https://scta.info/resource/wef6td-d1e1344-Dd1e134	agrees	Per catechismum qui praecedit	VI 4.3.2	agrees	Per catechismum qui praecedit	yes
+4464	VI 5.7.9	ocr-rejected	Per exemptionem ecclesiae	https://scta.info/resource/wef6td-d1e1491-Dd1e609	agrees	Per exemptionem ecclesiae	VI 5.7.9	agrees	Per exemptionem ecclesiae	yes
+4465	VI 5.2.17	shown	Per hoc quod negotium	https://scta.info/resource/wef6td-d1e1390-Dd1e1134	agrees	Per hoc quod negotium	VI 5.2.17	agrees	Per hoc quod negotium	yes
+4471	Clem. 3.2.2	shown	Per litteras a sede apostolica	https://scta.info/resource/kdhaWs-d1e369-Dd1e123	agrees	Per literas a sede apostolica	Clem. 3.2.2	agrees	Per literas a sede apostolica	yes
+4510	VI 1.10.1	ocr-rejected	Permittimus ut episcopi cum his	https://scta.info/resource/wef6td-d1e258-Dd1e111	differs	Permittimus ut episcopi cum iis	VI 1.10.1	differs	Permittimus ut episcopi cum iis	no
+4518	VI 1.5.1	shown	Perpetuo prohibemus edicto	https://scta.info/resource/wef6td-d1e158-Dd1e109	agrees	Perpetuo prohibemus edicto	VI 1.5.1	agrees	Perpetuo prohibemus edicto	yes
+4519	VI 1.6.7	ocr-rejected	Perpetuae sanctionis oraculo	https://scta.info/resource/wef6td-d1e178-Dd1e809	differs	Perpetuo sanctionis oraculo	VI 1.6.7	differs	Perpetuo sanctionis oraculo	no
+4520	VI 3.20.5	shown	Perpetuo declaramus edicto	https://scta.info/resource/wef6td-d1e1197-Dd1e173	agrees	Perpetuo declaramus edicto	VI 3.20.5	agrees	Perpetuo declaramus edicto	yes
+4576	VI 2.12.1	shown	Pia consideratione statuit	https://scta.info/resource/wef6td-d1e735-Dd1e109	agrees	Pia consideratione statuit	VI 2.12.1	agrees	Pia consideratione statuit	yes
+4660	VI 5.13.40	shown	Pluralis locutio duorum numero	https://scta.info/resource/wef6td-d1e1612-d1e383	agrees	Pluralis locutio duorum numero	VI 5.13.40	agrees	Pluralis locutio duorum numero	yes
+4662	Clem. 3.12.2	shown	Plures ab uno ex patronis	https://scta.info/resource/kdhaWs-d1e491-Dd1e123	agrees	Plures ab uno ex patronis	Clem. 3.12.2	differs	Mures ab uno ex patronis	yes
+4665	VI 5.13.35	shown	Plus semper in se continet	https://scta.info/resource/wef6td-d1e1612-d1e348	agrees	Plus semper in se continet	VI 5.13.35	agrees	Plus semper in se continet	yes
+4710	VI 5.13.2	ocr-rejected	Possessor maleficii ullo tempore	https://scta.info/resource/wef6td-d1e1612-d1e121	differs	Possessor malae fidei ullo tempore	VI 5.13.2	differs	Possessor malae fidei ullo tempore	no
+4732	VI 5.1.1	ocr-rejected	Postquam coram eo cui	https://scta.info/resource/wef6td-d1e1370-Dd1e111	differs	Postquam coram eo qui	VI 5.1.1	differs	Postquam coram eo qui	no
+4757	VI 5.13.68	ocr-rejected	Potest quis per alium	https://scta.info/resource/wef6td-d1e1612-d1e580	agrees	Potest quis per alium	VI 5.13.68	agrees	Potest quis per alium	yes
+4780	VI 5.4.2	shown	Praelatis vel clericis quibuscumque	https://scta.info/resource/wef6td-d1e1430-Dd1e109	agrees (different SCTA numbering or placement)	Praelatis vel clericis quibuscunque	VI 5.4.2	agrees	Praelatis vel clericis quibuscunque	yes
+4794	Clem. 3.13.3	shown	Praesenti constitutione iubemus	https://scta.info/resource/kdhaWs-d1e503-Dd1e135	agrees	Praesenti constitutione iubemus	Clem. 3.13.3	agrees	Praesenti constitutione iubemus	yes
+4795	Clem. 3.15.1	shown	Praesenti prohibemus edicto	https://scta.info/resource/kdhaWs-d1e527-Dd1e108	agrees	Praesenti prohibemus edicto	Clem. 3.15.1	agrees	Praesenti prohibemus edicto	yes
+4797	VI 1.15.3	shown	Praesenti declaramus edicto	https://scta.info/resource/wef6td-d1e359-Dd1e182	agrees	Praesenti declaramus edicto	VI 1.15.3	agrees	Praesenti declaramus edicto	yes
+4798	VI 1.16.9	shown	Praesenti prohibemus edicto	https://scta.info/resource/wef6td-d1e379-Dd1e665	agrees	Praesenti prohibemus edicto	VI 1.16.9	agrees	Praesenti prohibemus edicto	yes
+4799	VI 3.4.34	shown	Praesenti declaramus edicto	https://scta.info/resource/wef6td-d1e874-Dd1e637	agrees	Praesenti declaramus edicto	VI 3.4.34	agrees	Praesenti declaramus edicto	yes
+4800	VI 5.11.10	shown	Presenti generali declaramus	https://scta.info/resource/wef6td-d1e1572-Dd1e839	agrees	Praesenti generali declaramus	VI 5.11.10	agrees	Praesenti generali declaramus	yes
+4804	VI 2.10.2	ocr-rejected	Praesentium auctoritate mandamus	https://scta.info/resource/wef6td-d1e707-Dd1e124	agrees	Praesentium auctoritate mandamus	VI 2.10.2	differs	Praesentium 1 auctoritate mandamus	yes
+4808	VI 5.2.6	shown	Praesidentes regimini alicuius	https://scta.info/resource/wef6td-d1e1390-Dd1e362	agrees	Praesidentes regimini alicuius	VI 5.2.6	agrees	Praesidentes regimini alicuius	yes
+4811	VI 5.13.47	shown	Praesumitur ignorantia ubi	https://scta.info/resource/wef6td-d1e1612-d1e432	agrees	Praesumitur ignorantia ubi	VI 5.13.47	agrees	Praesumitur ignorantia ubi	yes
+4878	VI 3.18.1	shown	Presbyteri qui ad curam populi	https://scta.info/resource/wef6td-d1e1157-Dd1e109	agrees	Presbyteri qui ad curam populi	VI 3.18.1	agrees	Presbyteri qui ad curam populi	yes
+4928	VI 5.13.7	shown	Privilegium personale personam	https://scta.info/resource/wef6td-d1e1612-d1e152	agrees	Privilegium personale personam	VI 5.13.7	agrees	Privilegium personale personam	yes
+4936	VI 5.4.1	shown	Pro humani redemptione generis	https://scta.info/resource/wef6td-d1e1430-Dd1e109	agrees	Pro humani redemptione generis	VI 5.4.1	agrees	Pro humani redemptione generis	yes
+4943	VI 5.13.36	shown	Pro possessore habetur qui dolo	https://scta.info/resource/wef6td-d1e1612-d1e354	agrees	Pro possessore habetur qui dolo	VI 5.13.36	agrees	Pro possessore habetur qui dolo	yes
+4954	VI 1.19.9	shown	Procurator non aliter censetur	https://scta.info/resource/wef6td-d1e440-Dd1e463	agrees	Procurator non aliter censetur	VI 1.19.9	agrees	Procurator non aliter censetur	yes
+4955	VI 1.6.38	shown	Procurator ad appellandum	https://scta.info/resource/wef6td-d1e178-Dd1e2884	agrees	Procurator ad appellandum	VI 1.6.38	agrees	Procurator ad appellandum	yes
+4956	Clem. 1.10.4	shown	Procuratorem a praelato rectore	https://scta.info/resource/kdhaWs-d1e172-Dd1e157	agrees	Procuratorem a praelato rectore	Clem. 1.10.4	agrees	Procuratorem a praelato rectore	yes
+5002	VI 1.6.44	shown	Provida consideratione	https://scta.info/resource/wef6td-d1e178-Dd1e3359	agrees	Provida consideratione	VI 1.6.44	agrees	Provida consideratione	yes
+5039	VI 5.13.28	shown	Quae a iure communi exorbitant	https://scta.info/resource/wef6td-d1e1612-d1e301	agrees	Quae a iure communi exorbitant	VI 5.13.28	agrees	Quae a iure communi exorbitant	yes
+5045	VI 5.13.64	ocr-rejected	Quae contra ius sunt debent utique	https://scta.info/resource/wef6td-d1e1612-d1e551	differs	Quae contra ius fiunt debent utique	VI 5.13.64	differs	Quae contra ius fiunt debent utique	no
+5047	Clem. 1.7.1	shown	Quae de ecclesiis curam	https://scta.info/resource/kdhaWs-d1e136-Dd1e108	agrees	Quae de ecclesiis curam	Clem. 1.7.1	agrees	Quae de ecclesiis curam	yes
+5125	VI 1.6.6	shown	Quam sit ecclesiis ipsarum	https://scta.info/resource/wef6td-d1e178-Dd1e733	agrees	Quam sit ecclesiis ipsarum	VI 1.6.6	agrees	Quam sit ecclesiis ipsarum	yes
+5129	Clem. 2.12.4	shown	Quamdiu appellationis prosecutio	https://scta.info/resource/kdhaWs-d1e338-Dd1e157	agrees	Quamdiu appellationis prosecutio	Clem. 2.12.4	agrees	Quamdiu appellationis prosecutio	yes
+5137	VI 1.6.18	shown	Quamquam in casu negligentiae	https://scta.info/resource/wef6td-d1e178-Dd1e1885	agrees	Quanquam in casu negligentiae	VI 1.6.18	differs	Ouanquam in casu negligentiae	yes
+5138	VI 3.20.4	shown	Quamquam pedagiorum exactiones	https://scta.info/resource/wef6td-d1e1197-Dd1e158	agrees	Quanquam pedagiorum exactiones	VI 3.20.4	agrees	Quanquam pedagiorum exactiones	yes
+5139	VI 5.5.2	shown	Quanquam usurarii manifesti	https://scta.info/resource/wef6td-d1e1451-Dd1e186	agrees	Quanquam usurarii manifesti	VI 5.5.2	agrees	Quanquam usurarii manifesti	yes
+5148	Clem. 2.12.2	shown	Quamvis rigor iuris exposcat	https://scta.info/resource/kdhaWs-d1e338-Dd1e123	agrees	Quamvis rigor iuris exposcat	Clem. 2.12.2	agrees	Quamvis rigor iuris exposcat	yes
+5149	Clem. 2.2.1	shown	Quamvis sacris canonibus	https://scta.info/resource/kdhaWs-d1e216-Dd1e108	agrees	Quamvis sacris canonibus	Clem. 2.2.1	agrees	Quamvis sacris canonibus	yes
+5157	VI 1.14.6	shown	Quamvis alicui vices tuas	https://scta.info/resource/wef6td-d1e339-Dd1e288	agrees	Quamvis alicui vices tuas	VI 1.14.6	agrees	Quamvis alicui vices tuas	yes
+5158	VI 1.16.8	shown	Quamvis super cessationibus	https://scta.info/resource/wef6td-d1e379-Dd1e549	agrees	Quamvis super cessationibus	VI 1.16.8	agrees	Quamvis super cessationibus	yes
+5159	VI 1.18.2	shown	Quamvis pactum patri factum	https://scta.info/resource/wef6td-d1e420-Dd1e140	agrees	Quamvis pactum patri factum	VI 1.18.2	agrees	Quamvis pactum patri factum	yes
+5160	VI 1.19.2	shown	Quamvis procurator possit	https://scta.info/resource/wef6td-d1e440-Dd1e154	agrees	Quamvis procurator possit	VI 1.19.2	differs	Ouamvis procurator possit	yes
+5161	VI 1.3.8	shown	Quamvis is cuius gratia	https://scta.info/resource/wef6td-d1e108-Dd1e361	agrees	Quamvis is cuius gratia	VI 1.3.8	agrees	Quamvis is cuius gratia	yes
+5162	VI 1.6.10	shown	Quamvis constitutio felicis recordationis	https://scta.info/resource/wef6td-d1e178-Dd1e908	agrees	Quamvis constitutio felicis recordationis	VI 1.6.10	agrees	Quamvis constitutio felicis recordationis	yes
+5163	VI 3.4.38	shown	Quamvis tibi nuper in genere	https://scta.info/resource/wef6td-d1e874-Dd1e700	agrees	Quamvis tibi nuper in genere	VI 3.4.38	agrees	Quamvis tibi nuper in genere	yes
+5164	VI 3.4.4	ocr-rejected	Quamvis plenissima sic alias	https://scta.info/resource/wef6td-d1e874-Dd1e155	differs	Quamvis plenissima sit alias	VI 3.4.4	differs	Quamvis plenissima sit alias	no
+5165	VI 4.3.3	shown	Quamvis non plures quam unus	https://scta.info/resource/wef6td-d1e1344-Dd1e149	agrees	Quamvis non plures quam unus	VI 4.3.3	agrees	Quamvis non plures quam unus	yes
+5166	VI 5.9.3	shown	Quamvis ad reorum custodiam	https://scta.info/resource/wef6td-d1e1531-Dd1e253	agrees	Quamvis ad reorum custodiam	VI 5.9.3	agrees	Quamvis ad reorum custodiam	yes
+5236	VI 1.19.4	shown	Qui ad agendum et defendendum	https://scta.info/resource/wef6td-d1e440-Dd1e232	agrees	Qui ad agendum et defendendum	VI 1.19.4	agrees	Qui ad agendum et defendendum	yes
+5237	VI 5.13.71	shown	Qui ad agendum admittitur	https://scta.info/resource/wef6td-d1e1612-d1e601	agrees	Qui ad agendum admittitur	VI 5.13.71	agrees	Qui ad agendum admittitur	yes
+5266	VI 1.6.20	shown	Qui contra certam et nominatam	https://scta.info/resource/wef6td-d1e178-Dd1e1964	agrees	Qui contra certam et nominatam	VI 1.6.20	agrees	Qui contra certam et nominatam	yes
+5294	VI 5.13.72	shown	Qui facit per alium est perinde	https://scta.info/resource/wef6td-d1e1612-d1e609	agrees	Qui facit per alium est perinde	VI 5.13.72	agrees	Qui facit per alium est perinde	yes
+5297	VI 1.19.5	shown	Qui generaliter constituitur	https://scta.info/resource/wef6td-d1e440-Dd1e267	agrees	Qui generaliter constituitur	VI 1.19.5	agrees	Qui generaliter constituitur	yes
+5331	VI 3.14.5	shown	Qui post votum a se	https://scta.info/resource/wef6td-d1e1076-Dd1e173	agrees	Qui post votum a se	VI 3.14.5	agrees	Qui post votum a se	yes
+5335	VI 5.13.54	ocr-rejected	Qui prior est tempore	https://scta.info/resource/wef6td-d1e1612-d1e480	agrees	Qui prior est tempore	VI 5.13.54	agrees	Qui prior est tempore	yes
+5354	VI 5.13.55	shown	Qui sentit onus sentire debet	https://scta.info/resource/wef6td-d1e1612-d1e486	agrees	Qui sentit onus sentire debet	VI 5.13.55	agrees	Qui sentit onus sentire debet	yes
+5366	VI 5.13.43	shown	Qui tacet consentire videtur	https://scta.info/resource/wef6td-d1e1612-d1e404	agrees	Qui tacet consentire videtur	VI 5.13.43	agrees	Qui tacet consentire videtur	yes
+5397	Clem. 3.11.2	shown	Quia contingit interdum quod xenodochiorum	https://scta.info/resource/kdhaWs-d1e479-Dd1e123	agrees	Quia contingit interdum quod xenodochiorum	Clem. 3.11.2	agrees	Quia contingit interdum quod xenodochiorum	yes
+5399	VI 3.7.1	shown	Quia cunctis etc. Proponebatur	https://scta.info/resource/wef6td-d1e935-Dd1e109	agrees	Quia cunctis … Proponebatur	VI 3.7.1	agrees	Quia cunctis … Proponebatur	yes
+5421	VI 1.18.3	ocr-rejected	Quia ex eo quod fratres Minores	https://scta.info/resource/wef6td-d1e420-Dd1e169	differs	Quia ex eo quod fratres Praedicatores	VI 1.18.3	differs	Quia ex eo quod fratres Praedicatores	no
+5442	VI 3.23.1	ocr-rejected	Quia nonnulli habentes temporale officium	https://scta.info/resource/wef6td-d1e1258-Dd1e112	differs	Quia nonnulli habentes temporale dominium	VI 3.23.1	differs	Quia nonnulli habentes temporale dominium	no
+5453	VI 5.11.4	shown	Quia periculosum est episcopis	https://scta.info/resource/wef6td-d1e1572-Dd1e294	agrees	Quia periculosum est episcopis	VI 5.11.4	agrees	Quia periculosum est episcopis	yes
+5454	VI 1.16.4	ocr-rejected	Quia plerique praelati non sine multae	https://scta.info/resource/wef6td-d1e379-Dd1e383	differs	Quia pleri que praelati non sine multa	VI 1.16.4	differs	Quia plerique praelati non sine multa	no
+5458	VI 1.14.2	shown	Quia pontificali dignitate praeditis	https://scta.info/resource/wef6td-d1e339-Dd1e135	agrees	Quia pontificali dignitate praeditis	VI 1.14.2	agrees	Quia pontificali dignitate praeditis	yes
+5462	Clem. 1.5.1	shown	Quia regulares praelati prioratus	https://scta.info/resource/kdhaWs-d1e112-Dd1e108	agrees	Quia regulares praelati prioratus	Clem. 1.5.1	agrees	Quia regulares praelati prioratus	yes
+5466	VI 3.4.15	shown	Quia saepe dubitatur a multis	https://scta.info/resource/wef6td-d1e874-Dd1e327	agrees	Quia saepe dubitatur a multis	VI 3.4.15	agrees	Quia saepe dubitatur a multis	yes
+5528	VI 5.11.11	shown	Quicumque pro eo quod in reges	https://scta.info/resource/wef6td-d1e1572-Dd1e861	agrees	Quicunque pro eo quod in reges	VI 5.11.11	agrees	Quicunque pro eo quod in reges	yes
+5529	VI 5.2.2	shown	Quicumque haereticos credentes	https://scta.info/resource/wef6td-d1e1390-Dd1e142	agrees	Quicunque haereticos credentes	VI 5.2.2	agrees	Quicunque haereticos credentes	yes
+5663	VI 5.13.67	shown	Quod alicui suo non licet	https://scta.info/resource/wef6td-d1e1612-d1e574	agrees	Quod alicui suo non licet	VI 5.13.67	agrees	Quod alicui suo non licet	yes
+5763	Clem. 1.3.6	shown	Quod circa religiosorum electiones	https://scta.info/resource/kdhaWs-d1e87-Dd1e219	agrees	Quod circa religiosorum electiones	Clem. 1.3.6	agrees	Quod circa religiosorum electiones	yes
+5803	VI 5.13.61	shown	Quod ob gratiam alicuius	https://scta.info/resource/wef6td-d1e1612-d1e526	agrees	Quod ob gratiam alicuius	VI 5.13.61	agrees	Quod ob gratiam alicuius	yes
+5806	VI 5.13.29	shown	Quod omnes tangit debet	https://scta.info/resource/wef6td-d1e1612-d1e309	agrees	Quod omnes tangit debet	VI 5.13.29	agrees	Quod omnes tangit debet	yes
+5817	VI 5.13.24	shown	Quod quis mandato facit	https://scta.info/resource/wef6td-d1e1612-d1e272	agrees	Quod quis mandato facit	VI 5.13.24	agrees	Quod quis mandato facit	yes
+5821	VI 5.13.21	shown	Quod semel placuit amplius	https://scta.info/resource/wef6td-d1e1612-d1e253	agrees	Quod semel placuit amplius	VI 5.13.21	agrees	Quod semel placuit amplius	yes
+5867	VI 3.15.1	ocr-rejected	Quod votum debeat dici sollemne	https://scta.info/resource/wef6td-d1e1096-Dd1e109	differs	Quod votum debeat dici solenne	VI 3.15.1	differs	Quod votum debeat dici solenne	no
+5890	Clem. 3.1.2	ocr-rejected	Quoniam qui obiectis vestibus	https://scta.info/resource/kdhaWs-d1e357-Dd1e123	differs	Quoniam qui abiectis vestibus	Clem. 3.1.2	differs	Quoniam qui abiectis vestibus	no
+5891	Clem. 3.17.1	shown	Quoniam ex constitutione	https://scta.info/resource/kdhaWs-d1e552-Dd1e108	agrees	Quoniam ex constitutione	Clem. 3.17.1	agrees	Quoniam ex constitutione	yes
+5907	VI 1.6.47	shown	Quoniam electione non in concordia	https://scta.info/resource/wef6td-d1e178-Dd1e3549	agrees	Quoniam electione non in concordia	VI 1.6.47	agrees	Quoniam electione non in concordia	yes
+5908	VI 1.7.1	ocr-rejected	Quoniam aliquando curiosi	https://scta.info/resource/wef6td-d1e198-Dd1e109	differs	Quoniam aliqui curiosi	VI 1.7.1	differs	Quoniam aliqui curiosi	no
+5909	VI 3.23.4	shown	Quoniam ut intelleximus	https://scta.info/resource/wef6td-d1e1258-Dd1e158	agrees	Quoniam ut intelleximus	VI 3.23.4	agrees	Quoniam ut intelleximus	yes
+5910	VI 3.7.8	ocr-rejected	Quoniam constitutione nostra	https://scta.info/resource/wef6td-d1e935-Dd1e225	differs	Quoniam ex constitutione nostra	VI 3.7.8	differs	Quoniam ex constitutione nostra	no
+5911	VI 5.11.19	shown	Quoniam in baptismo et confirmatione	https://scta.info/resource/wef6td-d1e1572-Dd1e1260	agrees	Quoniam in baptismo et confirmatione	VI 5.11.19	agrees	Quoniam in baptismo et confirmatione	yes
+5912	VI 5.2.1	shown	Quoniam episcoporum numerus	https://scta.info/resource/wef6td-d1e1390-Dd1e109	agrees	Quoniam episcoporum numerus	VI 5.2.1	agrees	Quoniam episcoporum numerus	yes
+5913	VI 5.7.12	shown	Quoniam episcopi eorumque superiores	https://scta.info/resource/wef6td-d1e1491-Dd1e814	agrees	Quoniam episcopi eorumque superiores	VI 5.7.12	agrees	Quoniam episcopi eorumque superiores	yes
+5968	VI 5.13.10	shown	Rati habitionem retro trahi	https://scta.info/resource/wef6td-d1e1612-d1e175	agrees	Ratihabitionem retrotrahi	VI 5.13.10	agrees	Ratihabitionem retrotrahi	yes
+5975	VI 5.13.9	shown	Ratum quis habere non potest	https://scta.info/resource/wef6td-d1e1612-d1e167	agrees	Ratum quis habere non potest	VI 5.13.9	agrees	Ratum quis habere non potest	yes
+6021	VI 3.17.1	shown	Religionum diversitatem nimiam	https://scta.info/resource/wef6td-d1e1137-Dd1e109	agrees	Religionum diversitatem nimiam	VI 3.17.1	agrees	Religionum diversitatem nimiam	yes
+6023	Clem. 3.8.1	shown	Religiosi quicumque qui novalium	https://scta.info/resource/kdhaWs-d1e442-Dd1e108	agrees	Religiosi quicunque qui novalium	Clem. 3.8.1	agrees	Religiosi quicunque qui novalium	yes
+6024	Clem. 5.7.1	shown	Religiosi qui clericis aut laicis	https://scta.info/resource/kdhaWs-d1e675-Dd1e108	agrees	Religiosi qui clericis aut laicis	Clem. 5.7.1	agrees	Religiosi qui clericis aut laicis	yes
+6025	VI 3.12.5	ocr-rejected	Religiosis nisi a propriis monasteriis		differs	[chapter unavailable]	VI 3.12.5	differs	Religiosi nisi a propriis monasteriis	no
+6026	Clem. 3.6.1	shown	Religiosis etiam exemptis deputatis	https://scta.info/resource/kdhaWs-d1e418-Dd1e108	agrees	Religiosis etiam exemptis deputatis	Clem. 3.6.1	agrees	Religiosis etiam exemptis deputatis	yes
+6027	VI 5.11.21	shown	Religioso qui manus violentas	https://scta.info/resource/wef6td-d1e1572-Dd1e1321	agrees	Religioso qui manus violentas	VI 5.11.21	agrees	Religioso qui manus violentas	yes
+6028	Clem. 1.10.3	shown	Religiosus procurator etsi per alium	https://scta.info/resource/kdhaWs-d1e172-Dd1e141	agrees	Religiosus procurator etsi per alium	Clem. 1.10.3	agrees	Religiosus procurator etsi per alium	yes
+6029	VI 3.11.2	ocr-rejected	Religiosus executor in sua	https://scta.info/resource/wef6td-d1e1016-Dd1e124	differs	Religiosus exsecutor ab	VI 3.11.2	differs	Religiosus exsecutor ab	no
+6083	VI 1.13.1	shown	Romana ecclesia etc. Cum Remensis	https://scta.info/resource/wef6td-d1e319-Dd1e109	agrees	Romana ecclesia … Quum Remensis	VI 1.13.1	agrees	Romana ecclesia … Quum Remensis	yes
+6084	VI 1.16.1	shown	Romana ecclesia etc. Prohibemus	https://scta.info/resource/wef6td-d1e379-Dd1e109	agrees	Romana ecclesia … Prohibemus	VI 1.16.1	agrees	Romana ecclesia … Prohibemus	yes
+6085	VI 1.8.1	shown	Romana ecclesia etc. Edictum	https://scta.info/resource/wef6td-d1e218-Dd1e111	agrees	Romana ecclesia … Edictum	VI 1.8.1	agrees	Romana ecclesia … Edictum	yes
+6086	VI 2.10.3	shown	Romana ecclesia etc. In appellationis	https://scta.info/resource/wef6td-d1e707-Dd1e139	agrees	Romana ecclesia … In appellationis	VI 2.10.3	agrees	Romana ecclesia … In appellationis	yes
+6087	VI 2.15.3	shown	Romana ecclesia etc. Cum	https://scta.info/resource/wef6td-d1e788-Dd1e139	agrees	Romana ecclesia … Quum	VI 2.15.3	agrees	Romana ecclesia … Quum	yes
+6088	VI 2.2.1	shown	Romana ecclesia etc. Nec appellationis	https://scta.info/resource/wef6td-d1e546-Dd1e109	agrees	Romana ecclesia … Nec appellationis	VI 2.2.1	agrees	Romana ecclesia … Nec appellationis	yes
+6089	VI 3.20.1	shown	Romana ecclesia etc. Statuimus	https://scta.info/resource/wef6td-d1e1197-Dd1e109	agrees	Romana ecclesia … Statuimus	VI 3.20.1	agrees	Romana ecclesia … Statuimus	yes
+6090	VI 5.10.1	shown	Romana ecclesia etc. Quaestoribus	https://scta.info/resource/wef6td-d1e1551-Dd1e109	agrees	Romana ecclesia … Quaestoribus	VI 5.10.1	agrees	Romana ecclesia … Quaestoribus	yes
+6091	VI 5.11.5	shown	Romana ecclesia etc. Caeterum	https://scta.info/resource/wef6td-d1e1572-Dd1e331	agrees (different SCTA numbering or placement)	Romana ecclesia … Ceterum	VI 5.11.5	agrees	Romana ecclesia … Ceterum	yes
+6092	VI 5.9.1	shown	Romana ecclesia etc. Licet	https://scta.info/resource/wef6td-d1e1531-Dd1e109	agrees	Romana ecclesia … Licet	VI 5.9.1	agrees	Romana ecclesia … Licet	yes
+6093	Clem. 2.9.1	shown	Romani principes orthodoxae fidei	https://scta.info/resource/kdhaWs-d1e301-Dd1e108	agrees	Romani principes orthodoxae fidei	Clem. 2.9.1	agrees	Romani principes orthodoxae fidei	yes
+6149	VI 2.2.2	shown	Saeculares iudices qui licet	https://scta.info/resource/wef6td-d1e546-Dd1e127	agrees	Saeculares iudices qui licet	VI 2.2.2	agrees	Saeculares iudices qui licet	yes
+6151	Clem. 5.11.2	shown	Saepe contingit quod causas	https://scta.info/resource/kdhaWs-d1e724-Dd1e126	agrees	Saepe contingit quod causas	Clem. 5.11.2	agrees	Saepe contingit quod causas	yes
+6153	VI 1.9.1	shown	Saepe contingit quod nonnulli	https://scta.info/resource/wef6td-d1e238-Dd1e111	agrees	Saepe contingit quod nonnulli	VI 1.9.1	agrees	Saepe contingit quod nonnulli	yes
+6232	VI 1.6.12	shown	Sciant cuncti qui clericos	https://scta.info/resource/wef6td-d1e178-Dd1e1031	agrees	Sciant cuncti qui clericos	VI 1.6.12	agrees	Sciant cuncti qui clericos	yes
+6241	VI 5.13.27	shown	Scienti et consentienti non fit	https://scta.info/resource/wef6td-d1e1612-d1e295	agrees	Scienti et consentienti non fit	VI 5.13.27	agrees	Scienti et consentienti non fit	yes
+6375	VI 5.13.51	shown	Semel Deo dicatum non est	https://scta.info/resource/wef6td-d1e1612-d1e458	agrees	Semel Deo dicatum non est	VI 5.13.51	agrees	Semel Deo dicatum non est	yes
+6377	VI 5.13.8	shown	Semel malus semper praesumitur	https://scta.info/resource/wef6td-d1e1612-d1e161	agrees	Semel malus semper praesumitur	VI 5.13.8	agrees	Semel malus semper praesumitur	yes
+6413	VI 2.15.10	shown	Si a iudice a quo propter	https://scta.info/resource/wef6td-d1e788-Dd1e246	agrees	Si a iudice a quo propter	VI 2.15.10	agrees	Si a iudice a quo propter	yes
+6414	Clem. 2.12.1	shown	Si a iudicibus duobus	https://scta.info/resource/kdhaWs-d1e338-Dd1e108	agrees	Si a iudicibus duobus	Clem. 2.12.1	agrees	Si a iudicibus duobus	yes
+6416	VI 3.4.31	shown	Si a Sede apostolica vel legato	https://scta.info/resource/wef6td-d1e874-Dd1e591	agrees	Si a sede apostolica vel legato	VI 3.4.31	agrees	Si a sede apostolica vel legato	yes
+6417	VI 1.14.14	shown	Si a subdelegato cui delegatus	https://scta.info/resource/wef6td-d1e339-Dd1e560	agrees	Si a subdelegato cui delegatus	VI 1.14.14	unavailable	[chapter unavailable]	yes
+6418	VI 1.6.36	shown	Si abbatem ecclesiae Romanae	https://scta.info/resource/wef6td-d1e178-Dd1e2757	agrees	Si abbatem ecclesiae Romanae	VI 1.6.36	agrees	Si abbatem ecclesiae Romanae	yes
+6421	VI 3.8.1	shown	Si ad episcopum et capitulum	https://scta.info/resource/wef6td-d1e955-Dd1e109	agrees	Si ad episcopum et capitulum	VI 3.8.1	agrees	Si ad episcopum et capitulum	yes
+6425	VI 3.14.6	shown	Si ad solum abbatem pertineat	https://scta.info/resource/wef6td-d1e1076-Dd1e191	agrees	Si ad solum abbatem pertineat	VI 3.14.6	agrees	Si ad solum abbatem pertineat	yes
+6427	VI 1.21.2	shown	Si adversus confessionem in iudicio	https://scta.info/resource/wef6td-d1e480-Dd1e142	agrees	Si adversus confessionem in iudicio	VI 1.21.2	agrees	Si adversus confessionem in iudicio	yes
+6438	VI 2.1.3	shown	Si annum quartum decimum	https://scta.info/resource/wef6td-d1e526-Dd1e139	agrees	Si annum quartum decimum	VI 2.1.3	agrees	Si annum quartum decimum	yes
+6439	Clem. 2.4.1	shown	Si ante diffinitivam sententiam	https://scta.info/resource/kdhaWs-d1e240-d1e111	agrees	Si ante diffinitivam sententiam	Clem. 2.4.1	agrees	Si ante diffinitivam sententiam	yes
+6440	VI 3.4.35	shown	Si Apostolica sede vacante	https://scta.info/resource/wef6td-d1e874-Dd1e652	agrees	Si apostolica sede vacante	VI 3.4.35	agrees	Si apostolica sede vacante	yes
+6441	VI 3.4.22	shown	Si Apostolicae sedis legatus	https://scta.info/resource/wef6td-d1e874-Dd1e446	agrees	Si apostolicae sedis legatus	VI 3.4.22	agrees	Si apostolicae sedis legatus	yes
+6443	Clem. 2.12.6	shown	Si appellationem per negligentiam	https://scta.info/resource/kdhaWs-d1e338-Dd1e190	agrees	Si appellationem per negligentiam	Clem. 2.12.6	agrees	Si appellationem per negligentiam	yes
+6465	VI 3.4.20	shown	Si beneficia quae per Sedem	https://scta.info/resource/wef6td-d1e874-Dd1e409	agrees	Si beneficia quae per sedem	VI 3.4.20	agrees	Si beneficia quae per sedem	yes
+6466	Clem. 3.8.2	ocr-rejected	Si beneficiorum decima cuivis	https://scta.info/resource/kdhaWs-d1e442-Dd1e123	differs	Si beneficiorum decima cuiusvis	Clem. 3.8.2	differs	Si beneficiorum decima cuiusvis	no
+6468	VI 1.16.2	shown	Si canonici a divinis cessare	https://scta.info/resource/wef6td-d1e379-Dd1e191	agrees	Si canonici a divinis cessare	VI 1.16.2	agrees	Si canonici a divinis cessare	yes
+6469	VI 3.7.5	shown	Si capitulo alicuius ecclesiae	https://scta.info/resource/wef6td-d1e935-Dd1e180	agrees	Si capitulo alicuius ecclesiae	VI 3.7.5	agrees	Si capitulo alicuius ecclesiae	yes
+6473	VI 5.11.17	shown	Si civitas castrum aut villa	https://scta.info/resource/wef6td-d1e1572-Dd1e1182	agrees (different SCTA numbering or placement)	Si civitas castrum aut villa	VI 5.11.17	agrees	Si civitas castrum aut villa	yes
+6476	VI 5.11.15	ocr-rejected	Si clericos tuae iurisdictionis	https://scta.info/resource/wef6td-d1e1572-Dd1e1094	differs	Si clericos tuae iurisdictioni	VI 5.11.15	differs	Si clericos tuae iurisdictioni	no
+6478	VI 3.4.11	shown	Si clericus pro quo a Sede	https://scta.info/resource/wef6td-d1e874-Dd1e267	agrees	Si clericus pro quo a sede	VI 3.4.11	agrees	Si clericus pro quo a sede	yes
+6480	VI 1.6.37	shown	Si compromissarius in quem	https://scta.info/resource/wef6td-d1e178-Dd1e2799	agrees	Si compromissarius in quem	VI 1.6.37	agrees	Si compromissarius in quem	yes
+6484	VI 1.6.39	shown	Si confirmationem electionis	https://scta.info/resource/wef6td-d1e178-Dd1e2917	agrees	Si confirmationem electionis	VI 1.6.39	agrees	Si confirmationem electionis	yes
+6490	VI 1.6.23	ocr-rejected	Si cui eligendi potestas	https://scta.info/resource/wef6td-d1e178-Dd1e2061	agrees	Si cui eligendi potestas	VI 1.6.23	agrees	Si cui eligendi potestas	yes
+6492	VI 3.4.36	shown	Si cui nulla personarum facta	https://scta.info/resource/wef6td-d1e874-Dd1e670	agrees	Si cui nulla personarum facta	VI 3.4.36	agrees	Si cui nulla personarum facta	yes
+6499	Clem. 3.2.5	shown	Si de beneficio ad cuiuscumque	https://scta.info/resource/kdhaWs-d1e369-Dd1e169	agrees	Si de beneficio ad cuiuscunque	Clem. 3.2.5	agrees	Si de beneficio ad cuiuscunque	yes
+6500	VI 2.4.1	shown	Si de calumnia seu de veritate	https://scta.info/resource/wef6td-d1e586-Dd1e109	agrees	Si de calumnia seu de veritate	VI 2.4.1	agrees	Si de calumnia seu de veritate	yes
+6504	VI 1.14.7	ocr-rejected	Si delegatus quotiens eum abesse	https://scta.info/resource/wef6td-d1e339-Dd1e360	differs	si nollet vel malitiose	VI 1.14.7	differs	Si delegatus quoties eum abesse	no
+6507	Clem. 3.2.1	shown	Si dignitatem habenti de alia	https://scta.info/resource/kdhaWs-d1e369-Dd1e108	agrees	Si dignitatem habenti de alia	Clem. 3.2.1	agrees	Si dignitatem habenti de alia	yes
+6510	Clem. 3.16.1	shown	Si Dominum in sanctis	https://scta.info/resource/kdhaWs-d1e539-Dd1e108	agrees	Si Dominum in sanctis	Clem. 3.16.1	agrees	Si Dominum in sanctis	yes
+6514	VI 1.14.3	shown	Si duo ex tribus a	https://scta.info/resource/wef6td-d1e339-Dd1e171	agrees	Si duo ex tribus a	VI 1.14.3	agrees	Si duo ex tribus a	yes
+6517	VI 1.19.6	shown	Si duo procuratores simul	https://scta.info/resource/wef6td-d1e440-Dd1e300	agrees	Si duo procuratores simul	VI 1.19.6	agrees	Si duo procuratores simul	yes
+6519	Clem. 2.5.1	shown	Si duobus in Romana curia	https://scta.info/resource/kdhaWs-d1e253-Dd1e108	agrees	Si duobus in Romana curia	Clem. 2.5.1	agrees	Si duobus in Romana curia	yes
+6525	VI 3.21.1	shown	Si ecclesiam pollui sanguinis	https://scta.info/resource/wef6td-d1e1217-Dd1e109	agrees	Si ecclesiam pollui sanguinis	VI 3.21.1	agrees	Si ecclesiam pollui sanguinis	yes
+6527	VI 1.6.26	shown	Si electio ex eo non sortiatur	https://scta.info/resource/wef6td-d1e178-Dd1e2237	agrees	Si electio ex eo non sortiatur	VI 1.6.26	agrees	Si electio ex eo non sortiatur	yes
+6530	VI 1.3.9	shown	Si eo tempore quo tibi	https://scta.info/resource/wef6td-d1e108-Dd1e394	agrees	Si eo tempore quo tibi	VI 1.3.9	agrees	Si eo tempore quo tibi	yes
+6531	VI 1.6.45	shown	Si eo tempore quo provisionem	https://scta.info/resource/wef6td-d1e178-Dd1e3430	agrees	Si eo tempore quo provisionem	VI 1.6.45	agrees	Si eo tempore quo provisionem	yes
+6545	VI 1.16.6	ocr-rejected	Si episcopum suam diocesim	https://scta.info/resource/wef6td-d1e379-Dd1e484	differs	Si episcopus suam dioecesin	VI 1.16.6	differs	Si episcopus suam dioecesin	no
+6546	VI 1.8.3	shown	Si episcopus a paganis	https://scta.info/resource/wef6td-d1e218-Dd1e248	agrees	Si episcopus a paganis	VI 1.8.3	agrees	Si episcopus a paganis	yes
+6547	VI 3.4.37	shown	Si episcopus cui nullis personis	https://scta.info/resource/wef6td-d1e874-Dd1e685	agrees	Si episcopus cui nullis personis	VI 3.4.37	agrees	Si episcopus cui nullis personis	yes
+6548	VI 5.10.2	shown	Si episcopus suo subdito	https://scta.info/resource/wef6td-d1e1551-Dd1e149	agrees	Si episcopus suo subdito	VI 5.10.2	agrees	Si episcopus suo subdito	yes
+6568	VI 3.4.9	shown	Si eum super cuius provisione	https://scta.info/resource/wef6td-d1e874-Dd1e236	agrees	Si eum super cuius provisione	VI 3.4.9	agrees	Si eum super cuius provisione	yes
+6571	VI 1.22.1	shown	Si ex tribus arbitris te duo	https://scta.info/resource/wef6td-d1e500-Dd1e109	agrees	Si ex tribus arbitris te duo	VI 1.22.1	agrees	Si ex tribus arbitris te duo	yes
+6581	VI 1.6.11	shown	Si forte inter caetera	https://scta.info/resource/wef6td-d1e178-Dd1e985	agrees	Si forte inter cetera	VI 1.6.11	agrees	Si forte inter cetera	yes
+6585	Clem. 5.4.1	ocr-rejected	Si furiosus aut insanus	https://scta.info/resource/kdhaWs-d1e638-Dd1e108	differs	Si furiosus aut infans	Clem. 5.4.1	differs	Si furiosus aut infans	no
+6587	VI 1.3.5	shown	Si gratiose tibi a Romano pontifice	https://scta.info/resource/wef6td-d1e108-Dd1e251	agrees	Si gratiose tibi a Romano Pontifice	VI 1.3.5	agrees	Si gratiose tibi a Romano Pontifice	yes
+6595	VI 2.8.2	ocr-rejected	Sibi contra quo super dignitatibus	https://scta.info/resource/wef6td-d1e667-Dd1e127	differs	Si ii contra quos super dignitatibus	VI 2.8.2	differs	Si ii contra quos super dignitatibus	no
+6605	VI 4.2.1	shown	Si infantes ad invicem	https://scta.info/resource/wef6td-d1e1324-Dd1e109	agrees	Si infantes ad invicem	VI 4.2.1	agrees	Si infantes ad invicem	yes
+6616	VI 3.6.2	shown	Si is ad quem rectoris praesentatio	https://scta.info/resource/wef6td-d1e915-Dd1e124	agrees	Si is ad quem rectoris praesentatio	VI 3.6.2	agrees	Si is ad quem rectoris praesentatio	yes
+6617	VI 1.14.10	shown	Si is cui causa licet	https://scta.info/resource/wef6td-d1e339-Dd1e432	agrees (different SCTA numbering or placement)	Si is cui causa licet	VI 1.14.10	agrees	Si is cui causa licet	yes
+6618	VI 3.4.39	shown	Si is cui de canonicatu praebenda	https://scta.info/resource/wef6td-d1e874-Dd1e715	agrees	Si is cui de canonicatu praebenda	VI 3.4.39	agrees	Si is cui de canonicatu praebenda	yes
+6619	VI 5.1.2	shown	Si is cui contra te commissa	https://scta.info/resource/wef6td-d1e1370-Dd1e142	agrees	Si is cui contra te commissa	VI 5.1.2	agrees	Si is cui contra te commissa	yes
+6622	VI 5.11.12	shown	Si iudex laicus malefactorem	https://scta.info/resource/wef6td-d1e1572-Dd1e920	agrees	Si iudex laicus malefactorem	VI 5.11.12	agrees	Si iudex laicus malefactorem	yes
+6625	Clem. 3.2.6	shown	Si iuxta nostri formam mandati	https://scta.info/resource/kdhaWs-d1e369-Dd1e184	agrees	Si iuxta nostri formam mandati	Clem. 3.2.6	agrees	Si iuxta nostri formam mandati	yes
+6630	VI 3.19.1	shown	Si laicus ius patronatus	https://scta.info/resource/wef6td-d1e1177-Dd1e109	agrees	Si laicus ius patronatus	VI 3.19.1	agrees	Si laicus ius patronatus	yes
+6638	VI 3.4.23	shown	Si motu proprio alicui aliquod	https://scta.info/resource/wef6td-d1e874-Dd1e461	agrees	Si motu proprio alicui aliquod	VI 3.4.23	agrees	Si motu proprio alicui aliquod	yes
+6651	VI 5.7.10	shown	Si papa in aliquo privilegio	https://scta.info/resource/wef6td-d1e1491-Dd1e647	agrees	Si Papa in aliquo privilegio	VI 5.7.10	agrees	Si Papa in aliquo privilegio	yes
+6653	VI 3.11.1	shown	Si pater filium et filiam habens	https://scta.info/resource/wef6td-d1e1016-Dd1e109	agrees	Si pater filium et filiam habens	VI 3.11.1	agrees	Si pater filium et filiam habens	yes
+6655	VI 3.4.30	shown	Si pauper clericus cui	https://scta.info/resource/wef6td-d1e874-Dd1e576	agrees	Si pauper clericus cui	VI 3.4.30	agrees	Si pauper clericus cui	yes
+6667	Clem. 3.2.3	shown	Si plures obtinens dignitates	https://scta.info/resource/kdhaWs-d1e369-Dd1e138	agrees	Si plures obtinens dignitates	Clem. 3.2.3	agrees	Si plures obtinens dignitates	yes
+6668	VI 2.9.2	shown	Si post praestitum veritatis	https://scta.info/resource/wef6td-d1e687-Dd1e124	agrees	Si post praestitum veritatis	VI 2.9.2	agrees	Si post praestitum veritatis	yes
+6675	VI 3.4.8	shown	Si pro clericis pauperibus	https://scta.info/resource/wef6td-d1e874-Dd1e218	agrees	Si pro clericis pauperibus	VI 3.4.8	agrees	Si pro clericis pauperibus	yes
+6677	VI 1.3.13	ocr-rejected	Si pro te alicui decreta	https://scta.info/resource/wef6td-d1e108-Dd1e751	differs	Si pro te alicui directa	VI 1.3.13	differs	Si pro te alicui directa	no
+6678	VI 1.3.13	ocr-rejected	Si pro te alicui decreta	https://scta.info/resource/wef6td-d1e108-Dd1e751	differs	Si pro te alicui directa	VI 1.3.13	differs	Si pro te alicui directa	no
+6680	VI 1.3.10	shown	Si propter tua debita persolvenda	https://scta.info/resource/wef6td-d1e108-Dd1e427	agrees	Si propter tua debita persolvenda	VI 1.3.10	agrees	Si propter tua debita persolvenda	yes
+6704	VI 1.6.9	ocr-rejected	Si quando contingerit duobus	https://scta.info/resource/wef6td-d1e178-Dd1e874	differs	Si quando contigerit duabus	VI 1.6.9	differs	Si quando contigerit duabus	no
+6712	VI 1.19.8	shown	Si quem sub ea forma	https://scta.info/resource/wef6td-d1e440-Dd1e411	agrees	Si quem sub ea forma	VI 1.19.8	agrees	Si quem sub ea forma	yes
+6738	VI 2.13.2	shown	Si qui exigentibus culpis	https://scta.info/resource/wef6td-d1e748-Dd1e124	agrees	Si qui exigentibus culpis	VI 2.13.2	agrees	Si qui exigentibus culpis	yes
+6749	Clem. 5.8.1	shown	Si quis suadente diabolo	https://scta.info/resource/kdhaWs-d1e687-Dd1e108	agrees	Si quis suadente diabolo	Clem. 5.8.1	agrees	Si quis suadente diabolo	yes
+6750	VI 1.6.46	shown	Si quis iusto impedimento	https://scta.info/resource/wef6td-d1e178-Dd1e3469	agrees	Si quis iusto impedimento	VI 1.6.46	agrees	Si quis iusto impedimento	yes
+7016	VI 1.6.27	shown	Si religiosus cuius arbitrium	https://scta.info/resource/wef6td-d1e178-Dd1e2270	agrees	Si religiosus cuius arbitrium	VI 1.6.27	agrees	Si religiosus cuius arbitrium	yes
+7021	Clem. 3.2.4	shown	Si Romanus pontifex de beneficio	https://scta.info/resource/kdhaWs-d1e369-Dd1e154	agrees	Si Romanus Pontifex de beneficio	Clem. 3.2.4	agrees	Si Romanus Pontifex de beneficio	yes
+7031	VI 5.11.16	shown	Si sententia interdicti proferatur	https://scta.info/resource/wef6td-d1e1572-Dd1e1133	agrees	Si sententia interdicti proferatur	VI 5.11.16	agrees	Si sententia interdicti proferatur	yes
+7038	VI 3.7.6	shown	Si soli ordinario pro te	https://scta.info/resource/wef6td-d1e935-Dd1e195	agrees	Si soli ordinario pro te	VI 3.7.6	agrees	Si soli ordinario pro te	yes
+7042	VI 1.14.9	shown	Si super gratia cuiquam	https://scta.info/resource/wef6td-d1e339-Dd1e399	agrees	Si super gratia cuiquam	VI 1.14.9	agrees	Si super gratia cuiquam	yes
+7045	VI 3.4.17	shown	Si tibi absenti per tuum episcopum	https://scta.info/resource/wef6td-d1e874-Dd1e361	agrees	Si tibi absenti per tuum episcopum	VI 3.4.17	agrees	Si tibi absenti per tuum episcopum	yes
+7072	Clem. 3.4.2	shown	Si una ecclesia alteri ecclesiae	https://scta.info/resource/kdhaWs-d1e393-Dd1e123	agrees	Si una ecclesia alteri ecclesiae	Clem. 3.4.2	agrees	Si una ecclesia alteri ecclesiae	yes
+7077	VI 3.4.24	shown	Si pluribus simul in aliqua	https://scta.info/resource/wef6td-d1e874-Dd1e476	agrees	Si pluribus simul in aliqua	VI 3.4.24	agrees	Si pluribus simul in aliqua	yes
+7078	VI 1.6.33	shown	Si postquam ab electione	https://scta.info/resource/wef6td-d1e178-Dd1e2520	agrees	Si postquam ab electione	VI 1.6.33	agrees	Si postquam ab electione	yes
+7079	VI 3.4.13	shown	Si postquam canonicatum	https://scta.info/resource/wef6td-d1e874-Dd1e297	agrees	Si postquam canonicatum	VI 3.4.13	agrees	Si postquam canonicatum	yes
+7081	VI 3.4.26	shown	Si tibi concesso a nobis	https://scta.info/resource/wef6td-d1e874-Dd1e509	agrees	Si tibi concesso a nobis	VI 3.4.26	agrees	Si tibi concesso a nobis	yes
+7108	Clem. 2.12.3	shown	Sicut appellationem iudicialem	https://scta.info/resource/kdhaWs-d1e338-Dd1e141	agrees	Sicut appellationem iudicialem	Clem. 2.12.3	agrees	Sicut appellationem iudicialem	yes
+7118	VI 1.6.21	ocr-rejected	Sicut cum per formam scrutinii	https://scta.info/resource/wef6td-d1e178-Dd1e1995	agrees	Sicut quum per formam scrutinii	VI 1.6.21	agrees	Sicut quum per formam scrutinii	yes
+7251	VI 5.13.23	ocr-rejected	Sine culpa nisi sit causa	https://scta.info/resource/wef6td-d1e1612-d1e265	differs	Sine culpa nisi subsit causa	VI 5.13.23	differs	Sine culpa nisi subsit causa	no
+7256	VI 5.13.3	shown	Sine possessione praescriptio	https://scta.info/resource/wef6td-d1e1612-d1e127	agrees	Sine possessione praescriptio	VI 5.13.3	agrees	Sine possessione praescriptio	yes
+7275	VI 5.11.2	shown	Solet a nonnullis in dubium	https://scta.info/resource/wef6td-d1e1572-Dd1e191	agrees	Solet a nonnullis in dubium	VI 5.11.2	agrees	Solet a nonnullis in dubium	yes
+7310	VI 1.14.1	shown	Statuimus ut conservatores	https://scta.info/resource/wef6td-d1e339-Dd1e111	agrees	Statuimus ut conservatores	VI 1.14.1	agrees	Statuimus ut conservatores	yes
+7311	VI 1.14.13	shown	Statuimus ut is per quem	https://scta.info/resource/wef6td-d1e339-Dd1e525	agrees	Statuimus ut is per quem	VI 1.14.13	agrees	Statuimus ut is per quem	yes
+7312	VI 1.6.1	ocr-rejected	Statuimus ut si quis postulationem	https://scta.info/resource/wef6td-d1e178-Dd1e109	differs	Statuimus ut si quis electionem	VI 1.6.1	differs	Statuimus ut si quis electionem	no
+7313	VI 2.9.1	shown	Statuimus ut positiones negativas	https://scta.info/resource/wef6td-d1e687-Dd1e109	agrees	Statuimus ut positiones negativas	VI 2.9.1	agrees	Statuimus ut positiones negativas	yes
+7314	VI 5.11.3	shown	Statuimus ut nullus iudicum	https://scta.info/resource/wef6td-d1e1572-Dd1e191	agrees (different SCTA numbering or placement)	Statuimus ut nullus iudicum	VI 5.11.3	agrees	Statuimus ut nullus iudicum	yes
+7322	VI 5.2.20	shown	Statuta quaedam felicis recordationis	https://scta.info/resource/wef6td-d1e1390-Dd1e1384	agrees	Statuta quaedam felicis recordationis	VI 5.2.20	agrees	Statuta quaedam felicis recordationis	yes
+7324	VI 3.13.2	shown	Statuto perpetuo declaramus	https://scta.info/resource/wef6td-d1e1056-Dd1e124	agrees	Statuto perpetuo declaramus	VI 3.13.2	agrees	Statuto perpetuo declaramus	yes
+7328	Clem. 1.3.7	ocr-rejected	Statutum super bonis a praelatus	https://scta.info/resource/kdhaWs-d1e87-Dd1e234	differs	Statutum super bonis a praelatis	Clem. 1.3.7	differs	Statutum super bonis a praelatis	no
+7329	VI 1.3.11	shown	Statutum quod circa iudices	https://scta.info/resource/wef6td-d1e108-Dd1e464	agrees	Statutum quod circa iudices	VI 1.3.11	agrees	Statutum quod circa iudices	yes
+7330	VI 1.6.22	shown	Statutum felicis recordationis	https://scta.info/resource/wef6td-d1e178-Dd1e2029	agrees	Statutum felicis recordationis	VI 1.6.22	agrees	Statutum felicis recordationis	yes
+7331	VI 3.24.1	ocr-rejected	Statutum felicis redordationis	https://scta.info/resource/wef6td-d1e1278-Dd1e109	differs	Statutum felicis recordationis	VI 3.24.1	differs	Statutum felicis recordationis	no
+7332	VI 3.4.3	shown	Statutum felicis recordationis	https://scta.info/resource/wef6td-d1e874-Dd1e139	agrees	Statutum felicis recordationis	VI 3.4.3	agrees	Statutum felicis recordationis	yes
+7333	VI 5.11.13	shown	Statutum Gregorii papae	https://scta.info/resource/wef6td-d1e1572-Dd1e1018	agrees (different SCTA numbering or placement)	Statutum Gregorii Papae	VI 5.11.13	agrees	Statutum Gregorii Papae	yes
+7334	VI 5.2.15	shown	Statutum felicis recordationis	https://scta.info/resource/wef6td-d1e1390-Dd1e1047	agrees	Statutum felicis recordationis	VI 5.2.15	agrees	Statutum felicis recordationis	yes
+7335	VI 5.2.9	shown	Statutum civitatis castri villae	https://scta.info/resource/wef6td-d1e1390-Dd1e631	agrees	Statutum civitatis castri villae	VI 5.2.9	agrees	Statutum civitatis castri villae	yes
+7393	VI 3.4.6	shown	Super eo quod praebendas	https://scta.info/resource/wef6td-d1e874-Dd1e185	agrees	Super eo quod praebendas	VI 3.4.6	agrees	Super eo quod praebendas	yes
+7394	VI 5.2.4	shown	Super eo quod scriptum legitur	https://scta.info/resource/wef6td-d1e1390-Dd1e285	agrees	Super eo quod scriptum legitur	VI 5.2.4	agrees	Super eo quod scriptum legitur	yes
+7446	VI 3.4.1	shown	Suscepti regiminis nos cura	https://scta.info/resource/wef6td-d1e874-Dd1e109	agrees	Suscepti regiminis nos cura	VI 3.4.1	agrees	Suscepti regiminis nos cura	yes
+7448	VI 1.3.6	shown	Susceptum ab apostolica sede	https://scta.info/resource/wef6td-d1e108-Dd1e292	agrees	Susceptum ab apostolica sede	VI 1.3.6	agrees	Susceptum ab apostolica sede	yes
+7500	Clem. 2.8.2	shown	Testibus rite receptis	https://scta.info/resource/kdhaWs-d1e289-Dd1e123	agrees	Testibus rite receptis	Clem. 2.8.2	agrees	Testibus rite receptis	yes
+7507	VI 1.3.12	ocr-rejected	Tibi qui gratiam in Bituricensi	https://scta.info/resource/wef6td-d1e108-Dd1e681	differs	Tibi qui gratiam in Biturensi	VI 1.3.12	differs	Tibi qui gratiam in Biturensi	no
+7607	VI 1.6.3	shown	Ubi periculum maius intenditur	https://scta.info/resource/wef6td-d1e178-Dd1e211	agrees	Ubi periculum maius intenditur	VI 1.6.3	agrees	Ubi periculum maius intenditur	yes
+7612	VI 5.9.4	shown	Ubicumque alicui et eius filiis	https://scta.info/resource/wef6td-d1e1531-Dd1e286	agrees	Ubicunque alicui et eius filiis	VI 5.9.4	agrees	Ubicunque alicui et eius filiis	yes
+7627	VI 5.11.7	shown	Venerabilibus etc. Ceterum Rotomagensi	https://scta.info/resource/wef6td-d1e1572-Dd1e491	agrees	Venerabilibus … Ceterum Rothomagensi	VI 5.11.7	agrees	Venerabilibus … Ceterum Rothomagensi	yes
+7781	VI 5.7.1	shown	Volentes libertatem quam nonnullis	https://scta.info/resource/wef6td-d1e1491-Dd1e109	agrees	Volentes libertatem quam nonnullis	VI 5.7.1	agrees	Volentes libertatem quam nonnullis	yes
+7797	VI 5.5.1	shown	Usurarum voraginem quae animas	https://scta.info/resource/wef6td-d1e1451-Dd1e109	agrees	Usurarum voraginem quae animas	VI 5.5.1	agrees	Usurarum voraginem quae animas	yes
+7801	VI 1.2.2	ocr-rejected	Ut animarum periculis obicietur	https://scta.info/resource/wef6td-d1e88-Dd1e144	differs	Ut animarum periculis obvietur	VI 1.2.2	differs	Ut animarum periculis obvietur	no
+7802	VI 5.7.6	shown	Ut apostolicae sedis benignitas	https://scta.info/resource/wef6td-d1e1491-Dd1e404	agrees	Ut apostolicae sedis benignitas	VI 5.7.5	agrees	Ut apostolicae sedis benignitas	yes
+7807	Clem. 2.11.1	shown	Ut calumniis litigantium occurratur	https://scta.info/resource/kdhaWs-d1e326-Dd1e108	agrees	Ut calumniis litigantium occurratur	Clem. 2.11.1	agrees	Ut calumniis litigantium occurratur	yes
+7808	VI 1.6.4	shown	Ut circa electiones postulationes	https://scta.info/resource/wef6td-d1e178-Dd1e591	agrees	Ut circa electiones postulationes	VI 1.6.4	agrees	Ut circa electiones postulationes	yes
+7810	Clem. 1.9.1	shown	Ut clericorum audacia qui praetextu	https://scta.info/resource/kdhaWs-d1e160-Dd1e108	agrees	Ut clericorum audacia qui praetextu	Clem. 1.9.1	agrees	Ut clericorum audacia qui praetextu	yes
+7814	VI 5.2.12	shown	Ut commissi vobis officii	https://scta.info/resource/wef6td-d1e1390-Dd1e710	agrees (different SCTA numbering or placement)	Ut commissi vobis officii	VI 5.2.12	agrees	Ut commissi vobis officii	yes
+7817	Clem. 3.12.1	shown	Ut constitutio quae ad ecclesiam	https://scta.info/resource/kdhaWs-d1e491-Dd1e108	agrees	Ut constitutio quae ad ecclesiam	Clem. 3.12.1	agrees	Ut constitutio quae ad ecclesiam	yes
+7831	Clem. 1.6.2	shown	Ut ii qui divinis in cathedralibus	https://scta.info/resource/kdhaWs-d1e124-Dd1e123	agrees	Ut ii qui divinis in Cathedralibus	Clem. 1.6.2	agrees	Ut ii qui divinis in cathedralibus	yes
+7834	VI 5.2.18	shown	Ut inquisitionis negotium	https://scta.info/resource/wef6td-d1e1390-Dd1e1195	agrees	Ut inquisitionis negotium	VI 5.2.18	agrees	Ut inquisitionis negotium	yes
+7841	VI 1.16.5	shown	Ut litigantes releventur a laboribus	https://scta.info/resource/wef6td-d1e379-Dd1e454	agrees	Ut litigantes releventur a laboribus	VI 1.16.5	agrees	Ut litigantes releventur a laboribus	yes
+7849	VI 5.2.11	shown	Ut officium inquisitionis	https://scta.info/resource/wef6td-d1e1390-Dd1e710	agrees	Ut officium inquisitionis	VI 5.2.11	agrees	Ut officium inquisitionis	yes
+7851	VI 3.24.2	shown	Ut periculosa religiosis evagandi	https://scta.info/resource/wef6td-d1e1278-Dd1e124	agrees	Ut periculosa religiosis evagandi	VI 3.24.2	agrees	Ut periculosa religiosis evagandi	yes
+7858	Clem. 3.9.1	shown	Ut professores cuiusvis paupertatis	https://scta.info/resource/kdhaWs-d1e454-Dd1e108	agrees	Ut professores cuiusvis paupertatis	Clem. 3.9.1	agrees	Ut professores cuiusvis paupertatis	yes
+7859	VI 1.22.2	shown	Ut questionibus quae plerumque	https://scta.info/resource/wef6td-d1e500-Dd1e134	agrees	Ut quaestionibus quae plerumque	VI 1.22.2	agrees	Ut quaestionibus quae plerumque	yes
+7861	VI 1.6.25	shown	Ut quis duas electiones de se	https://scta.info/resource/wef6td-d1e178-Dd1e2194	agrees	Ut quis duas electiones de se	VI 1.6.25	agrees	Ut quis duas electiones de se	yes
+7867	VI 2.15.4	shown	Ut super appellatione ac eius	https://scta.info/resource/wef6td-d1e788-Dd1e155	agrees	Ut super appellatione ac eius	VI 2.15.4	agrees	Ut super appellatione ac eius	yes
+7870	VI 5.13.37	shown	Utile non debet per inutile	https://scta.info/resource/wef6td-d1e1612-d1e358	agrees	Utile non debet per inutile	VI 5.13.37	agrees	Utile non debet per inutile	yes

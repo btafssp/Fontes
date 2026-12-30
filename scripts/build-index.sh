@@ -12,4 +12,6 @@ python3 "$FONTES_ROOT/indices/src/authenticae/build_authenticae.py" >&2
 python3 "$FONTES_ROOT/indices/src/vulgate/build_vulgate.py" >&2
 # Vulgate incipits: indices/src/vulgate-incipits/vulgate-incipits.tsv (Nicolini, Ochoa) -> data/vulgate-incipits.json.
 python3 "$FONTES_ROOT/indices/src/vulgate-incipits/build_vulgate_incipits.py" >&2
+# Gazlimed incipits: indices/src/gazlimed-incipits/gazlimed-decisions.tsv -> data/gazlimed-incipits.json.
+python3 "$FONTES_ROOT/indices/src/gazlimed-incipits/build_gazlimed_incipits.py" >&2
 exec python3 "$FONTES_ROOT/indices/src/build_index.py" "$@"

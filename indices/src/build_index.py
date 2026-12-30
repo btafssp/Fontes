@@ -72,6 +72,8 @@ def slots():
         "RX": load("reno-incipits.json"),
         "AU": load("authenticae.json"),
         "VI": load("vulgate-incipits.json")["p"],
+        "GX": load("gazlimed-incipits.json")["e"],
+        "SC": load("scta-links.json"),
     }
 
 

@@ -98,7 +98,7 @@ check(html.includes('<a href="https://creativecommons.org/licenses/by/4.0/">CC B
 check(html.includes("Copyright © 2026 Brian T. Austin."), "copyright line");
 check(html.includes("The source texts and editions (Reno, Grenoble, Gazlimed, and the others named under Sources) remain under their own terms."), "licence: source texts keep their own terms");
 check(!/MIT License|opensource\.org\/license\/mit/.test(html), "the earlier MIT wording is gone");
-check(html.includes("ligatures (ae/æ), u/v and i/j are ignored. So are h and the difference between ae, oe and e") && html.includes("<i>michi</i> = <i>mihi</i>") && html.includes("<i>coelum</i> = <i>caelum</i> = <i>celum</i>"), "How to search states the folding rules (ae/oe/e, h)");
+check(html.includes("ligatures (ae/æ), u/v, i/j and y/i are ignored.") && html.includes("<i>h</i> is ignored, as is the difference between ae, oe and e") && html.includes("<i>michi</i> = <i>mihi</i>") && html.includes("<i>coelum</i> = <i>caelum</i> = <i>celum</i>"), "How to search states the folding rules (ae/oe/e, h)");
 check(html.includes("<i>coll. ix tit. 1</i>") && html.includes("<i>Auth. coll. 4.1</i>") && html.includes("<i>Nov. 22 c. 3</i>") && html.includes("not Nov. 122 or 220"), "How to search states the exact locus search");
 check(html.includes("<i>(v)</i> = vulgate reading; <i>ult.</i> = last part of a chapter; † = listed only in the per-collection index of Ochoa–Diez; <i>(palea)</i> = a palea of the Decretum"), "Markers text");
 check(html.includes("Small numerals after an incipit (¹, ², …) distinguish homonyms."), "Markers: superscripts");
@@ -158,7 +158,7 @@ check(statsHtml.includes("Dig.: 1 with no text on the Grenoble page; Cod.: 145 G
 section("sources");
 const srcHtml = html.match(/<section id="sources"[\s\S]*?<\/section>/)[0];
 const srcIds = [...srcHtml.matchAll(/<li id="(src-[a-z0-9-]+)">/g)].map((m) => m[1]);
-eq(srcIds.join(" "), "src-reno src-friedberg src-mgh src-intratext src-augustana src-grenoble src-kuttner src-donahue src-krueger-auth src-ochoa-1965 src-ochoa-1964 src-gazlimed src-nicolini", "source entries and order");
+eq(srcIds.join(" "), "src-reno src-friedberg src-mgh src-intratext src-scta src-legalconcepts src-augustana src-grenoble src-kuttner src-donahue src-codex-vulgate src-krueger-auth src-ochoa-1965 src-ochoa-1964 src-gazlimed src-nicolini", "source entries and order");
 for (const u of [
   "https://www.digital-decretals.com/", "https://www.digital-decretals.com/abbreviations/",
   "https://geschichte.digitale-sammlungen.de/decretum-gratiani/online/angebot", "https://www.intratext.com/ixt/lat0833/",
@@ -323,7 +323,7 @@ eq(fold("vivere"), "uiuere", "v is u");
 eq(fold("Iustitia"), fold("Justitia"), "i/j");
 eq(fold("ius"), fold("jus"), "ius = jus");
 eq(fold("regvla"), fold("regula"), "u/v in the middle");
-eq(fold("  Ab   illo,  usuram! "), "ab illo usuram", "punctuation and spaces collapse");
+eq(fold("  Ab   illo,  usuram! "), "ab ilo usuram", "punctuation and spaces collapse");
 eq(fold("Dig. 4.7.8.1"), "dig 4 7 8 1", "numbers keep their digits");
 eq(fold(""), "", "empty string");
 eq(fold(12), "12", "numbers are stringified");
@@ -355,8 +355,8 @@ check(/<h2 class="sec">Incipits \(\d+\)<\/h2>/.test(res()), "Incipits section he
 check(res().indexOf("Titles (") < res().indexOf("Incipits ("), "Titles come before Incipits");
 page.type("qualiter");
 eq((res().match(/<h2 class="sec">Titles \((\d+)\)/) || [])[1], "2", "'qualiter': 2 titles");
-eq((res().match(/<h2 class="sec">Incipits \((\d+)\)/) || [])[1], "20", "'qualiter': 20 incipits");
-eq(info(), "2 titles; 20 incipits", "'qualiter' info line");
+eq((res().match(/<h2 class="sec">Incipits \((\d+)\)/) || [])[1], "21", "'qualiter': 21 incipits (VI 5.9.2 is found through its Gazlimed form)");
+eq(info(), "2 titles; 21 incipits", "'qualiter' info line");
 page.type("de summa trinitate");
 check(/De summa trinitate et fide catholica/.test(res()) && /X 1\.1/.test(res()) && /VI 1\.1/.test(res()) && /Clem\. 1\.1/.test(res()), "title group lists X 1.1, VI 1.1 and Clem. 1.1");
 check(/\(Reno: De summa trinitate\)/.test(res()), "Reno's abbreviation form shown as (Reno: ...)");
@@ -394,7 +394,7 @@ check(findInc("Imperator Iustinianus", "").length > 0 || findInc("Imperatores An
 section("filters");
 {
   page.type("qualiter");
-  const want = { "": "2 titles; 20 incipits", X: "0 titles; 8 incipits", Decretum: "0 titles; 4 incipits", canon: "0 titles; 12 incipits", civil: "2 titles; 8 incipits", "Dig.": "1 title; 7 incipits", VI: "0 titles; 0 incipits", "Clem.": "0 titles; 0 incipits" };
+  const want = { "": "2 titles; 21 incipits", X: "0 titles; 8 incipits", Decretum: "0 titles; 4 incipits", canon: "0 titles; 13 incipits", civil: "2 titles; 8 incipits", "Dig.": "1 title; 7 incipits", VI: "0 titles; 1 incipit", "Clem.": "0 titles; 0 incipits" };
   for (const c of Object.keys(want)) { page.setColl(c); eq(info(), want[c], "'qualiter' in collection '" + c + "'"); }
   page.setColl("");
   const all = findInc("qualiter", "").length, can = findInc("qualiter", "canon").length, civ = findInc("qualiter", "civil").length;
@@ -433,7 +433,7 @@ section("show-more");
   page.clickRes({ id: "moreInc" }); page.setColl("civil"); eq(countOf(/class="inc"/g) <= 80, true, "changing the collection resets to 80");
   page.setColl("");
   page.type("de");
-  eq(info(), "1260 titles (first 80 shown); 3580 incipits (first 80 shown)", "'de' first page (vulgate incipits are searchable too)");
+  eq(info(), "1260 titles (first 80 shown); 3669 incipits (first 80 shown)", "'de' first page (vulgate incipits are searchable too)");
   check(/Show more titles \(1180 remaining\)/.test(res()), "Show more titles (1180 remaining)");
   eq(countOf(/<div class="g">/g), 80, "80 title groups shown");
   page.clickRes({ id: "moreTit" });
@@ -566,7 +566,8 @@ section("qualiter");
   eq(hs.map((h) => h[2].join("|")).sort().join(" ; "), "X 2.1.17 ; X 5.1.17 ; X 5.1.24", "hits are X 2.1.17, X 5.1.17, X 5.1.24");
   for (const h of hs) {
     const s = incHTML(h);
-    check(s.includes('<i class="ab">Qualiter et quando</i>'), "fuller incipit displayed for " + h[2][0]);
+    const wantQ = { "X 2.1.17": "Qualiter et quando", "X 5.1.17": "Qualiter et quando etc. Si", "X 5.1.24": "Qualiter et quando debeat" }[h[2][0]];
+    check(s.includes('<i class="ab">' + wantQ + '</i>'), "fuller incipit displayed for " + h[2][0] + " (" + wantQ + ")");
   }
   check(incHTML(hs.find((h) => h[2][0] === "X 5.1.17")).includes("<sup>1</sup>"), "X 5.1.17 keeps its superscript 1");
   check(incHTML(hs.find((h) => h[2][0] === "X 5.1.24")).includes("<sup>2</sup>"), "X 5.1.24 keeps its superscript 2");
@@ -617,7 +618,8 @@ section("reno");
   eq(1971 - rxKeys.length, 480, "480 X chapters keep Ochoa's form (equal or in conflict)");
   const shown = (inc, l) => { const hs = findInc(inc, "X").filter((h) => h[2].includes(l)); return hs.length ? incHTML(hs[0]) : ""; };
   check(shown("Duobus collata", "X 5.39.36").includes('<i class="ab">Duobus collata</i>'), "render keeps Duobus collata");
-  check(shown("A memoria nostra", "X 2.16.1").includes('<i class="ab">A memoria nostra</i>'), "render shows Reno's 'A memoria nostra'");
+  check(shown("A memoria nostra", "X 2.16.1").includes('<i class="ab">A memoria nostra non excidit</i>'), "render shows the Gazlimed extension of Reno's 'A memoria nostra'");
+  check(findInc("A memoria nostra", "X").some((h) => h[2].includes("X 2.16.1")), "Reno's 'A memoria nostra' stays searchable");
   eq(RX["X 3.1.14"], "A crapula et", "RX sample X 3.1.14");
 }
 
@@ -919,12 +921,12 @@ section("vulgate");
   eq(D.reduce((n, g) => n + g[1].filter((p) => p[9] && p[9].v).length, 0), Object.keys(vul.p).length, "no other place has variants");
   const cnt = { "Dig.": { t: 0, n: 0, s: 0, p: 0 }, "Cod.": { t: 0, n: 0, s: 0, p: 0 }, "Nov.": { t: 0, n: 0, s: 0, p: 0 } };
   for (const [code, vs] of Object.entries(vul.p)) { const c = cnt[code.split(" ")[0]]; c.p++; vs.forEach((v) => c[v[0]]++); }
-  eq(JSON.stringify(cnt), JSON.stringify({ "Dig.": { t: 5, n: 3, s: 23, p: 28 }, "Cod.": { t: 152, n: 2, s: 116, p: 236 }, "Nov.": { t: 117, n: 171, s: 0, p: 168 } }), "counts added per collection (titles, notes, shifted numbers, places)");
-  eq(JSON.stringify(vul.meta.counts["Cod."]), JSON.stringify({ n: 2, s: 116, t: 152 }), "meta counts match");
+  eq(JSON.stringify(cnt), JSON.stringify({ "Dig.": { t: 5, n: 3, s: 23, p: 28 }, "Cod.": { t: 153, n: 3, s: 267, p: 359 }, "Nov.": { t: 117, n: 171, s: 0, p: 168 } }), "counts added per collection (titles, notes, shifted numbers, places)");
+  eq(JSON.stringify(vul.meta.counts["Cod."]), JSON.stringify({ n: 3, s: 267, t: 153 }), "meta counts match");
   const stats = html.match(/<section id="stats"[\s\S]*?<\/section>/)[0];
   const vrow = (k) => (stats.match(new RegExp("<tr><td>" + k.replace(".", "\\.") + "</td><td class=\"n\">(\\d+)</td><td class=\"n\">(\\d+)</td><td class=\"n\">(\\d+)</td></tr>")) || []).slice(1).map(Number).join(",");
   eq(vrow("Dig."), "28,5,26", "Stats: Dig. vulgate variants");
-  eq(vrow("Cod."), "236,152,118", "Stats: Cod. vulgate variants");
+  eq(vrow("Cod."), "359,153,270", "Stats: Cod. vulgate variants");
   eq(vrow("Nov."), "168,117,171", "Stats: Nov. vulgate variants");
 
   // every Donahue Novel title is found, at its Novel
@@ -961,9 +963,14 @@ section("vulgate");
   const shows = (code, txt) => html1(code).includes("vulg. no. " + txt);
   check(shows("Cod. 8.11", "Cod. 8.12") && shows("Cod. 8.58", "Cod. 8.59"), "Cod. 8.11 -> vulgate 8.12 (Book 8 +1 after the inserted De novi operis nunciatione)");
   check(!html1("Cod. 8.10").includes("vulg. no.") && !html1("Cod. 8.9").includes("vulg. no."), "Cod. 8.9, 8.10 have no vulgate number");
-  check(shows("Cod. 10.32", "Cod. 10.31") && shows("Cod. 10.56", "Cod. 10.55") && !html1("Cod. 10.57").includes("vulg. no.") && !places["Cod. 10.31"], "Cod. 10.32-10.56 are one lower; 10.57 on is not shown (unresolved)");
+  check(shows("Cod. 10.32", "Cod. 10.31") && shows("Cod. 10.56", "Cod. 10.55") && shows("Cod. 10.57", "Cod. 10.55") && shows("Cod. 10.58", "Cod. 10.56") && shows("Cod. 10.78", "Cod. 10.76") && !places["Cod. 10.31"], "Cod. 10.32-10.56 are one lower; 10.57 is within vulgate LV; 10.58-10.78 are two lower");
   check(shows("Cod. 12.21", "Cod. 12.22") && !html1("Cod. 12.20").includes("vulg. no. Cod."), "Cod. 12.21 -> vulgate 12.22");
-  check(!html1("Cod. 2.8").includes("vulg. no.") && !html1("Cod. 11.3").includes("vulg. no."), "Book 2 and Book 11: no vulgate number (sources conflict or are silent)");
+  check(shows("Cod. 2.8", "Cod. 2.9") && shows("Cod. 2.58", "Cod. 2.59") && !html1("Cod. 2.7").includes("vulg. no."), "Cod. 2.8-2.58 are one higher (Venice 1574)");
+  check(html1("Cod. 2.7").includes("De advocatis diversorum iudicum") && html1("Cod. 2.7").includes("between C.2.7.19 and C.2.7.20") && html1("Cod. 2.7").includes("Suggestionem viri illustris") && html1("Cod. 2.7").includes("Donahue, note 17, agrees on the place") && html1("Cod. 2.7").includes("Venice 1574, Codex (glossed), col. 281"), "Cod. 2.7: vulgate VIII begins at C.2.7.20, Venice 1574 col. 281");
+  check(shows("Cod. 11.1", "Cod. 11.1") && shows("Cod. 11.2", "Cod. 11.1") && shows("Cod. 11.3", "Cod. 11.2") && shows("Cod. 11.78", "Cod. 11.77"), "Cod. 11.1 and 11.2 are both vulgate I; 11.3-11.78 are one lower (Lyon 1627)");
+  check(html1("Cod. 10.57").includes("Lyon 1627") && html1("Cod. 11.3").includes("Lyon 1627") && html1("Cod. 2.8").includes("Venice 1574"), "Codex vulgate numbers name the edition actually read");
+  page.type("cod 2.9"); check(res().includes('<span class="loc">Cod. 2.8'), "searching 2.9 finds the vulgate 2.9 (= Cod. 2.8)");
+  page.type("");
   check(shows("Dig. 38.7", "Dig. 38.8") && shows("Dig. 41.4", "Dig. 41.5") && shows("Dig. 42.6", "Dig. 42.7") && shows("Dig. 37.8", "Dig. 37.9") && shows("Dig. 37.9", "Dig. 37.8"), "Dig. numbering: 38, 41, 42 shifted; 37.8 and 37.9 reversed");
   check(html1("Nov. 35").includes("vulg. Lyon 1604: no. 36 [Donahue: i.e. 35], Coll. 4.14, col. 241"), "Nov. 35 shows the Lyon 1604 number, collatio.title and column");
   check(html1("Nov. 33").includes("vulg. Lyon 1604: no. 33, Coll. 4.12, col. 238") && html1("Nov. 33").includes("Auth. Coll. 4.4"), "Nov. 33: Lyon 4.12 beside Kuttner's Auth. Coll. 4.4");
@@ -990,7 +997,7 @@ section("vulgate");
   eq(tsv("krueger-spotcheck.tsv").slice(1).filter((r) => r[0] === "12" && r[6] === "agrees").length, 18, "Krueger spot-check: 18 Book 12 headings agree");
   eq(tsv("krueger-spotcheck.tsv").slice(1).filter((r) => r[0] === "2" && r[6] === "DISAGREES").length, 36, "Krueger spot-check: 36 Book 2 headings disagree with Donahue's note 17");
   const gaps = html.match(/<section id="about"[\s\S]*?<\/section>/)[0];
-  check(gaps.includes("Cod. Book 2: Krueger’s title headings") && gaps.includes("Cod. Book 11") && gaps.includes("Cod. 10.57 onward") && gaps.includes("[None]"), "Known gaps lists what the vulgate step leaves out");
+  check(gaps.includes("In Venice 1574 the vulgate splits modern 2.7") && gaps.includes("note 17") && gaps.includes("Lyon 1627 Volumen") && gaps.includes("[None]"), "Known gaps lists what the vulgate step leaves out");
   check(!/vulg\.[^<]{0,80}(?:civil|canon)-law/i.test(html), "no hyphenated civil law / canon law");
 }
 function about_has(t) { return html.match(/<section id="about"[\s\S]*?<\/section>/)[0].includes(t); }
@@ -1193,7 +1200,7 @@ section("spelling");
 {
   const ver = fs.readFileSync(path.join(SRC, "VERSION"), "utf8").trim();
   check(/^\d+\.\d+\.\d+(-[a-z]+)?$/.test(ver), "VERSION file holds a version (" + ver + ")");
-  eq(ver, "0.3.0-beta", "VERSION is 0.3.0-beta");
+  eq(ver, "0.4.0-beta", "VERSION is 0.4.0-beta");
   check(html.includes('<span id="ver">' + ver + "</span>"), "front page shows the version from the VERSION file");
   const dm = html.match(/<time id="built" datetime="(\d{4}-\d{2}-\d{2})" data-built="\1">(\d{4}-\d{2}-\d{2})<\/time>/);
   check(!!dm, "front page shows the build date in ISO form YYYY-MM-DD");
@@ -1272,6 +1279,222 @@ section("spelling");
   check(hits("peratoribus").info.endsWith("; 0 incipits"), "About: incipit words are matched at their beginning");
   const r48 = hits("Reno Nov. 48").text, l48 = hits("Nov. 48").text;
   check(r48.includes("printed as Nov. 48, here at Nov. 47") && hits("Nov. 48").info.startsWith("1 title") && l48.includes("De iureiurando morientis"), "About: 'Reno Nov. 48' finds the moved rubric at Nov. 47; 'Nov. 48' finds Nov. 48");
+}
+
+// ---------------------------------------------------------------- Gazlimed longer canon law incipits
+{
+  section("gazlimed incipits");
+  const GX = G("GX");
+  const gk = Object.keys(GX);
+  eq(gk.length, 4745, "4,745 canon law entries extended from Gazlimed");
+  check(gk.every((k) => /^\d+$/.test(k) && +k < INC.length), "GX keys are entry indices of the canon incipits");
+  const collOf = (l) => { for (const p of ["Extrav. Io. XXII", "Extrav. comm.", "Clem.", "VI", "X"]) if (l.startsWith(p + " ")) return p; return "Decretum"; };
+  const per = {};
+  gk.forEach((k) => { const c = collOf(INC[+k][4][0]); per[c] = (per[c] || 0) + 1; });
+  eq(["Decretum", "X", "VI", "Clem.", "Extrav. Io. XXII", "Extrav. comm."].map((c) => c + " " + per[c]).join(", "), "Decretum 2893, X 1347, VI 359, Clem. 87, Extrav. Io. XXII 17, Extrav. comm. 42", "extensions per collection");
+  check(gk.every((k) => ["friedberg-ok", "ocr-found"].includes(GX[k][1])), "every extension has a verification status");
+  check(gk.filter((k) => ["Decretum", "X"].includes(collOf(INC[+k][4][0]))).every((k) => GX[k][1] === "friedberg-ok"), "every Decretum and X extension agrees with Friedberg");
+  const nw = (s) => s.split(/\s+/).filter((w) => /\w/.test(w)).length;
+  check(gk.every((k) => nw(GX[k][0].replace(" etc. ", " ")) <= 6), "no displayed Gazlimed form is longer than six words");
+  check(gk.every((k) => !/[()]|\.\.\./.test(GX[k][0])), "no displayed form keeps '(etc.)' or '(...)'");
+  const cur = (i) => { const l = INC[i][4].find((x) => RX[x]); return l ? RX[l] : INC[i][0]; };
+  const flat = (s) => fold(s).replace(/ /g, "");
+  const agree = (k) => { const i = +k, g = flat(GX[k][0]); return [INC[i][0]].concat(cur(i).split("/")).some((a) => { const f = flat(a); let n = 0; while (n < f.length && n < g.length && f[n] === g[n]) n++; return n >= Math.min(f.length, g.length) - 1 || f.length <= 3; }); };
+  // the agreement itself is decided when the decisions table is made (spelling, abbreviations and Ochoa's split words allowed); here the record is checked
+  const dec = fs.readFileSync(path.join(SRC, "gazlimed-incipits", "gazlimed-decisions.tsv"), "utf8").split("\n").filter((l) => l && !l.startsWith("#")).slice(1).map((l) => l.split("\t"));
+  eq(dec.length, gk.length, "gazlimed-decisions.tsv lists every extension");
+  check(dec.every((r) => GX[r[0]] && GX[r[0]][0] === r[10] && INC[+r[0]][0] === r[2]), "each decision row matches the data (entry, Ochoa form, form shown)");
+
+  // Father's example
+  page.type("Quod omnes tangit");
+  const qo = findInc("Quod omnes tangit", "");
+  check(qo.some((h) => h[2].includes("VI 5.13.29")), "'Quod omnes tangit' finds VI 5.13.29");
+  const qh = qo.find((h) => h[2].includes("VI 5.13.29"));
+  check(!!qh && incHTML(qh).includes('<i class="ab">Quod omnes tangit debet</i>'), "VI 5.13.29 displays 'Quod omnes tangit debet'");
+  check(findInc("Quod omnes", "VI").some((h) => h[2].includes("VI 5.13.29")), "Ochoa's 'Quod omnes' still finds VI 5.13.29");
+
+  // Ochoa's and Reno's forms stay searchable
+  let no = 0, fo = 0, nr = 0, fr = 0;
+  gk.forEach((k) => {
+    const i = +k, l = INC[i][4][0];
+    no++;
+    if (findInc(INC[i][0], "").some((h) => IREC[h[1]].k === "c" && IREC[h[1]].i === i)) fo++;
+    const rl = INC[i][4].find((x) => RX[x]);
+    if (rl) { nr++; if (findInc(RX[rl].split("/")[0], "").some((h) => IREC[h[1]].k === "c" && IREC[h[1]].i === i)) fr++; }
+  });
+  eq(fo, no, "Ochoa's form still finds its entry, all " + no + " extended entries");
+  eq(fr, nr, "Reno's form still finds its entry, all " + nr + " extended X entries that have one");
+
+  // several Ochoa entries at one locus: the extension stays on the entry it begins as
+  const at = (l, o) => INC.findIndex((e) => e[4][0] === l && e[0] === o);
+  const a1 = at("C.14 q.4 c.12", "Ab illo exige"), a2 = INC.findIndex((e, i) => e[4][0] === "C.14 q.4 c.12" && e[0] === "Ab illo usuram");
+  check(a1 >= 0 && a2 >= 0 && !GX[a1] && !GX[a2], "C.14 q.4 c.12: no entry is extended (Gazlimed 'Ab illo usuram exige' differs from Friedberg 'Ab illo exige usuram')");
+  let multi = 0, wrong = 0;
+  const byLoc = {};
+  INC.forEach((e, i) => { (byLoc[e[4][0]] = byLoc[e[4][0]] || []).push(i); });
+  Object.values(byLoc).filter((xs) => xs.length > 1).forEach((xs) => xs.forEach((i) => {
+    if (!GX[i]) return;
+    multi++;
+    const g = flat(GX[i][0]), mine = flat(INC[i][0]);
+    const xs2 = byLoc[INC[i][4][0]];
+    if (!g.startsWith(mine) && xs2.some((j) => j !== i && g.startsWith(flat(INC[j][0])))) wrong++;
+  }));
+  eq(wrong, 0, "at loci with several Ochoa entries, each extension begins as its own entry's Ochoa form (" + multi + " extensions)");
+
+  // stricter checks
+  const bad = ["De Syacusanae", "In tantam clamor", "Cum speciali si prohibitione", "Clerici Clerici qui comam", "Allercationis", "Cum qui super dignitate", "Sibi contra quo super dignitatibus", "Excommucationis"];
+  check(bad.every((b) => gk.every((k) => !GX[k][0].includes(b))), "reported erroneous Gazlimed forms are not displayed");
+  check(!GX[at("VI 1.15.5", "Collatio")] && !GX[at("VI 1.8.4", "Ecclesiae")], "openings that differ from Ochoa (Collatio, Ecclesiae) are not extended");
+  check(gk.every((k) => { const w = GX[k][0].replace(" etc. ", " ").split(" ").map(fold); return w.every((x, j) => j === 0 || x !== w[j - 1]); }), "no displayed Gazlimed form has a doubled word");
+  check(dec.every((r) => r[11] !== "etc-joined" || r[10].includes(" etc. ")), "the etc. marker is displayed for every joined form");
+  for (const q of ["Ad haec sumus etc. Significatum", "Ad haec sumus Significatum", "Ad haec sumus"]) {
+    const h = findInc(q, "X").find((x) => x[2].includes("X 1.3.10"));
+    check(!!h && incHTML(h).includes('<i class="ab">Ad haec sumus etc. Significatum</i>'), "X 1.3.10 shows the etc. marker and is found by '" + q + "'");
+  }
+  {
+    const h = findInc("Rem non novam aggredimur", "Extrav. comm.").find((x) => x[2].includes("Extrav. comm. 2.3.1"));
+    check(!!h && incHTML(h).includes('<i class="ab">' + "Rem non novam aggredimur" + '</i>'), "Extrav. comm.: Gazlimed's running chapter maps to " + "Extrav. comm. 2.3.1");
+  }
+
+  check(dec.some((r) => r[1] === "C.1 q.4 c.10" && r[10] === "Non imputantur filiis peccata" && r[13] === "friedberg-ok"), "C.1 q.4 c.10: imputantur agrees with Friedberg inputantur");
+  check(dec.some((r) => r[1] === "C.23 q.5 c.26" && r[10] === "Administratores plane" && r[13] === "friedberg-ok"), "C.23 q.5 c.26: Administratores agrees with Friedberg Amministratores");
+  {
+    const lo = fs.readFileSync(path.join(SRC, "gazlimed-incipits", "left-out.tsv"), "utf8").split("\n").map((l) => l.split("\t"));
+    const fr = lo.filter((r) => r[8] && r[8].startsWith("not confirmed exactly in Friedberg after orthographic folding"));
+    check(fr.length === 345 && fr.every((r) => r[8].includes(" / ")), "each Decretum or X row still rejected by the exact Friedberg check names its difference");
+  }
+
+  // left-out entries keep the form shown before
+  const left = fs.readFileSync(path.join(SRC, "gazlimed-incipits", "left-out.tsv"), "utf8").split("\n").filter((l) => l && !l.startsWith("#")).slice(1).map((l) => l.split("\t"));
+  const kept = left.filter((r) => r[0] !== "");
+  eq(kept.length + gk.length, INC.length, "every canon law entry is either extended or listed in left-out.tsv");
+  check(kept.every((r) => !GX[r[0]]), "no left-out entry is extended");
+  const shownAt = (q, l) => { const h = findInc(q, "").find((x) => x[2].includes(l)); return h ? incHTML(h) : ""; };
+  check(shownAt("Duobus collata", "X 5.39.36").includes('<i class="ab">Duobus collata</i>'), "a Reno conflict keeps Ochoa's form");
+
+  // tabs and README name the counts
+  const stats = html.match(/<section id="stats"[\s\S]*?<\/section>/)[0];
+  const about = html.match(/<section id="about"[\s\S]*?<\/section>/)[0];
+  check(stats.includes("4,745 canon law incipit entries display a longer form from the Gazlimed Repertorium: Decretum 2,893 of 5,259, X 1,347 of 1,979, VI 359 of 448, Clem. 87 of 106, Extrav. Io. XXII 17 of 20, Extrav. comm. 42 of 74"), "Stats: Gazlimed extensions per collection");
+  check(about.includes("4,745 of the 7,886 canon law entries"), "About: Gazlimed extensions");
+  check(stats.includes("The other 3,141 entries keep the form shown before"), "Stats: entries kept");
+  check(!/civil-law|canon-law/.test(about + stats + html.match(/<section id="sources"[\s\S]*?<\/section>/)[0]), "no hyphenated 'civil law' or 'canon law'");
+}
+
+{
+  section("SCTA links");
+  const SC = G("SC"), scTarget = G("scTarget");
+  const base = "https://reader.lombardpress.org/text/";
+  const samples = {"C.1 q.4 c.10": {"url": "https://reader.lombardpress.org/text/gratiandecretum/gd-p2c1q4#gd-p2c1q4-Dd1e246", "incipit": "Non imputantur", "i": 3881}, "X 1.3.10": {"url": "https://reader.lombardpress.org/text/liberextra/cice-l1t3#cice-l1t3-Dd1e244", "incipit": "Ad haec", "i": 182}, "VI 3.11.1": {"url": "https://reader.lombardpress.org/text/wef6td/wef6td-d1e1016#wef6td-d1e1016-Dd1e109", "incipit": "Si pater", "i": 6653}, "VI 5.13.29": {"url": "https://reader.lombardpress.org/text/wef6td/wef6td-d1e1612#wef6td-d1e1612-d1e309", "incipit": "Quod omnes", "i": 5806}, "Clem. 1.11.1": {"url": "https://reader.lombardpress.org/text/kdhaWs/kdhaWs-d1e185#kdhaWs-d1e185-d1e111", "incipit": "Ab ecclesia", "i": 27}, "D.94 c.1": {"url": "https://reader.lombardpress.org/text/gratiandecretum/gd-p1d94#gd-p1d94-Dd1e115", "incipit": "- Valde necessarium", "i": 0}, "Clem. 1.1.1": {"url": "https://reader.lombardpress.org/text/kdhaWs/kdhaWs-d1e65#kdhaWs-d1e65-Dd1e108", "incipit": "Fidei catholicae", "i": 2361}};
+  for (const l of Object.keys(samples)) {
+    const a = samples[l], t = scTarget(l, a.i);
+    check(!!t && t.direct && t.url === a.url, "SCTA chapter link for " + l);
+    const hits = findInc(a.incipit, "").filter((h) => IREC[h[1]].k === "c" && IREC[h[1]].i === a.i);
+    const h = hits.length ? incHTML(hits[0]) : "";
+    check(h.includes('href="' + a.url + '"'), "rendered SCTA chapter link for " + l);
+    if (MG[l]) check(h.includes(G("MGHBASE")), "existing MGH link retained for " + l);
+    if (IT[l]) check(h.includes(G("ITBASE")), "existing IntraText link retained for " + l);
+  }
+  const coll = (l) => { for (const p of ["Extrav. Io. XXII", "Extrav. comm.", "Clem.", "VI", "X"]) if (l.startsWith(p + " ")) return p; return "Decretum"; };
+  const counts = {};
+  INC.forEach((e, i) => e[4].forEach((l) => {
+    const c = coll(l), t = scTarget(l, i);
+    if (c.startsWith("Extrav.")) { if (t) counts.extravBad = (counts.extravBad || 0) + 1; return; }
+    counts[c] = counts[c] || {chapter: 0, fallback: 0, omitted: 0};
+    counts[c][t ? (t.direct ? "chapter" : "fallback") : "omitted"]++;
+  }));
+  const expected = {"Decretum": {"chapter": 4808, "fallback": 446, "omitted": 6}, "VI": {"chapter": 426, "fallback": 22}, "X": {"chapter": 1923, "fallback": 56}, "Clem.": {"chapter": 105, "fallback": 1}};
+  for (const c of Object.keys(expected)) {
+    const want = {chapter: 0, fallback: 0, omitted: 0, ...expected[c]};
+    eq(JSON.stringify(counts[c]), JSON.stringify(want), "SCTA chapter, fallback and omitted links: " + c);
+  }
+  check(!counts.extravBad, "no SCTA links for the Extravagantes");
+  const log = fs.readFileSync(path.join(SRC, "scta", "fallbacks.tsv"), "utf8").split('\n').filter((l) => l && !l.startsWith("#")).slice(1).map((l) => l.split("\t"));
+  check(log.every((r) => { const t = scTarget(r[1], +r[0]); return INC[+r[0]][0] === r[2] && (r[3] === "fallback" ? !!t && !t.direct : !t); }), "every logged SCTA fallback or omission is rendered accordingly");
+  eq(log.length, 531, "SCTA fallback log count");
+  const fallback = 830;
+  check(scTarget(INC[fallback][4][0], fallback).label === "SCTA (title)", "unconfirmed VI chapter links to its title");
+  eq(scTarget("Inst. 1.1.1", 0), null, "no SCTA link for a civil locus");
+  let nt = 0;
+  const tc = {};
+  D.forEach((g) => g[1].forEach((p) => {
+    const h = G("placeHTML")(p);
+    if (["X", "VI", "Clem."].includes(p[0])) {
+      if (SC.t[p[1]] && h.includes('href="' + base + {"X": "liberextra", "VI": "wef6td", "Clem.": "kdhaWs"}[p[0]] + "/" + SC.t[p[1]] + '"')) tc[p[0]] = (tc[p[0]] || 0) + 1;
+    } else if (h.includes(base)) nt++;
+  }));
+  eq(JSON.stringify(["X", "VI", "Clem."].map((c) => tc[c] || 0)), JSON.stringify([185, 77, 52]), "SCTA title links for X, VI and Clem.");
+  eq(nt, 0, "no SCTA links on other titles");
+  const reg = scTarget("VI 5.13.29", samples["VI 5.13.29"].i);
+  check(reg.url.includes("wef6td-d1e1612-") && SC.t["VI 5.13"] === "wef6td-d1e1612", "VI 5.13 maps to SCTA De regulis iuris");
+  check(scTarget("VI 5.11.13", 7333).url === base + "wef6td/wef6td-d1e1572#wef6td-d1e1572-Dd1e1018", "VI 5.11.13 points to Statutum Gregorii Papae, not the following chapter");
+  {
+    let badLinks = 0;
+    INC.forEach((e, i) => e[4].forEach((l) => {
+      const t = scTarget(l, i);
+      if (!t) return;
+      const m = /^https:\/\/reader\.lombardpress\.org\/text\/(gratiandecretum|liberextra|wef6td|kdhaWs)\/([^#]+)(?:#(.+))?$/.exec(t.url);
+      if (!m) { badLinks++; return; }
+      if (t.direct ? !(m[3] && m[3].startsWith(m[2] + "-") && m[3].slice(m[2].length + 1).indexOf("-") < 0) : !!m[3]) badLinks++;
+    }));
+    eq(badLinks, 0, "all SCTA links open the LombardPress Reader at the containing division and chapter anchor");
+  }
+  const get = (id) => html.split('<section id="' + id + '"')[1].split("</section>")[0];
+  check(get("stats").includes("SCTA links by canon law incipit entry and locus: 7,262 confirmed chapter links, 525 fallback links to a title, distinction or quaestio, and 6 without a link. Title links: X 185, VI 77, Clem. 52. The Extravagantes are not on SCTA."), "Stats: SCTA counts");
+  check(get("about").includes("Friedberg II, 1881") && get("about").includes("scta/fallbacks.tsv"), "About: SCTA links");
+  check(get("sources").includes('id="src-scta"') && get("sources").includes("Friedberg II, 1881"), "Sources: SCTA texts and Friedberg II, 1881");
+}
+
+{
+  section("VI and Clem. incipits rechecked");
+  const GX = G("GX");
+  const rows = fs.readFileSync(path.join(SRC, "gazlimed-incipits", "vi-clem-recheck.tsv"), "utf8").split('\n').filter((l) => l && !l.startsWith("#")).slice(1).map((l) => l.split("\t"));
+  eq(rows.length, 509, "VI and Clem. candidates rechecked against SCTA and Legal Concepts");
+  check(rows.every((r) => (r[10] === "yes") === !!GX[r[0]] && (r[10] !== "yes" || ((r[5].startsWith("agrees") || (r[8] === "agrees" && ["VI 5.7.5", "VI 5.7.7"].includes(r[1]))) && GX[r[0]][1] === "friedberg-ok" && GX[r[0]][0] === r[3]))), "VI and Clem. forms are displayed only when confirmed by SCTA");
+  const by = {};
+  Object.keys(GX).forEach((k) => { const l = INC[+k][4][0]; const c = l.startsWith("Extrav.") ? "Extrav." : l.startsWith("VI ") ? "VI" : l.startsWith("Clem. ") ? "Clem." : "other"; by[c] = by[c] || {}; by[c][GX[k][1]] = (by[c][GX[k][1]] || 0) + 1; });
+  eq(JSON.stringify(by["VI"]), JSON.stringify({"friedberg-ok": 359}), "all displayed VI extensions checked against SCTA or, for VI 5.7.5 and VI 5.7.7, Legal Concepts");
+  eq(JSON.stringify(by["Clem."]), JSON.stringify({"friedberg-ok": 87}), "all displayed Clem. extensions checked against SCTA");
+  eq(JSON.stringify(by["Extrav."]), JSON.stringify({"ocr-found": 59}), "Extravagantes retain the OCR check");
+  check(!GX[322] && INC[322][4][0] === "VI 1.12.1", "VI 1.12.1 Allercationis remains undisplayed");
+  const retained = rows.find((r) => r[1] === "VI 1.6.18");
+  check(!!retained && retained[5].startsWith("agrees") && retained[8] === "differs" && retained[10] === "yes", "disagreement at VI 1.6.18 recorded; SCTA reading shown");
+  check(html.includes('id="src-legalconcepts"'), "Sources names Legal Concepts");
+}
+
+{
+  section("spelling variants in search");
+  const locs = (q) => { page.type(q); return res(); };
+  const has = (q, loc) => locs(q).includes('<span class="loc">' + loc);
+  check(has("quatuor", "C.12 q.2 c.27") && has("quattuor", "C.11 q.3 c.78"), "single and double consonants: quatuor finds Quattuor (C.12 q.2 c.27) and quattuor finds Quatuor (C.11 q.3 c.78)");
+  check(has("appelatio", "C.2 q.6 c.2"), "single and double consonants: appelatio finds Appellantem (C.2 q.6 c.2)");
+  check(has("eciam", "C.1 q.1 c.48") && has("gracia", "C.1 q.1 c.1"), "ti/ci between vowels: eciam finds Etiam corde; gracia finds Gratia");
+  check(has("racione", "C.31 q.1 c.9"), "ti/ci between vowels: racione finds Hac ratione (C.31 q.1 c.9)");
+  check(has("sinodus", "D.16 c.9") && has("synodali", "C.15 q.7 c.1 Gr.a."), "y/i: sinodus finds Sexta synodus (D.16 c.9)");
+  check(has("himnis", "D.1 c.54 de cons."), "y/i: himnis finds De hymnis (D.1 c.54 de cons.)");
+  eq(fold("condictio"), "condictio", "ti/ci after a consonant is not folded: condictio");
+  eq(fold("condicio"), "condicio", "ci between vowels stays ci");
+  eq(fold("tibi") === fold("cibi"), false, "word-initial ti is not folded: tibi is not cibi");
+  for (const [q, title, inc, locus] of [
+    ["appel", "De appellationibus et relegationibus", "Appellantem", "C.2 q.6 c.2"],
+    ["eccl", "De ecclesiis aedificandis vel reparandis", "Cum ecclesia", "X 1.6.31"],
+    ["poss", "De possessoria hereditatis petitione", "Possessiones", "C.16 q.1 c.61"]]) {
+    const h = locs(q);
+    const titles = h.split('<h2 class="sec">Incipits')[0];
+    check(titles.includes("<h3>" + title + "</h3>"), "short fragment '" + q + "' finds the title " + title);
+    check(findInc(q, "").some((r) => r[2].includes(locus)), "short fragment '" + q + "' finds the incipit " + inc + " (" + locus + ")");
+  }
+  eq(fold("sentencia"), fold("sententia"), "ti/ci after n: sentencia = sententia");
+  eq(fold("licencia"), fold("licentia"), "ti/ci after n: licencia = licentia");
+  eq(fold("tercius"), fold("tertius"), "ti/ci after r: tercius = tertius");
+  check(findInc("sentencia", "").some((r) => r[2].includes("C.11 q.3 c.1")), "sentencia finds Sententia (C.11 q.3 c.1)");
+  check(findInc("tercio loco", "").some((r) => r[2].includes("X 2.19.5")), "tercio loco finds Tertio loco (X 2.19.5)");
+  eq(fold("bestia"), "bestia", "ti/ci after other consonants is not folded: bestia");
+  check(html.includes("<i>ratio</i> = <i>racio</i>") && html.includes("<i>quattuor</i> = <i>quatuor</i>"), "How to search describes the new spelling variants");
+  check(findInc("sentent", "").some((r) => r[2].includes("C.11 q.3 c.1")) && findInc("sententi", "").some((r) => r[2].includes("C.11 q.3 c.1")), "fragments ending within ti still find Sententia (C.11 q.3 c.1)");
+  check(locs("episcopali audient").split('<h2 class="sec">Incipits')[0].includes("Cod. 1.4"), "title fragment ending within ti finds De episcopali audientia (Cod. 1.4)");
+  check(locs("tia et de diversis").split('<h2 class="sec">Incipits')[0].includes("Cod. 1.4"), "title fragment beginning within ti finds De episcopali audientia (Cod. 1.4)");
+  page.type("");
 }
 
 console.log((failed ? "FAILED " + failed + " of " : "OK ") + total + " checks" + (failed ? "" : " passed") + " in " + (Date.now() - t0) + " ms");

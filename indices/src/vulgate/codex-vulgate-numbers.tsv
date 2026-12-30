@@ -1,0 +1,162 @@
+# Vulgate title numbers, Codex. Lyon 1604 (glossed) was not accessible (Harvard nrs.harvard.edu returned 403). Book 2 read in Venice 1574, Codicis ... Libri XII, with Accursius (Archive.org bub_gb_Ol5_1dLT8CEC). Books 10-11 read in Lyon 1627, Volumen Legum Parvum, with the commentaries of Accursius (Archive.org bub_gb_6_xv5LS8Ua8C). Lyon 1590 (no Accursian Gloss) is set aside.
+# Citations rechecked on the images 2026-12-30: Venice 1574 and the Lyon 1627 Volumen number each column separately. Each archive leaf shows one printed page with two numbered columns. Leaves n62, n63, n71, n72 and n73 were not reopened; their numbers are given as columns on the same basis.
+modern_locus	vulgate_number	rubric	edition_place	image	status	note
+CJ.2.1	1	De edendo			not checked	No dispute reported for 2.1-2.6.
+CJ.2.2	2	De in ius vocando			not checked	No dispute reported for 2.1-2.6.
+CJ.2.3	3	De pactis			not checked	No dispute reported for 2.1-2.6.
+CJ.2.4	4	De transactionibus			not checked	No dispute reported for 2.1-2.6.
+CJ.2.5	5	De calculi errore			not checked	No dispute reported for 2.1-2.6.
+CJ.2.6	6	De postulando			not checked	No dispute reported for 2.1-2.6.
+CJ.2.7	VII	De advocatis diversorum iudiciorum	Venice 1574, Codex, col. 275	leaf n225; https://archive.org/details/bub_gb_Ol5_1dLT8CEC/page/n225/mode/1up	read on page image	Body heading TITVLVS VII DE ADVOCATIS diuersorum iudiciorum.
+(none; inserted title)	VIII	De aduocatis diuersorum iudicum	Venice 1574, Codex, col. 281	leaf n228; https://archive.org/details/bub_gb_Ol5_1dLT8CEC/page/n228/mode/1up	read on page image	Body heading TITVLVS VIII DE ADVOCATIS DIVERSORVM IVDICVM; running head Tit. VIII. Also in the alphabetical index of titles (leaf n10): "aduocatis diuersorum iudicum lib. 2. tit. 8". Begins at CJ.2.7.20, Suggestionem viri illustris comitis rerum privatarum et proconsulis Asiae (I. Imp. Anasta. A. Euse. magistro officioru(m)). Donahue, note 17, agrees on the place: some manuscripts begin a new title at CJ.2.7.20; he says Lyon 1604 does not split 2.7.
+CJ.2.8	IX	De advocatis fisci	Venice 1574, Codex, col. 288	leaf n231; https://archive.org/details/bub_gb_Ol5_1dLT8CEC/page/n231/mode/1up	read on page image	Body heading TITVLVS IX DE ADVOCATIS FISCI.
+CJ.2.9	X	De errore advocatorum vel libellos seu preces concipientium	Venice 1574, Codex, col. 289	leaf n232; https://archive.org/details/bub_gb_Ol5_1dLT8CEC/page/n232/mode/1up	read on page image	Body heading TITVLVS X DE ERRORE ADVOCATORVM.
+CJ.2.10	11	Ut quae desunt advocatis partium iudex suppleat			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.11	12	Ex quibus causis infamia inrogatur			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.12	13	De procuratoribus			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.13	14	Ne liceat potentioribus patrocinium litigantibus praestare vel actiones in se transferre			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.14	15	De his, qui potentiorum nomine titulos praediis adfigunt vel eorum nomina in lite praetendunt			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.15	16	Ut nemo privatus titulos praediis suis vel alienis imponat vel vela regalia suspendat			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.16	17	Ut nemini liceat sine iudicis auctoriate signa rebus imponere alienis			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.17	18	Ne fiscus vel res publica procurationem alicui patrocinii causa in lite praestet			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.18	19	De negociis			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.19	20	De his quae vi metusve causa gesta sunt			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.20	21	De dolo malo			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.21	22	De in integrum restitutione minorum viginti quinque annis			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.22	23	De filio familias minore			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.23	24	De fideiussoribus minorum			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.24	25	Si tutor vel curator intervenerit			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.25	26	Si in communi eademque causa in integrum restitutio postuletur			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.26	27	Si adversus rem iudicatam [restitutio postletur]			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.27	28	Si adversus venditionem			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.28	29	Si adversus venditionem pignorum			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.29	30	Si adversus donationem			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.30	31	Si adversus libertatem			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.31	32	Si adversus transactionem vel divisionem [in integrum minor restitui velit]			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.32	33	Si adversus solutionem a tutore vel a se factam			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.33	34	Si adversus dotem			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.34	35	Si adversus delictum suum			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.35	36	Si adversus usucapionem			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.36	37	Si adversus fiscum			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.37	38	Si adversus creditorem			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.38	39	Si minor ab hereditate se abstineat			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.39	40	Si ut omissam hereditatem vel bonorum possessionem vel quid aliud adquirat			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.40	41	In quibus causis in integrum restitutio necessaria non est			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.41	42	Qui et adversus quos in integrum restitui non possunt			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.42	43	Si minor se maiorem dixerit vel [maior] probatus fuerit			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.43	44	Si saepius in integrum restitutio postuletur			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.44	45	De his qui veniam aetatis impetraverunt			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.45	46	Si maior factus ratum habuerit			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.46	47	Ubi et apud quem cognitio in integrum restitutionis agitanda sit			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.47	48	De reputationibus, quae fiunt in iudicio in integrum restitutionis			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.48	49	Etiam per procuratorem causam in integrum restitutionis agi posse			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.49	50	In integrum restitutione postulata ne quid novi fiat			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.50	51	De restitutione militum et eorum qui rei publicae causa afuerunt			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.51	52	De uxoribus militum vel eorum qui rei publicae causa absunt			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.52	53	De temporibus in integrum restitutionis tam minorum aliarumque personarum, quae restitui possunt, quam etiam heredum eorum			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.53	54	Quibus ex causis maiores in integrum restituuntur			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.54	55	De alienatione iudicii mutandi causa facta			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.55	56	De receptis arbitris			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.56	57	De satisdando			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.57	58	De formulis et impetratione actionum sublatis			inferred	One higher, between the checked points 2.9 (X) and 2.58 (LIX); not read on an image.
+CJ.2.58	LIX	De iureiurando propter calumniam dando	Venice 1574, Codex, cols. 445-446 (running head)	leaf n310; https://archive.org/details/bub_gb_Ol5_1dLT8CEC/page/n310/mode/1up	read on page image	Running head: De iureiur. propter calum. dando. Tit. LIX. Last title of Book 2.
+CJ.10.57	(none; joined to LV)	De conductoribus vectigalium fisci	Lyon 1627, Volumen, col. 102	leaf n62; https://archive.org/details/bub_gb_6_xv5LS8Ua8C/page/n62/mode/1up	read on page image	No separate title: the rubric of TITVLVS LV (modern 10.56) ends "& de priuilegiis eorum, & de conductoribus vectigalium fisci".
+CJ.10.58	LVI	De libertinis	Lyon 1627, Volumen, col. 102	leaf n62; https://archive.org/details/bub_gb_6_xv5LS8Ua8C/page/n62/mode/1up	read on page image	Body heading DE LIBERTINIS TITVLVS LVI. Index of rubrics (leaf n3): "de Libertinis, li. 10. ti. 56".
+CJ.10.59	LVII	De infamibus	Lyon 1627, Volumen, col. 102	leaf n62; https://archive.org/details/bub_gb_6_xv5LS8Ua8C/page/n62/mode/1up	read on page image	Body heading DE INFAMIBVS TITVLVS LVII.
+CJ.10.60	LVIII	De reis postulatis	Lyon 1627, Volumen, col. 103	leaf n63; https://archive.org/details/bub_gb_6_xv5LS8Ua8C/page/n63/mode/1up	read on page image	Body heading DE REIS POSTVLATIS TITVLVS LVIII. Index of rubrics: "de Reis postulatis, lib. 10. tit. 58".
+CJ.10.61	59	De his qui in exsilium dati vel ab ordine moti sunt			inferred	Two lower, between the checked points 10.60 (LVIII) and 10.78 (LXXVI); not read on an image.
+CJ.10.62	60	De filiis familias et quemadmodum pro his pater teneatur			inferred	Two lower, between the checked points 10.60 (LVIII) and 10.78 (LXXVI); not read on an image.
+CJ.10.63	61	De peculo successorum parentis			inferred	Two lower, between the checked points 10.60 (LVIII) and 10.78 (LXXVI); not read on an image.
+CJ.10.64	62	De mulieribus in quo loco munera sexui congruentia et honores agnoscant			inferred	Two lower, between the checked points 10.60 (LVIII) and 10.78 (LXXVI); not read on an image.
+CJ.10.65	63	De legationibus			inferred	Two lower, between the checked points 10.60 (LVIII) and 10.78 (LXXVI); not read on an image.
+CJ.10.66	64	De excusationibus artificum			inferred	Two lower, between the checked points 10.60 (LVIII) and 10.78 (LXXVI); not read on an image.
+CJ.10.67	65	De potioribus ad munera nominandis			inferred	Two lower, between the checked points 10.60 (LVIII) and 10.78 (LXXVI); not read on an image.
+CJ.10.68	66	Si propter inimicitias creatio facta sit			inferred	Two lower, between the checked points 10.60 (LVIII) and 10.78 (LXXVI); not read on an image.
+CJ.10.69	67	De sumptuum recuperatione			inferred	Two lower, between the checked points 10.60 (LVIII) and 10.78 (LXXVI); not read on an image.
+CJ.10.70	68	Si post creationem quis decesserit			inferred	Two lower, between the checked points 10.60 (LVIII) and 10.78 (LXXVI); not read on an image.
+CJ.10.71	69	De tabulariis scribis logographis et censualibus			inferred	Two lower, between the checked points 10.60 (LVIII) and 10.78 (LXXVI); not read on an image.
+CJ.10.72	70	De susceptoribus praepositis et arcariis			inferred	Two lower, between the checked points 10.60 (LVIII) and 10.78 (LXXVI); not read on an image.
+CJ.10.73	71	De ponderatoribus et auri illatione			inferred	Two lower, between the checked points 10.60 (LVIII) and 10.78 (LXXVI); not read on an image.
+CJ.10.74	72	De auri publici prosecutoribus			inferred	Two lower, between the checked points 10.60 (LVIII) and 10.78 (LXXVI); not read on an image.
+CJ.10.75	73	De his quae ex publica collatione illata sunt non usurpandis			inferred	Two lower, between the checked points 10.60 (LVIII) and 10.78 (LXXVI); not read on an image.
+CJ.10.76	74	De auro coronario			inferred	Two lower, between the checked points 10.60 (LVIII) and 10.78 (LXXVI); not read on an image.
+CJ.10.77	75	De irenarchis			inferred	Two lower, between the checked points 10.60 (LVIII) and 10.78 (LXXVI); not read on an image.
+CJ.10.78	LXXVI	De argenti pretio quod thesauris infertur	Lyon 1627, Volumen, col. 120	leaf n71; https://archive.org/details/bub_gb_6_xv5LS8Ua8C/page/n71/mode/1up	read on page image	Body heading DE ARGENTI PRETIO quod thesauris infertur TITVLVS LXXVI. Last title of Book 10.
+CJ.11.1	I	De tollenda lustralis auri collatione	Lyon 1627, Volumen, col. 121	leaf n72; https://archive.org/details/bub_gb_6_xv5LS8Ua8C/page/n72/mode/1up	read on page image	Book 11 opens with TITVLVS I DE NAVICVLARIIS, SEV NAVCLERIS PVBLICAS SPECIES TRANSPORTANTIBVS, ET DE TOLLENDA lustralis auri collatione: modern 11.1 and 11.2 in one title.
+CJ.11.2	I (joined to 11.1)	De naviculariis seu naucleris publicas species transportantibus et de tollenda lustralis auri collatione	Lyon 1627, Volumen, col. 121	leaf n72; https://archive.org/details/bub_gb_6_xv5LS8Ua8C/page/n72/mode/1up	read on page image	Index of rubrics (leaf n3): "de Nauiculariis, seu naucleris, &c. lib. 11. ti. 1".
+CJ.11.3	II	De praediis et omnibus rebus naviculariorum	Lyon 1627, Volumen, cols. 123-124	leaf n73; https://archive.org/details/bub_gb_6_xv5LS8Ua8C/page/n73/mode/1up	read on page image	Body heading DE PRAEDIIS et omnibus rebus nauiculariorum TITVLVS II. Index: "lib. 11. ti. 2".
+CJ.11.4	III	De navibus non excusandis	Lyon 1627, Volumen, cols. 123-124	leaf n73; https://archive.org/details/bub_gb_6_xv5LS8Ua8C/page/n73/mode/1up	read on page image	Body heading DE NAVIBVS NON excusandis TITVLVS III. Index: "lib. 11. ti. 3".
+CJ.11.5	4	Ne quid oneri publico imponatur			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.6	5	De naufragiis			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.7	6	De metallariis et metallis et procuratoribus metallorum			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.8	7	De murilegulis et gynaeciariis et procuratoribus gynaecii et de monetariis et bastagariis			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.9	8	De vestibus holoveris et auratis et de intinctione sacri muricis			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.10	IX	De fabricensibus	Lyon 1627, Volumen, col. 136	leaf n79; https://archive.org/details/bub_gb_6_xv5LS8Ua8C/page/n79/mode/1up	read on page image	Body heading DE FABRICENSIBVS TITVLVS IX.
+CJ.11.11	10	De veteris numismatis potestate			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.12	11	Nulli licere in frenis et equestribus sellis et in balteis margaritas et smaragdos et hyacinthos aptare et de artificibus palatinis			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.13	12	De classicis			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.14	13	De decurialibus urbis romae			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.15	14	De privilegiis corporatorum urbis romae			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.16	15	De pistoribus			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.17	16	De suariis et susceptoribus vini et ceteris corporatis			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.18	17	De collegiatis et chartopratis et nummulariis			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.19	18	De studiis liberalibus urbis romae et Constantinopolitanae			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.20	19	De Honoratorum vehiculis			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.21	20	De privilegiis urbus Constantinopolitanae			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.22	21	De metropoli Beryto			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.23	22	De canone frumentario urbis romae			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.24	23	De frumento urbis Constantinopolitanae			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.25	24	De annonis civilibus			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.26	25	De mendicantibus validis			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.27	26	De nautis tiberinis			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.28	27	De frumento alexandrino			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.29	28	De Alexandriae primatibus			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.30	29	De iure rei publicae			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.31	30	De administratione rerum publicarum			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.32	31	De vendendis rebus civitatis			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.33	32	De debitoribus civitatum			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.34	33	De periculo nominatorum			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.35	34	De periculo eorum qui pro magistratibus intervenerunt			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.36	35	Quo quisque ordine conveniatur			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.37	36	Ne quis liber invitus actum rei publicae gerere cogatur			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.38	37	Sumptus iniuncti muneris ad omnes collegas pertinere			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.39	38	De his qui ex officio quod administraverunt conveniuntur			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.40	39	De solutionibus et liberationibus debitorum civitatis			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.41	40	De spectaculis et scaenicis et lenonibus			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.42	41	De expensis ludorum publicorum			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.43	42	De aquaeductu			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.44	43	De gladiatoribus penitus tollendis			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.45	44	De venatione ferarum			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.46	45	De maiuma			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.47	46	Ut armorum usus inscio principe interdictus sit			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.48	47	De agricolis et censitis et colonis			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.49	48	De capitatione civium censibus eximenda			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.50	49	In quibus causis coloni censiti dominos accusare possint			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.51	50	De colonis palaestinis			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.52	51	De colonis thracensibus			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.53	52	De colonis Illyricianis			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.54	53	Ut nemo ad suum patrocinium suscipiat rusticanos vel vicos eorum			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.55	54	Ne rusticani ad ullum obsequium devocentur			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.56	55	Non licere habitatoribus metrocomiae loca sua ad extraneum transferre			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.57	56	Ut nullus ex vicanis pro alienis vicanorum debitis teneatur			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.58	57	De censibus et censitoribus et peraequatoribus et inspectoribus			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.59	58	De omni agro deserto et quando steriles fertilibus imponuntur			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.60	59	De fundis limitotrophis et terris et paludibus et pascuis limitaneis vel castellorum			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.61	60	De pascuis publicis vel privatis			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.62	61	De fundis patrimonialibus et saltuensibus et emphyteuticis et eorum conductoribus			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.63	62	De mancipiis et colonis patrimonialium saltuensium et emphyteuticariorum fundorum			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.64	63	De fugitivis colonis patrimonialibus saltuensibus et emphyteuticis			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.65	64	De collatione fundorum patrimonialium et emphyteuticorum			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.66	65	De fundis rei privatae et saltibus divinae domus.			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.67	66	De fundis et saltibus rei dominicae			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.68	67	De agricolis et mancipiis dominicis vel fiscalibus rei publicae vel privatae			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.69	68	De praediis tamiacis et de his qui ex colonis dominicis aliisque liberare condicionis procreantur			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.70	69	De diversis praediis urbanis et rusticis templorum et civitatum et omni reditu civili			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.71	70	De locatione praediorum civilium vel fiscalium sive templorum sive rei privatae vel dominicae			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.72	71	De conductoribus et procuratoribus sive actoribus praediorum fiscalium et domus Augustae			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.73	72	Quibus ad conductionem praediorum fiscalium accedere non licet			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.74	73	De collatione fundorum fiscalium vel rei privatae vel dominicae vel civitatis vel templi			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.75	74	De privilegiis domus Augustae vel rei privatae et quarum collationum excusationem habent			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.76	75	De grege dominico			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.77	76	De palatiis et domibus dominicis			inferred	One lower, within the run checked at 11.3 (II), 11.4 (III), 11.10 (IX) and 11.78 (LXXVII); not read on an image.
+CJ.11.78	LXXVII	De cupressis ex luco daphnensi vel perseis per Aegyptum non excidendis vel vendendis	Lyon 1627, Volumen, col. 227	leaf n135; https://archive.org/details/bub_gb_6_xv5LS8Ua8C/page/n135/mode/1up	read on page image	Body heading DE CVPRESSIS EX LVCO DAPHNENSI ... TITVLVS LXXVII. Last title of Book 11.
